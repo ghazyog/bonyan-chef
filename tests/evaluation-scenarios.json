@@ -1,0 +1,987 @@
+[
+	{
+		"id": "complete-shakshuka",
+		"pantry": [
+			{
+				"id": "oil",
+				"amount": 15,
+				"unit": "ml",
+				"confirmed": true
+			},
+			{
+				"id": "onion",
+				"amount": 80,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "pepper",
+				"amount": 80,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "garlic",
+				"amount": 1,
+				"unit": "piece",
+				"confirmed": true
+			},
+			{
+				"id": "tomato",
+				"amount": 400,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"amount": 0.25,
+				"unit": "tsp",
+				"confirmed": true
+			},
+			{
+				"id": "cumin",
+				"amount": 0.5,
+				"unit": "tsp",
+				"confirmed": true
+			},
+			{
+				"id": "egg",
+				"amount": 2,
+				"unit": "piece",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 3,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["shakshuka"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "complete-ful",
+		"pantry": [
+			{
+				"id": "cooked-fava",
+				"amount": 400,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "water",
+				"amount": 200,
+				"unit": "ml",
+				"confirmed": true
+			},
+			{
+				"id": "oil",
+				"amount": 20,
+				"unit": "ml",
+				"confirmed": true
+			},
+			{
+				"id": "lemon",
+				"amount": 20,
+				"unit": "ml",
+				"confirmed": true
+			},
+			{
+				"id": "garlic",
+				"amount": 1,
+				"unit": "piece",
+				"confirmed": true
+			},
+			{
+				"id": "cumin",
+				"amount": 0.5,
+				"unit": "tsp",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"amount": 0.25,
+				"unit": "tsp",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 3,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["ful"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "complete-koshari",
+		"pantry": [
+			{
+				"id": "rice",
+				"amount": 150,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "brown-lentils",
+				"amount": 100,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "pasta",
+				"amount": 100,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "chickpeas",
+				"amount": 100,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "tomato",
+				"amount": 300,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "garlic",
+				"amount": 2,
+				"unit": "piece",
+				"confirmed": true
+			},
+			{
+				"id": "oil",
+				"amount": 20,
+				"unit": "ml",
+				"confirmed": true
+			},
+			{
+				"id": "vinegar",
+				"amount": 15,
+				"unit": "ml",
+				"confirmed": true
+			},
+			{
+				"id": "coriander",
+				"amount": 0.5,
+				"unit": "tsp",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"amount": 0.5,
+				"unit": "tsp",
+				"confirmed": true
+			},
+			{
+				"id": "water",
+				"amount": 2000,
+				"unit": "ml",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 3,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["koshari"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "complete-taameya",
+		"pantry": [
+			{
+				"id": "dry-fava",
+				"amount": 200,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "water",
+				"amount": 1000,
+				"unit": "ml",
+				"confirmed": true
+			},
+			{
+				"id": "onion",
+				"amount": 80,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "garlic",
+				"amount": 2,
+				"unit": "piece",
+				"confirmed": true
+			},
+			{
+				"id": "parsley",
+				"amount": 30,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "coriander-leaf",
+				"amount": 30,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "cumin",
+				"amount": 0.5,
+				"unit": "tsp",
+				"confirmed": true
+			},
+			{
+				"id": "coriander",
+				"amount": 0.5,
+				"unit": "tsp",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"amount": 0.5,
+				"unit": "tsp",
+				"confirmed": true
+			},
+			{
+				"id": "baking-soda",
+				"amount": 0.25,
+				"unit": "tsp",
+				"confirmed": true
+			},
+			{
+				"id": "oil",
+				"amount": 500,
+				"unit": "ml",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 3,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["taameya"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "complete-lentil-soup",
+		"pantry": [
+			{
+				"id": "red-lentils",
+				"amount": 150,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "water",
+				"amount": 800,
+				"unit": "ml",
+				"confirmed": true
+			},
+			{
+				"id": "tomato",
+				"amount": 100,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "carrot",
+				"amount": 80,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "onion",
+				"amount": 80,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "garlic",
+				"amount": 2,
+				"unit": "piece",
+				"confirmed": true
+			},
+			{
+				"id": "cumin",
+				"amount": 0.5,
+				"unit": "tsp",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"amount": 0.5,
+				"unit": "tsp",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 3,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["lentil-soup"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "complete-molokhia",
+		"pantry": [
+			{
+				"id": "molokhia",
+				"amount": 200,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "vegetable-broth",
+				"amount": 400,
+				"unit": "ml",
+				"confirmed": true
+			},
+			{
+				"id": "garlic",
+				"amount": 2,
+				"unit": "piece",
+				"confirmed": true
+			},
+			{
+				"id": "coriander",
+				"amount": 1,
+				"unit": "tsp",
+				"confirmed": true
+			},
+			{
+				"id": "oil",
+				"amount": 20,
+				"unit": "ml",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"amount": 0.5,
+				"unit": "tsp",
+				"confirmed": true
+			},
+			{
+				"id": "rice",
+				"amount": 150,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "water",
+				"amount": 300,
+				"unit": "ml",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 3,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["molokhia"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "complete-potato-tray",
+		"pantry": [
+			{
+				"id": "potato",
+				"amount": 500,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "tomato",
+				"amount": 200,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "onion",
+				"amount": 100,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "pepper",
+				"amount": 80,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "garlic",
+				"amount": 2,
+				"unit": "piece",
+				"confirmed": true
+			},
+			{
+				"id": "tomato-paste",
+				"amount": 20,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "vegetable-broth",
+				"amount": 350,
+				"unit": "ml",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"amount": 0.5,
+				"unit": "tsp",
+				"confirmed": true
+			},
+			{
+				"id": "oil",
+				"amount": 15,
+				"unit": "ml",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 3,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["potato-tray"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "complete-vermicelli-rice",
+		"pantry": [
+			{
+				"id": "rice",
+				"amount": 150,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "vermicelli",
+				"amount": 30,
+				"unit": "g",
+				"confirmed": true
+			},
+			{
+				"id": "oil",
+				"amount": 15,
+				"unit": "ml",
+				"confirmed": true
+			},
+			{
+				"id": "water",
+				"amount": 300,
+				"unit": "ml",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"amount": 0.5,
+				"unit": "tsp",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 3,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["vermicelli-rice"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "missing-shakshuka",
+		"pantry": [
+			{
+				"id": "onion",
+				"confirmed": true
+			},
+			{
+				"id": "pepper",
+				"confirmed": true
+			},
+			{
+				"id": "garlic",
+				"confirmed": true
+			},
+			{
+				"id": "tomato",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"confirmed": true
+			},
+			{
+				"id": "cumin",
+				"confirmed": true
+			},
+			{
+				"id": "egg",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 2,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["shakshuka"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "missing-ful",
+		"pantry": [
+			{
+				"id": "water",
+				"confirmed": true
+			},
+			{
+				"id": "oil",
+				"confirmed": true
+			},
+			{
+				"id": "lemon",
+				"confirmed": true
+			},
+			{
+				"id": "garlic",
+				"confirmed": true
+			},
+			{
+				"id": "cumin",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 2,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["ful"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "missing-koshari",
+		"pantry": [
+			{
+				"id": "brown-lentils",
+				"confirmed": true
+			},
+			{
+				"id": "pasta",
+				"confirmed": true
+			},
+			{
+				"id": "chickpeas",
+				"confirmed": true
+			},
+			{
+				"id": "tomato",
+				"confirmed": true
+			},
+			{
+				"id": "garlic",
+				"confirmed": true
+			},
+			{
+				"id": "oil",
+				"confirmed": true
+			},
+			{
+				"id": "vinegar",
+				"confirmed": true
+			},
+			{
+				"id": "coriander",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"confirmed": true
+			},
+			{
+				"id": "water",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 2,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["koshari"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "missing-taameya",
+		"pantry": [
+			{
+				"id": "water",
+				"confirmed": true
+			},
+			{
+				"id": "onion",
+				"confirmed": true
+			},
+			{
+				"id": "garlic",
+				"confirmed": true
+			},
+			{
+				"id": "parsley",
+				"confirmed": true
+			},
+			{
+				"id": "coriander-leaf",
+				"confirmed": true
+			},
+			{
+				"id": "cumin",
+				"confirmed": true
+			},
+			{
+				"id": "coriander",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"confirmed": true
+			},
+			{
+				"id": "baking-soda",
+				"confirmed": true
+			},
+			{
+				"id": "oil",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 2,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["taameya"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "missing-lentil-soup",
+		"pantry": [
+			{
+				"id": "water",
+				"confirmed": true
+			},
+			{
+				"id": "tomato",
+				"confirmed": true
+			},
+			{
+				"id": "carrot",
+				"confirmed": true
+			},
+			{
+				"id": "onion",
+				"confirmed": true
+			},
+			{
+				"id": "garlic",
+				"confirmed": true
+			},
+			{
+				"id": "cumin",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 2,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["lentil-soup"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "missing-molokhia",
+		"pantry": [
+			{
+				"id": "vegetable-broth",
+				"confirmed": true
+			},
+			{
+				"id": "garlic",
+				"confirmed": true
+			},
+			{
+				"id": "coriander",
+				"confirmed": true
+			},
+			{
+				"id": "oil",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"confirmed": true
+			},
+			{
+				"id": "rice",
+				"confirmed": true
+			},
+			{
+				"id": "water",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 2,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["molokhia"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "missing-potato-tray",
+		"pantry": [
+			{
+				"id": "tomato",
+				"confirmed": true
+			},
+			{
+				"id": "onion",
+				"confirmed": true
+			},
+			{
+				"id": "pepper",
+				"confirmed": true
+			},
+			{
+				"id": "garlic",
+				"confirmed": true
+			},
+			{
+				"id": "tomato-paste",
+				"confirmed": true
+			},
+			{
+				"id": "vegetable-broth",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"confirmed": true
+			},
+			{
+				"id": "oil",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 2,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["potato-tray"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "missing-vermicelli-rice",
+		"pantry": [
+			{
+				"id": "vermicelli",
+				"confirmed": true
+			},
+			{
+				"id": "oil",
+				"confirmed": true
+			},
+			{
+				"id": "water",
+				"confirmed": true
+			},
+			{
+				"id": "salt",
+				"confirmed": true
+			}
+		],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 2,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": ["vermicelli-rice"],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "empty-pantry",
+		"pantry": [],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 0,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": [],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "no-equipment",
+		"pantry": [],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 40,
+			"excluded": [],
+			"equipment": [],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": [],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "one-minute",
+		"pantry": [],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": 1,
+			"maxExtras": 40,
+			"excluded": [],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": [],
+		"labelReview": "pending-human-review"
+	},
+	{
+		"id": "exclude-all",
+		"pantry": [],
+		"preferences": {
+			"servings": 2,
+			"maxMinutes": null,
+			"maxExtras": 40,
+			"excluded": [
+				"tomato",
+				"egg",
+				"onion",
+				"oil",
+				"salt",
+				"cumin",
+				"garlic",
+				"pepper",
+				"parsley",
+				"canned-tomato",
+				"water",
+				"cooked-fava",
+				"dry-fava",
+				"rice",
+				"red-lentils",
+				"brown-lentils",
+				"pasta",
+				"vermicelli",
+				"chickpeas",
+				"lemon",
+				"vinegar",
+				"coriander",
+				"coriander-leaf",
+				"baking-soda",
+				"molokhia",
+				"vegetable-broth",
+				"potato",
+				"carrot",
+				"tomato-paste",
+				"fried-onion"
+			],
+			"equipment": ["stove", "pan", "pot", "oven", "blender"],
+			"tags": [],
+			"substitutions": {}
+		},
+		"acceptable": [],
+		"labelReview": "pending-human-review"
+	}
+]

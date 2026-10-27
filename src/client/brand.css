@@ -1,0 +1,120 @@
+/* Load licensed local Manrope/Tajawal WOFF2 fonts separately. */
+:root {
+	--bc-herb: #234b3c;
+	--bc-terracotta: #c65b3d;
+	--bc-cream: #fff6e8;
+	--bc-saffron: #e9b949;
+	--bc-ink: #232925;
+	--bc-action: #a63f29;
+	--bc-font: Manrope, system-ui, sans-serif;
+	--bc-radius: 24px;
+	--bc-shadow: 0 12px 32px #234b3c12;
+}
+.bc-app {
+	font-family: var(--bc-font);
+	color: var(--bc-ink);
+	background: var(--bc-cream);
+	line-height: 1.5;
+}
+:lang(ar) {
+	font-family: Tajawal, system-ui, sans-serif;
+}
+.bc-card {
+	background: #fffaf2;
+	border: 1px solid #234b3c24;
+	border-radius: var(--bc-radius);
+	padding: 24px;
+	box-shadow: var(--bc-shadow);
+}
+.bc-button {
+	font: inherit;
+	font-weight: 700;
+	min-height: 48px;
+	padding: 12px 24px;
+	border: 0;
+	border-radius: 999px;
+	background: var(--bc-herb);
+	color: var(--bc-cream);
+	cursor: pointer;
+	transition:
+		transform 160ms,
+		background 160ms;
+}
+.bc-button:hover {
+	background: #193a2e;
+}
+.bc-button:active {
+	transform: translateY(1px);
+}
+.bc-button--accent {
+	background: var(--bc-action);
+}
+.bc-button--accent:hover {
+	background: #8c321f;
+}
+.bc-button:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+.bc-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	min-height: 44px;
+	padding: 8px 16px;
+	border: 1px solid #65796d;
+	border-radius: 999px;
+	background: transparent;
+	color: var(--bc-herb);
+	font: inherit;
+}
+.bc-chip[aria-pressed="true"] {
+	background: var(--bc-herb);
+	color: var(--bc-cream);
+}
+.bc-input {
+	box-sizing: border-box;
+	min-height: 48px;
+	padding: 12px 16px;
+	background: #fff;
+	border: 1px solid #65796d;
+	border-radius: 12px;
+	font: inherit;
+	color: var(--bc-ink);
+}
+.bc-app :focus-visible {
+	outline: 3px solid var(--bc-herb);
+	outline-offset: 4px;
+	box-shadow: 0 0 0 3px var(--bc-cream);
+}
+.bc-dropzone {
+	border: 2px dashed #65796d;
+	border-radius: 24px;
+	padding: 32px;
+}
+.bc-dropzone[data-active="true"] {
+	border-color: var(--bc-herb);
+	background: #e4eddf;
+}
+.bc-status {
+	padding: 6px 12px;
+	border-radius: 999px;
+	background: #e4eddf;
+	color: var(--bc-herb);
+	font-size: 14px;
+}
+.bc-status--check {
+	background: #f7e7b7;
+	color: #59420f;
+}
+.bc-status--missing {
+	background: #f5dfd6;
+	color: #85351f;
+}
+@media (prefers-reduced-motion: reduce) {
+	.bc-app * {
+		animation: none !important;
+		transition: none !important;
+		scroll-behavior: auto !important;
+	}
+}

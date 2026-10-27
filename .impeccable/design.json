@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-27T03:38:21.452772+00:00",
+  "title": "Design System: Bonyan Chef",
+  "extensions": {
+    "colorMeta": {
+      "herb": {
+        "role": "primary",
+        "displayName": "Herb",
+        "tonalRamp": [
+          "oklch(15% 0.0527 166.94)",
+          "oklch(26% 0.0527 166.94)",
+          "oklch(38% 0.0527 166.94)",
+          "oklch(49% 0.0527 166.94)",
+          "oklch(61% 0.0527 166.94)",
+          "oklch(72% 0.0527 166.94)",
+          "oklch(84% 0.0527 166.94)",
+          "oklch(95% 0.0527 166.94)"
+        ]
+      },
+      "herb-hover": {
+        "role": "primary",
+        "displayName": "Herb Hover",
+        "tonalRamp": [
+          "oklch(15% 0.0449 167.50)",
+          "oklch(26% 0.0449 167.50)",
+          "oklch(38% 0.0449 167.50)",
+          "oklch(49% 0.0449 167.50)",
+          "oklch(61% 0.0449 167.50)",
+          "oklch(72% 0.0449 167.50)",
+          "oklch(84% 0.0449 167.50)",
+          "oklch(95% 0.0449 167.50)"
+        ]
+      },
+      "terracotta": {
+        "role": "secondary",
+        "displayName": "Terracotta",
+        "tonalRamp": [
+          "oklch(15% 0.1441 36.53)",
+          "oklch(26% 0.1441 36.53)",
+          "oklch(38% 0.1441 36.53)",
+          "oklch(49% 0.1441 36.53)",
+          "oklch(61% 0.1441 36.53)",
+          "oklch(72% 0.1441 36.53)",
+          "oklch(84% 0.1441 36.53)",
+          "oklch(95% 0.1441 36.53)"
+        ]
+      },
+      "action": {
+        "role": "secondary",
+        "displayName": "Action",
+        "tonalRamp": [
+          "oklch(15% 0.1408 33.72)",
+          "oklch(26% 0.1408 33.72)",
+          "oklch(38% 0.1408 33.72)",
+          "oklch(49% 0.1408 33.72)",
+          "oklch(61% 0.1408 33.72)",
+          "oklch(72% 0.1408 33.72)",
+          "oklch(84% 0.1408 33.72)",
+          "oklch(95% 0.1408 33.72)"
+        ]
+      },
+      "action-hover": {
+        "role": "secondary",
+        "displayName": "Action Hover",
+        "tonalRamp": [
+          "oklch(15% 0.1267 33.63)",
+          "oklch(26% 0.1267 33.63)",
+          "oklch(38% 0.1267 33.63)",
+          "oklch(49% 0.1267 33.63)",
+          "oklch(61% 0.1267 33.63)",
+          "oklch(72% 0.1267 33.63)",
+          "oklch(84% 0.1267 33.63)",
+          "oklch(95% 0.1267 33.63)"
+        ]
+      },
+      "text-hover": {
+        "role": "secondary",
+        "displayName": "Text Hover",
+        "tonalRamp": [
+          "oklch(15% 0.1292 33.75)",
+          "oklch(26% 0.1292 33.75)",
+          "oklch(38% 0.1292 33.75)",
+          "oklch(49% 0.1292 33.75)",
+          "oklch(61% 0.1292 33.75)",
+          "oklch(72% 0.1292 33.75)",
+          "oklch(84% 0.1292 33.75)",
+          "oklch(95% 0.1292 33.75)"
+        ]
+      },
+      "saffron": {
+        "role": "tertiary",
+        "displayName": "Saffron",
+        "tonalRamp": [
+          "oklch(15% 0.1379 85.20)",
+          "oklch(26% 0.1379 85.20)",
+          "oklch(38% 0.1379 85.20)",
+          "oklch(49% 0.1379 85.20)",
+          "oklch(61% 0.1379 85.20)",
+          "oklch(72% 0.1379 85.20)",
+          "oklch(84% 0.1379 85.20)",
+          "oklch(95% 0.1379 85.20)"
+        ]
+      },
+      "cream": {
+        "role": "neutral",
+        "displayName": "Cream",
+        "tonalRamp": [
+          "oklch(15% 0.0208 79.10)",
+          "oklch(26% 0.0208 79.10)",
+          "oklch(38% 0.0208 79.10)",
+          "oklch(49% 0.0208 79.10)",
+          "oklch(61% 0.0208 79.10)",
+          "oklch(72% 0.0208 79.10)",
+          "oklch(84% 0.0208 79.10)",
+          "oklch(95% 0.0208 79.10)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "tonalRamp": [
+          "oklch(15% 0.0118 79.79)",
+          "oklch(26% 0.0118 79.79)",
+          "oklch(38% 0.0118 79.79)",
+          "oklch(49% 0.0118 79.79)",
+          "oklch(61% 0.0118 79.79)",
+          "oklch(72% 0.0118 79.79)",
+          "oklch(84% 0.0118 79.79)",
+          "oklch(95% 0.0118 79.79)"
+        ]
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "Field",
+        "tonalRamp": [
+          "oklch(15% 0.0082 91.48)",
+          "oklch(26% 0.0082 91.48)",
+          "oklch(38% 0.0082 91.48)",
+          "oklch(49% 0.0082 91.48)",
+          "oklch(61% 0.0082 91.48)",
+          "oklch(72% 0.0082 91.48)",
+          "oklch(84% 0.0082 91.48)",
+          "oklch(95% 0.0082 91.48)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0112 156.40)",
+          "oklch(26% 0.0112 156.40)",
+          "oklch(38% 0.0112 156.40)",
+          "oklch(49% 0.0112 156.40)",
+          "oklch(61% 0.0112 156.40)",
+          "oklch(72% 0.0112 156.40)",
+          "oklch(84% 0.0112 156.40)",
+          "oklch(95% 0.0112 156.40)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0220 145.23)",
+          "oklch(26% 0.0220 145.23)",
+          "oklch(38% 0.0220 145.23)",
+          "oklch(49% 0.0220 145.23)",
+          "oklch(61% 0.0220 145.23)",
+          "oklch(72% 0.0220 145.23)",
+          "oklch(84% 0.0220 145.23)",
+          "oklch(95% 0.0220 145.23)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "tonalRamp": [
+          "oklch(15% 0.0336 105.20)",
+          "oklch(26% 0.0336 105.20)",
+          "oklch(38% 0.0336 105.20)",
+          "oklch(49% 0.0336 105.20)",
+          "oklch(61% 0.0336 105.20)",
+          "oklch(72% 0.0336 105.20)",
+          "oklch(84% 0.0336 105.20)",
+          "oklch(95% 0.0336 105.20)"
+        ]
+      },
+      "field-border": {
+        "role": "neutral",
+        "displayName": "Field Border",
+        "tonalRamp": [
+          "oklch(15% 0.0313 140.46)",
+          "oklch(26% 0.0313 140.46)",
+          "oklch(38% 0.0313 140.46)",
+          "oklch(49% 0.0313 140.46)",
+          "oklch(61% 0.0313 140.46)",
+          "oklch(72% 0.0313 140.46)",
+          "oklch(84% 0.0313 140.46)",
+          "oklch(95% 0.0313 140.46)"
+        ]
+      },
+      "chip-border": {
+        "role": "neutral",
+        "displayName": "Chip Border",
+        "tonalRamp": [
+          "oklch(15% 0.0299 158.94)",
+          "oklch(26% 0.0299 158.94)",
+          "oklch(38% 0.0299 158.94)",
+          "oklch(49% 0.0299 158.94)",
+          "oklch(61% 0.0299 158.94)",
+          "oklch(72% 0.0299 158.94)",
+          "oklch(84% 0.0299 158.94)",
+          "oklch(95% 0.0299 158.94)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "tonalRamp": [
+          "oklch(15% 0.0226 112.27)",
+          "oklch(26% 0.0226 112.27)",
+          "oklch(38% 0.0226 112.27)",
+          "oklch(49% 0.0226 112.27)",
+          "oklch(61% 0.0226 112.27)",
+          "oklch(72% 0.0226 112.27)",
+          "oklch(84% 0.0226 112.27)",
+          "oklch(95% 0.0226 112.27)"
+        ]
+      },
+      "selected": {
+        "role": "neutral",
+        "displayName": "Selected",
+        "tonalRamp": [
+          "oklch(15% 0.0216 118.23)",
+          "oklch(26% 0.0216 118.23)",
+          "oklch(38% 0.0216 118.23)",
+          "oklch(49% 0.0216 118.23)",
+          "oklch(61% 0.0216 118.23)",
+          "oklch(72% 0.0216 118.23)",
+          "oklch(84% 0.0216 118.23)",
+          "oklch(95% 0.0216 118.23)"
+        ]
+      },
+      "tray-action": {
+        "role": "neutral",
+        "displayName": "Tray Action",
+        "tonalRamp": [
+          "oklch(15% 0.0243 117.06)",
+          "oklch(26% 0.0243 117.06)",
+          "oklch(38% 0.0243 117.06)",
+          "oklch(49% 0.0243 117.06)",
+          "oklch(61% 0.0243 117.06)",
+          "oklch(72% 0.0243 117.06)",
+          "oklch(84% 0.0243 117.06)",
+          "oklch(95% 0.0243 117.06)"
+        ]
+      },
+      "scene": {
+        "role": "neutral",
+        "displayName": "Scene",
+        "tonalRamp": [
+          "oklch(15% 0.0328 85.48)",
+          "oklch(26% 0.0328 85.48)",
+          "oklch(38% 0.0328 85.48)",
+          "oklch(49% 0.0328 85.48)",
+          "oklch(61% 0.0328 85.48)",
+          "oklch(72% 0.0328 85.48)",
+          "oklch(84% 0.0328 85.48)",
+          "oklch(95% 0.0328 85.48)"
+        ]
+      },
+      "ready": {
+        "role": "tertiary",
+        "displayName": "Ready",
+        "tonalRamp": [
+          "oklch(15% 0.0209 134.09)",
+          "oklch(26% 0.0209 134.09)",
+          "oklch(38% 0.0209 134.09)",
+          "oklch(49% 0.0209 134.09)",
+          "oklch(61% 0.0209 134.09)",
+          "oklch(72% 0.0209 134.09)",
+          "oklch(84% 0.0209 134.09)",
+          "oklch(95% 0.0209 134.09)"
+        ]
+      },
+      "check": {
+        "role": "tertiary",
+        "displayName": "Check",
+        "tonalRamp": [
+          "oklch(15% 0.0645 91.81)",
+          "oklch(26% 0.0645 91.81)",
+          "oklch(38% 0.0645 91.81)",
+          "oklch(49% 0.0645 91.81)",
+          "oklch(61% 0.0645 91.81)",
+          "oklch(72% 0.0645 91.81)",
+          "oklch(84% 0.0645 91.81)",
+          "oklch(95% 0.0645 91.81)"
+        ]
+      },
+      "check-ink": {
+        "role": "tertiary",
+        "displayName": "Check Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0725 82.89)",
+          "oklch(26% 0.0725 82.89)",
+          "oklch(38% 0.0725 82.89)",
+          "oklch(49% 0.0725 82.89)",
+          "oklch(61% 0.0725 82.89)",
+          "oklch(72% 0.0725 82.89)",
+          "oklch(84% 0.0725 82.89)",
+          "oklch(95% 0.0725 82.89)"
+        ]
+      },
+      "missing": {
+        "role": "tertiary",
+        "displayName": "Missing",
+        "tonalRamp": [
+          "oklch(15% 0.0272 43.65)",
+          "oklch(26% 0.0272 43.65)",
+          "oklch(38% 0.0272 43.65)",
+          "oklch(49% 0.0272 43.65)",
+          "oklch(61% 0.0272 43.65)",
+          "oklch(72% 0.0272 43.65)",
+          "oklch(84% 0.0272 43.65)",
+          "oklch(95% 0.0272 43.65)"
+        ]
+      },
+      "missing-ink": {
+        "role": "tertiary",
+        "displayName": "Missing Ink",
+        "tonalRamp": [
+          "oklch(15% 0.1156 36.19)",
+          "oklch(26% 0.1156 36.19)",
+          "oklch(38% 0.1156 36.19)",
+          "oklch(49% 0.1156 36.19)",
+          "oklch(61% 0.1156 36.19)",
+          "oklch(72% 0.1156 36.19)",
+          "oklch(84% 0.1156 36.19)",
+          "oklch(95% 0.1156 36.19)"
+        ]
+      },
+      "notice": {
+        "role": "tertiary",
+        "displayName": "Notice",
+        "tonalRamp": [
+          "oklch(15% 0.0550 85.06)",
+          "oklch(26% 0.0550 85.06)",
+          "oklch(38% 0.0550 85.06)",
+          "oklch(49% 0.0550 85.06)",
+          "oklch(61% 0.0550 85.06)",
+          "oklch(72% 0.0550 85.06)",
+          "oklch(84% 0.0550 85.06)",
+          "oklch(95% 0.0550 85.06)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Arabic display",
+        "purpose": "Page headings with specific mobile overrides."
+      },
+      "body": {
+        "displayName": "Arabic body",
+        "purpose": "Tajawal paragraphs with comfortable leading."
+      },
+      "latin": {
+        "displayName": "Latin supporting",
+        "purpose": "English ingredient names and aliases using local Manrope."
+      },
+      "time": {
+        "displayName": "Recipe duration",
+        "purpose": "Large Manrope duration in the review panel."
+      }
+    },
+    "shadows": [
+      {
+        "name": "brand-card",
+        "value": "0 12px 32px #234b3c12",
+        "purpose": "Supplied generic card primitive; current page cards remain flat."
+      },
+      {
+        "name": "focus-separation",
+        "value": "0 0 0 3px var(--bc-cream)",
+        "purpose": "Cream separation around a 3px herb outline, with a 3px outline offset."
+      }
+    ],
+    "motion": [
+      {
+        "name": "button-transition",
+        "value": "transform 160ms ease, background 160ms ease",
+        "purpose": "Pill action hover and pressed feedback."
+      },
+      {
+        "name": "simulation",
+        "value": "850ms",
+        "purpose": "Normal simulated step duration; distinct from actual cooking time."
+      },
+      {
+        "name": "simulation-reduced",
+        "value": "100ms",
+        "purpose": "Reduced-motion simulation; CSS transitions and animated scene movement are suppressed."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop",
+        "value": "1000px"
+      },
+      {
+        "name": "mobile",
+        "value": "700px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main workflow action, including keyboard ingredient entry.",
+      "html": "<button class=\"ds-primary\" lang=\"ar\" dir=\"rtl\">أضف المكونات <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 5v14M5 12h14\"/></g></svg></button>",
+      "css": ".ds-primary{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;display:inline-flex;align-items:center;justify-content:center;gap:12px;font-weight:700;min-height:48px;padding:12px 24px;border:0;border-radius:999px;background:var(--bc-herb,#234b3c);color:var(--bc-cream,#fff6e8);cursor:pointer;transition:transform 160ms,background 160ms;}.ds-primary svg{width:21px;height:21px;}.ds-primary:hover{background:#193a2e;color:var(--bc-cream,#fff6e8);}.ds-primary:active{transform:translateY(1px);}.ds-primary:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}.ds-primary:disabled{opacity:.5;cursor:not-allowed;}@media(prefers-reduced-motion:reduce){.ds-primary{transition:none;}}"
+    },
+    {
+      "name": "Accent button",
+      "kind": "button",
+      "refersTo": "button-accent",
+      "description": "Supplied accent variant; primary workflows use herb.",
+      "html": "<button class=\"ds-accent\" lang=\"ar\" dir=\"rtl\">أضف المكونات <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 5v14M5 12h14\"/></g></svg></button>",
+      "css": ".ds-accent{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;display:inline-flex;align-items:center;justify-content:center;gap:12px;font-weight:700;min-height:48px;padding:12px 24px;border:0;border-radius:999px;background:var(--bc-action,#a63f29);color:var(--bc-cream,#fff6e8);cursor:pointer;transition:transform 160ms,background 160ms;}.ds-accent svg{width:21px;height:21px;}.ds-accent:hover{background:#8c321f;color:var(--bc-cream,#fff6e8);}.ds-accent:active{transform:translateY(1px);}.ds-accent:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}.ds-accent:disabled{opacity:.5;cursor:not-allowed;}@media(prefers-reduced-motion:reduce){.ds-accent{transition:none;}}"
+    },
+    {
+      "name": "Native field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Labelled field with the corrected opaque placeholder.",
+      "html": "<label class=\"ds-field\" lang=\"ar\" dir=\"rtl\">اسم المكوّن<input class=\"ds-input\" placeholder=\"اكتب اسم المكوّن\" /></label>",
+      "css": ".ds-field{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;display:grid;gap:6px;font-weight:500;color:var(--bc-ink,#232925);}.ds-input{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;min-height:44px;padding:10px 12px;border:1px solid #8a9987;border-radius:12px;background:#fffdf7;color:var(--bc-ink,#232925);caret-color:var(--bc-action,#a63f29);max-width:100%;}.ds-input::placeholder{color:var(--muted,#596459);opacity:1;}.ds-input:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}"
+    },
+    {
+      "name": "Main navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Current route uses bold text and an underline border.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"القائمة الرئيسية\" lang=\"ar\" dir=\"rtl\"><a class=\"ds-nav-link\" href=\"#pantry\" aria-current=\"page\">مطبخي</a><a class=\"ds-nav-link\" href=\"#recipes\">وصفاتي المقترحة</a><a class=\"ds-nav-link\" href=\"#saved\">المحفوظات</a></nav>",
+      "css": ".ds-nav{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;display:flex;align-items:center;gap:32px;flex-wrap:wrap;}.ds-nav-link{display:flex;align-items:center;min-height:44px;border-bottom:2px solid transparent;color:var(--bc-herb,#234b3c);text-decoration:none;text-underline-offset:5px;}.ds-nav-link[aria-current=\"page\"]{border-bottom-color:var(--bc-herb,#234b3c);font-weight:700;}.ds-nav-link:hover{text-decoration:underline;}.ds-nav-link:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}@media(max-width:700px){.ds-nav{gap:8px;justify-content:space-between;font-size:14px;}}"
+    },
+    {
+      "name": "Filter chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Outlined and pressed chip states.",
+      "html": "<div class=\"ds-chips\" lang=\"ar\" dir=\"rtl\"><button class=\"ds-chip\" aria-pressed=\"false\">بدون بيض</button><button class=\"ds-chip\" aria-pressed=\"true\">بدون لحوم</button></div>",
+      "css": ".ds-chips{display:flex;gap:8px;flex-wrap:wrap;}.ds-chip{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;font-size:14px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 12px;border:1px solid #65796d;border-radius:999px;background:transparent;color:var(--bc-herb,#234b3c);cursor:pointer;}.ds-chip[aria-pressed=\"true\"]{background:var(--bc-herb,#234b3c);color:var(--bc-cream,#fff6e8);}.ds-chip:hover:not(:disabled){color:#9a3d29;}.ds-chip:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}"
+    },
+    {
+      "name": "Availability badges",
+      "kind": "chip",
+      "refersTo": "status-ready",
+      "description": "Noninteractive badges retain explicit availability language.",
+      "html": "<div class=\"ds-statuses\" lang=\"ar\" dir=\"rtl\"><span class=\"ds-status ds-ready\">جاهزة بالمكونات</span><span class=\"ds-status ds-check\">راجع الكميات</span><span class=\"ds-status ds-missing\">تحتاج إضافات</span></div>",
+      "css": ".ds-statuses{display:flex;gap:8px;flex-wrap:wrap;}.ds-status{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;font-size:14px;padding:6px 12px;border-radius:999px;}.ds-ready{background:#e4eddf;color:var(--bc-herb,#234b3c);}.ds-check{background:#f7e7b7;color:#59420f;}.ds-missing{background:#f5dfd6;color:#85351f;}"
+    },
+    {
+      "name": "Ingredient choice",
+      "kind": "card",
+      "refersTo": "ingredient-card",
+      "description": "Supplied ingredient SVG with a real button selection state.",
+      "html": "<button class=\"ds-ingredient\" lang=\"ar\" dir=\"rtl\" aria-pressed=\"false\"><span class=\"ds-art\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100\" height=\"100\" viewBox=\"0 0 100 100\"><path fill=\"#C65B3D\" d=\"M27 38C7 42 8 86 43 92C78 101 100 69 87 45Q75 27 57 37Q42 27 27 38Z\"/><path fill=\"#234B3C\" d=\"m50 40-18-9 14 1 3-16 6 16 17-4-13 13 9 9-18-5-12 9Z\"/></svg></span><strong>طماطم</strong><small lang=\"en\">Tomato</small><span class=\"ds-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 5v14M5 12h14\"/></g></svg></span></button>",
+      "css": ".ds-ingredient{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;position:relative;display:flex;flex-direction:column;align-items:center;min-height:170px;width:180px;padding:16px 8px 18px;border:1px solid var(--line,#d7d6bd);border-radius:24px;background:var(--paper,#fffaf2);color:var(--bc-ink,#232925);cursor:pointer;}.ds-art svg{width:90px;height:86px;}.ds-ingredient strong{font-size:18px;}.ds-ingredient small{font-family:Manrope,sans-serif;font-size:12px;line-height:1.6;color:var(--muted,#596459);}.ds-mark{position:absolute;top:8px;inset-inline-end:8px;width:24px;height:24px;display:grid;place-items:center;border-radius:50%;background:var(--paper,#fffaf2);}.ds-mark svg{width:16px;height:16px;}.ds-ingredient[aria-pressed=\"true\"]{border:2px solid var(--bc-herb,#234b3c);background:#e9eddd;}.ds-ingredient:hover:not(:disabled){color:#9a3d29;}.ds-ingredient:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}@media(max-width:700px){.ds-ingredient{min-height:144px;padding:12px 4px;}.ds-art svg{width:70px;height:70px;}.ds-ingredient strong{font-size:16px;}}"
+    },
+    {
+      "name": "Recipe information card",
+      "kind": "card",
+      "refersTo": "recipe-card",
+      "description": "Self-contained card information region; production adds its original procedural PNG cover above.",
+      "html": "<article class=\"ds-recipe\" lang=\"ar\" dir=\"rtl\"><div class=\"ds-recipe-info\"><h2>شكشوكة</h2><p class=\"ds-recipe-en\" lang=\"en\">Egyptian-style shakshuka</p><p>بيض في صلصة الطماطم والفلفل.</p><p class=\"ds-recipe-meta\">40 دقيقة</p><a class=\"ds-recipe-action\" href=\"#review\">راجع الوصفة</a></div></article>",
+      "css": ".ds-recipe{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;max-width:460px;overflow:hidden;border:1px solid var(--line,#d7d6bd);border-radius:24px;background:var(--paper,#fffaf2);color:var(--bc-ink,#232925);}.ds-recipe-info{padding:28px;}.ds-recipe h2{font-size:26px;line-height:1.35;font-weight:700;color:var(--bc-herb,#234b3c);margin:0;}.ds-recipe p{line-height:1.75;margin:10px 0;}.ds-recipe-en{font-family:Manrope,sans-serif;font-size:14px;color:var(--muted,#596459);}.ds-recipe-meta{font-weight:700;color:var(--bc-herb,#234b3c);}.ds-recipe-action{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;margin-top:16px;border-radius:999px;background:var(--bc-herb,#234b3c);color:var(--bc-cream,#fff6e8);font-weight:700;text-decoration:none;transition:transform 160ms,background 160ms;}.ds-recipe-action:hover{background:#193a2e;}.ds-recipe-action:active{transform:translateY(1px);}.ds-recipe-action:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}@media(max-width:700px){.ds-recipe-info{padding:24px;}.ds-recipe h2{font-size:24px;}}@media(prefers-reduced-motion:reduce){.ds-recipe-action{transition:none;}}"
+    },
+    {
+      "name": "Cooking step panel",
+      "kind": "custom",
+      "refersTo": "step-panel",
+      "description": "Sage instructions with a separate statement of actual cooking time.",
+      "html": "<aside class=\"ds-step\" lang=\"ar\" dir=\"rtl\"><span class=\"ds-step-count\">1 / 6</span><h2>أضف نكهة جديدة</h2><p class=\"ds-step-instruction\">جهّز الخضار ودفّئ الزيت في مقلاة على نار متوسطة.</p><button class=\"ds-step-action\">الخطوة التالية</button><small>وقت الوصفة الفعلي: 40 دقيقة. المحاكاة لا تدل على نضج الطعام.</small></aside>",
+      "css": ".ds-step{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;max-width:320px;padding:28px;border-radius:24px;background:#eceedd;color:var(--bc-ink,#232925);}.ds-step-count{display:block;margin-bottom:20px;font-family:Manrope,sans-serif;color:var(--muted,#596459);}.ds-step h2{font-size:26px;line-height:1.35;font-weight:700;margin:0;color:var(--bc-herb,#234b3c);}.ds-step-instruction{font-size:19px;line-height:1.75;margin:20px 0;}.ds-step small{display:block;font-size:14px;line-height:1.6;color:var(--muted,#596459);}.ds-step-action{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;width:100%;min-height:48px;padding:12px 24px;margin:20px 0;border:0;border-radius:999px;background:var(--bc-herb,#234b3c);color:var(--bc-cream,#fff6e8);font-weight:700;cursor:pointer;transition:transform 160ms,background 160ms;}.ds-step-action:hover{background:#193a2e;}.ds-step-action:active{transform:translateY(1px);}.ds-step-action:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}.ds-step-action:disabled{opacity:.5;cursor:not-allowed;}@media(max-width:700px){.ds-step{padding:24px;}.ds-step h2{font-size:24px;}}@media(prefers-reduced-motion:reduce){.ds-step-action{transition:none;}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The warm Egyptian kitchen",
+    "overview": "The supplied Bonyan Chef identity is the authority: a cream kitchen, herb green lettering, terracotta ingredient art, the supplied outlined logo, and generous rounded surfaces. Tajawal gives the Arabic interface its voice; Manrope supports English ingredient names and numerical emphasis. The atmosphere is welcoming and practical, with quiet dividers and clear actions.\n\nIngredient illustrations make the pantry approachable. The cooking experience uses actual stateful Three.js geometry, and its dish covers are original procedural PNG exports. Keep the identity assets and the simulation distinct in purpose. This document records the implemented local review build; PRODUCT.md and the kitchen surface contract retain product and screen-sequence authority.",
+    "keyCharacteristics": [
+      "Cream canvas, herb actions, terracotta food accents.",
+      "Arabic RTL with local Tajawal and Manrope fonts.",
+      "Supplied SVG identity and ingredient art, with rounded cards and pill actions.",
+      "Flat tonal panels around a stateful cooking scene.",
+      "Visible availability, preview and timing explanations."
+    ],
+    "rules": [
+      {
+        "name": "The Status Has Words Rule",
+        "body": "Color supports availability; it never replaces the explicit ready, quantity-check, missing or preview label.",
+        "section": "colors"
+      },
+      {
+        "name": "The Local Pairing Rule",
+        "body": "Preserve Tajawal for Arabic and Manrope for English labels and numerical emphasis; new surfaces inherit the same pairing.",
+        "section": "typography"
+      },
+      {
+        "name": "The Quiet Surface Rule",
+        "body": "Keep existing pantry, recipe and instruction surfaces flat; retain depth in the dish geometry and the visible keyboard focus treatment.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** preserve the supplied cream, herb and terracotta identity, outlined logo, SVG ingredient art and 24px card language.",
+      "**Do** keep Arabic RTL, local font pairing, visible keyboard focus and keyboard Add alternatives.",
+      "**Do** use written status and quantity explanations alongside semantic colors.",
+      "**Do** keep procedural dish covers consistent with the actual cooking geometry and exports.",
+      "**Do** preserve the 360px layout, scrolling ingredient tray and reduced-motion behavior."
+    ],
+    "donts": [
+      "**Don't** substitute generated visual comps or decorative ingredient art for the stateful cooking scene.",
+      "**Don't** imply that a preview changes pantry availability or that simulation timing measures cooking doneness.",
+      "**Don't** replace the supplied identity, fonts or rounded shapes with a new visual system.",
+      "**Don't** dim placeholders with opacity or add ambient shadows to the currently flat page cards."
+    ]
+  }
+}
