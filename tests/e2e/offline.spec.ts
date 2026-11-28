@@ -80,10 +80,9 @@ test("prepared production pack survives offline reload and never caches private 
 		.getByRole("link", { name: "وصفاتي المقترحة", exact: true })
 		.click();
 	await page
-		.locator(".recipe-card")
-		.filter({ has: page.getByRole("heading", { name: "شكشوكة", exact: true }) })
-		.getByRole("link", { name: "راجع الوصفة" })
+		.getByRole("button", { name: "عرض شكشوكة", exact: true })
 		.click();
+	await page.getByRole("button", { name: "راجع الوصفة", exact: true }).click();
 	await page.getByRole("button", { name: "ابدأ الطبخ", exact: true }).click();
 	await expect(page.locator("canvas")).toBeVisible();
 	for (const step of r.steps) {

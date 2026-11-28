@@ -5,6 +5,7 @@ import { bindBackButton } from "./lib/telegram";
 import { useInstall } from "./lib/install";
 import { PantryPage, Recommendations, Review, Saved } from "./KitchenPages";
 const Cook = lazy(() => import("./Cook"));
+const EgyptianMeals = lazy(() => import("./components/egyptian-meals"));
 const Admin = lazy(() => import("./admin/AdminApp"));
 const iconMarkup=import.meta.glob('./icons/*.svg',{query:'?raw',import:'default',eager:true}) as Record<string,string>;
 export function Icon({name}:{name:string}){return <span className="icon" aria-hidden="true" dangerouslySetInnerHTML={{__html:iconMarkup[`./icons/${name}.svg`]??''}}/>;}
@@ -152,6 +153,7 @@ export function App() {
 						مطبخي
 					</NavLink>
 					<NavLink to="/recommendations">وصفاتي المقترحة</NavLink>
+					<NavLink to="/meals">الوجبات المصرية</NavLink>
 					<NavLink to="/saved">
 						<Icon name="bookmark" />
 						المحفوظات
@@ -184,6 +186,7 @@ export function App() {
 					<Routes>
 						<Route path="/" element={<PantryPage />} />
 						<Route path="/recommendations" element={<Recommendations />} />
+						<Route path="/meals" element={<EgyptianMeals />} />
 						<Route path="/recipes/:id" element={<Review />} />
 						<Route path="/cook/:id" element={<Cook />} />
 						<Route path="/saved" element={<Saved />} />

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-10-27T03:38:21.452772+00:00",
+  "generatedAt": "2026-11-06T09:20:33.569062+00:00",
   "title": "Design System: Bonyan Chef",
   "extensions": {
     "colorMeta": {
@@ -383,6 +383,16 @@
         "name": "focus-separation",
         "value": "0 0 0 3px var(--bc-cream)",
         "purpose": "Cream separation around a 3px herb outline, with a 3px outline offset."
+      },
+      {
+        "name": "dish-orbit-plate",
+        "value": "drop-shadow(0 12px 10px #2329252b) drop-shadow(0 2px 3px #2329251a)",
+        "purpose": "Soft silhouette depth beneath transparent top-view dishes, without a circular border or background; existing page cards stay flat."
+      },
+      {
+        "name": "dish-orbit-panel",
+        "value": "0 22px 45px -30px #23292544",
+        "purpose": "Scoped separation of the carousel paper information panel from its pastel arc."
       }
     ],
     "motion": [
@@ -400,6 +410,31 @@
         "name": "simulation-reduced",
         "value": "100ms",
         "purpose": "Reduced-motion simulation; CSS transitions and animated scene movement are suppressed."
+      },
+      {
+        "name": "dish-orbit-exit",
+        "value": "620ms power2.in; rotation 50deg in travel direction",
+        "purpose": "Outgoing carousel plate around the off-center orbit."
+      },
+      {
+        "name": "dish-orbit-entry",
+        "value": "950ms power3.out; rotation from -50deg in travel direction to 0deg",
+        "purpose": "Incoming carousel plate; title lines use opposing 700ms power3.out wipes and information fades in over 500ms."
+      },
+      {
+        "name": "dish-orbit-thumbnail",
+        "value": "transform 600ms cubic-bezier(0.65, 0, 0.35, 1)",
+        "purpose": "Moves the visible thumbnail strip; removed under reduced motion."
+      },
+      {
+        "name": "dish-orbit-scroll",
+        "value": "440px per transition; finite sequence",
+        "purpose": "Only /meals opts into pinning. Requires actual container width >=760px, viewport width >=760px and height >=650px, and reduced motion disabled. Pin cleanup runs when conditions change. Embedded recommendations use ordinary scrolling."
+      },
+      {
+        "name": "dish-orbit-reduced",
+        "value": "immediate selection; no orbit, pin or pager/thumbnail transition",
+        "purpose": "Preserves all carousel selection controls and ordinary document scrolling under reduced motion."
       }
     ],
     "breakpoints": [
@@ -410,6 +445,16 @@
       {
         "name": "mobile",
         "value": "700px"
+      },
+      {
+        "name": "dish-orbit-container",
+        "value": "760px",
+        "purpose": "Actual container width controls desktop composition versus the stacked flow; also gates pinning."
+      },
+      {
+        "name": "dish-orbit-pin-height",
+        "value": "650px",
+        "purpose": "Minimum viewport height for optional finite desktop pinning; width and motion gates also apply."
       }
     ]
   },
@@ -485,6 +530,14 @@
       "description": "Sage instructions with a separate statement of actual cooking time.",
       "html": "<aside class=\"ds-step\" lang=\"ar\" dir=\"rtl\"><span class=\"ds-step-count\">1 / 6</span><h2>أضف نكهة جديدة</h2><p class=\"ds-step-instruction\">جهّز الخضار ودفّئ الزيت في مقلاة على نار متوسطة.</p><button class=\"ds-step-action\">الخطوة التالية</button><small>وقت الوصفة الفعلي: 40 دقيقة. المحاكاة لا تدل على نضج الطعام.</small></aside>",
       "css": ".ds-step{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;max-width:320px;padding:28px;border-radius:24px;background:#eceedd;color:var(--bc-ink,#232925);}.ds-step-count{display:block;margin-bottom:20px;font-family:Manrope,sans-serif;color:var(--muted,#596459);}.ds-step h2{font-size:26px;line-height:1.35;font-weight:700;margin:0;color:var(--bc-herb,#234b3c);}.ds-step-instruction{font-size:19px;line-height:1.75;margin:20px 0;}.ds-step small{display:block;font-size:14px;line-height:1.6;color:var(--muted,#596459);}.ds-step-action{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;width:100%;min-height:48px;padding:12px 24px;margin:20px 0;border:0;border-radius:999px;background:var(--bc-herb,#234b3c);color:var(--bc-cream,#fff6e8);font-weight:700;cursor:pointer;transition:transform 160ms,background 160ms;}.ds-step-action:hover{background:#193a2e;}.ds-step-action:active{transform:translateY(1px);}.ds-step-action:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}.ds-step-action:disabled{opacity:.5;cursor:not-allowed;}@media(max-width:700px){.ds-step{padding:24px;}.ds-step h2{font-size:24px;}}@media(prefers-reduced-motion:reduce){.ds-step-action{transition:none;}}"
+    },
+    {
+      "name": "Dish orbit information panel",
+      "kind": "custom",
+      "refersTo": "dish-orbit-panel",
+      "description": "Static information-panel excerpt of the Egyptian dish orbit surface. Production pairs it with the circular plate, opposing title wipes, arc and thumbnails. Real recipe review, save and feedback use the catalog adapter.",
+      "html": "<aside class=\"ds-orbit-panel\" lang=\"ar\" dir=\"rtl\"><div class=\"ds-orbit-tabs\" role=\"tablist\" aria-label=\"تفاصيل الوجبة\"><button id=\"ds-orbit-overview\" role=\"tab\" aria-selected=\"true\" aria-controls=\"ds-orbit-content\">عن الطبق</button><button role=\"tab\" aria-selected=\"false\" tabindex=\"-1\">المكونات</button></div><div id=\"ds-orbit-content\" role=\"tabpanel\" aria-labelledby=\"ds-orbit-overview\"><strong>بنيان شيف</strong><p class=\"ds-orbit-kitchen\">من اختيار المكونات إلى التقديم</p><p class=\"ds-orbit-desc\">بيض في صلصة الطماطم والفلفل.</p></div></aside>",
+      "css": ".ds-orbit-panel{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;width:257px;max-width:100%;padding:20px 22px;border-radius:20px;background:var(--paper,#fffaf2);color:var(--bc-ink,#232925);box-shadow:0 22px 45px -30px #23292544;}.ds-orbit-tabs{display:flex;gap:22px;margin-bottom:18px;border-bottom:1px solid var(--line,#d7d6bd);}.ds-orbit-tabs button{font:inherit;font-size:14px;min-height:44px;padding:0;background:none;border:0;border-bottom:2px solid transparent;color:var(--muted,#596459);cursor:pointer;}.ds-orbit-tabs button[aria-selected=\"true\"]{color:var(--bc-herb,#234b3c);border-bottom-color:var(--bc-herb,#234b3c);font-weight:700;}.ds-orbit-panel strong{font-size:21px;line-height:1.35;}.ds-orbit-kitchen{font-size:12px;color:var(--muted,#596459);margin:4px 0 16px;}.ds-orbit-desc{font-size:15px;line-height:1.65;min-height:100px;}.ds-orbit-tabs button:hover{color:var(--bc-herb,#234b3c);}.ds-orbit-tabs button:active{transform:translateY(1px);}.ds-orbit-tabs button:focus-visible{outline:2px solid var(--bc-herb,#234b3c);outline-offset:3px;}"
     }
   ],
   "narrative": {

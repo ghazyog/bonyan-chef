@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { lazy, useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router";
 import { useApp } from "./state";
 import {
@@ -17,6 +17,7 @@ import {
 } from "../shared/recommender";
 import { api } from "./lib/api";
 import type { Recipe } from "../shared/domain";
+const EgyptianMealsCarousel = lazy(() => import("./components/egyptian-meals").then(module => ({ default: module.EgyptianMealsCarousel })));
 export function PantryPage() {
 	const {
 		catalog,
@@ -60,6 +61,7 @@ export function PantryPage() {
 						<br />
 						أخبرنا بما في مطبخك، ولنحضّر أكلة مصرية معًا.
 					</p>
+					<Link to="/meals" className="meals-browse-link">تصفّح الوجبات المصرية ←</Link>
 					<div className="entry">
 						<label className="sr-only" htmlFor="pantry-entry">
 							اكتب مكوناتك
@@ -353,13 +355,7 @@ function RecipeCard({ result }: { result: Recommendation }) {
 				<img
 					className="dish-cover"
                     onError={e=>{const fallback=`/dishes/${r.visual}.png`;if(!e.currentTarget.src.endsWith(fallback))e.currentTarget.src=fallback;}}
-					src={
-						r.cover
-							? r.cover.startsWith("/")
-								? r.cover
-								: `/img/${r.cover}`
-							: `/dishes/${r.visual}.png`
-					}
+					src={`/dishes/plates/${r.visual}.png`}
 					alt={`معاينة توضيحية: ${r.ar}`}
 					loading="lazy"
 				/>
@@ -556,11 +552,7 @@ export function Recommendations() {
 					</Link>
 				</div>
 			) : (
-				<div className="recipe-grid">
-					{ordered.map((r) => (
-						<RecipeCard key={r.recipe.id} result={r} />
-					))}
-				</div>
+				<EgyptianMealsCarousel recipes={ordered.map(r => r.recipe)} results={ordered} />
 			)}
 		</main>
 	);

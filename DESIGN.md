@@ -142,6 +142,16 @@ components:
     backgroundColor: "{colors.panel}"
     rounded: "{rounded.card}"
     padding: "28px"
+  dish-orbit-panel:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
+    rounded: "20px"
+    padding: "20px 22px"
+  dish-orbit-action:
+    backgroundColor: "{colors.herb}"
+    textColor: "{colors.cream}"
+    rounded: "{rounded.field}"
+    padding: "11px 18px"
 ---
 
 # Design System: Bonyan Chef
@@ -204,6 +214,8 @@ The Arabic hierarchy is broad and readable, with bold green headings, comfortabl
 
 **The Local Pairing Rule.** Preserve Tajawal for Arabic and Manrope for English labels and numerical emphasis; new surfaces inherit the same pairing.
 
+The Egyptian meals carousel pairs a lighter English dish name with a heavier Arabic name in the center of the composition. Its CSS requests weights 400 and 800 respectively while retaining the existing local fonts. Title sizes adapt to their content. Isolate slash-separated carousel counts with LTR `bdi` inside the Arabic interface; recommendation scores use natural Arabic wording such as “17 من 100”.
+
 ## Layout
 
 The document is Arabic RTL. Main content is centered within a 1240px maximum width, including 24px side padding; desktop vertical padding is 48px above and 80px below. The header uses the same centered alignment, a minimum height of 104px, a 190px logo and 44px navigation targets. Section spacing is mostly 24–48px, with compact gaps for related fields.
@@ -216,6 +228,10 @@ At 700px and below, main padding is 32px 18px 48px. Header navigation occupies a
 
 Panels use 28px padding by default, generally 24px on mobile; review instructions use 32px desktop padding. Keep flexible columns shrinkable and the tray within its parent. The reviewed 360px layout is the narrow-screen reference. Telegram safe-area variables pad the app edges; the footer includes both browser and Telegram bottom insets.
 
+The Egyptian meals carousel has its own responsive composition: circular plate on the left, paired titles and actions in the center, and an RTL information panel on the right, with a pastel arc and thumbnail navigation below. Its desktop canvas scales from 1040 by 580px within the available container. Below an actual container width of 760px it stacks the plate, titles, actions, information, thumbnails and caption in normal document flow. This component boundary is independent of the shell's 700px mobile breakpoint.
+
+Only the collection at `/meals` enables a finite pinned scroll sequence. Pinning requires an actual component width of at least 760px, a viewport at least 760px wide and 650px high, and reduced motion disabled. The pin releases after the last dish and is removed when those conditions stop matching. Embedded recommendations, narrow containers and reduced-motion mode retain ordinary page scrolling.
+
 ## Elevation & Depth
 
 The implemented screens primarily use flat color layers, thin borders and spacing. Ingredient cards, recipe cards and sage panels have no ambient shadow. Food depth comes from the actual 3D scene. The supplied generic card primitive retains an ambient shadow token, but current page cards do not apply that primitive.
@@ -224,6 +240,8 @@ The implemented screens primarily use flat color layers, thin borders and spacin
 - **Focus separation:** `0 0 0 3px var(--bc-cream)` accompanies a 3px herb outline with a 3px offset in the final cascade.
 
 **The Quiet Surface Rule.** Keep existing pantry, recipe and instruction surfaces flat; retain depth in the dish geometry and the visible keyboard focus treatment.
+
+The dish orbit surface has a scoped exception: transparent dish images use `drop-shadow(0 12px 10px #2329252b) drop-shadow(0 2px 3px #2329251a)` and its information panel uses `0 22px 45px -30px #23292544`. These soft shadows separate the orbiting plate and paper panel from the arc; they do not change the existing flat card system. Do not add a circular border, background or clipping to the dish images.
 
 ## Shapes
 
@@ -245,7 +263,7 @@ Equipment and filter chips are outlined pills with a 44px minimum target, 14px t
 
 Ingredient choices are Paper cards with a thin Line border, centered supplied SVG art, a bold Arabic name, smaller English alias and circular plus/check marker. Default minimum height is 170px; selected choices use a 2px herb border and Selected fill. Mobile minimum height is 144px. Desktop art fits 90px by 86px, mobile art 70px square.
 
-Recipe cards clip original procedural dish PNG covers with `object-fit: cover`. Their information area uses 28px padding, reducing to 24px on mobile. A circular bookmark control sits over the cover, using saffron when saved. Include a title, English name, written availability badge, timing/match metadata, explanation and review action. Cards themselves have no hover lift; their controls carry interaction states.
+Recipe cards show the user's transparent dish PNGs with `object-fit: contain` and a soft silhouette shadow. Their information area uses 28px padding, reducing to 24px on mobile. A circular bookmark control sits over the cover, using saffron when saved. Include a title, English name, written availability badge, timing/match metadata, explanation and review action. Cards themselves have no hover lift; their controls carry interaction states.
 
 ### Inputs / Fields
 
@@ -260,6 +278,14 @@ Herb text links use a transparent 2px lower border at rest; the current route re
 The clipped scene contains real geometry. An inset pill with a dashed Field Border labels the drop target; the initial empty pan is valid before ingredients are added. Each 106px-wide tray tile combines supplied ingredient art with a full-width keyboard-accessible Add action. Added tiles fade to 0.55 opacity and their actions disable. The step panel uses the Panel fill, card radius, explicit step counter, instructions, full-width primary action and a separate statement of actual recipe duration.
 
 The normal simulated transition lasts 850ms, reduced to 100ms under reduced motion; CSS animations and transitions are removed and scene ingredient movement is suppressed in that mode. The result exposes rotate/reset, export and save actions. Procedural covers and exports must depict the corresponding dish, including the filled soup surfaces and visible separate potato slices. Keep missing-ingredient preview visibly labelled and preserve the usable text fallback when WebGL is unavailable.
+
+### Egyptian dish orbit carousel
+
+The reusable carousel and Egyptian catalog adapter present the eight published recipes on `/meals` and reuse the same composition for pantry recommendations. They retain the cream/herb identity, local font pairing and actual catalog content. A transparent top-view dish with a soft shadow, the lighter/heavier title pair, a softly colored arc and the right-hand information panel form this surface's signature. The panel uses the `dish-orbit-panel` treatment; its review action uses `dish-orbit-action`, a local rounded-rectangle variation on the main pill actions.
+
+GSAP moves outgoing and incoming plates around an off-center orbit, wipes the two title lines in opposing directions, fades the information and reshapes the arc. Reduced motion selects the next dish immediately and removes thumbnail/pager transitions and scroll pinning. Buttons, thumbnail choices, RTL arrow keys, Home/End and horizontal plate swipes provide equivalent selection routes; hidden dish content is inert and changes are announced. Keep visible focus, selected thumbnail/pager states and explicit information/ingredients tabs.
+
+The primary action opens the real recipe review; save and feedback use the existing device state. Recommendations retain their original ranking and quantity checks. All eight meals use the user's supplied transparent photographs; procedural renders remain load-error fallbacks. Captions identify illustrative imagery. Do not imply that carousel photography replaces the stateful cooking scene. Implementation and asset details live in `docs/dish-orbit-carousel.md`.
 
 ## Do's and Don'ts
 

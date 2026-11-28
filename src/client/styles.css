@@ -1,5 +1,32 @@
 @import "tailwindcss";
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--foreground);
+  --color-muted: var(--secondary);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--paper);
+  --color-card-foreground: var(--foreground);
+  --color-border: var(--line);
+  --color-input: var(--line);
+  --color-ring: var(--primary);
+  --color-accent: var(--secondary);
+  --color-accent-foreground: var(--foreground);
+  --color-popover: var(--paper);
+  --color-popover-foreground: var(--foreground);
+  --color-destructive: #a63f29;
+}
 :root {
+  --background: #fff6e8;
+  --foreground: #232925;
+  --primary: #234b3c;
+  --primary-foreground: #fff6e8;
+  --secondary: #e9eddd;
+  --muted-foreground: #596459;
+  --radius: .75rem;
 	font-family: Tajawal, Manrope, sans-serif;
 	color: #232925;
 	background: #fff6e8;
@@ -1179,7 +1206,8 @@ footer small {
 .dish-cover {
 	width: 100%;
 	height: 100%;
-	object-fit: cover;
+	object-fit: contain;
+	filter: drop-shadow(0 8px 8px #2329252b);
 }
 .recipe-art {
 	height: 240px;

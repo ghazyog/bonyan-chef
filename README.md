@@ -7,13 +7,14 @@ Arabic-first Egyptian meal recommendations and an interactive procedural 3D kitc
 Use Node 22+ and npm. In PowerShell:
 
 ```powershell
-cd "F:\My Projects\ZProjects\IRS Bonyan Chef\foundation\projects\tabkha"
+git clone https://github.com/ghazyog/bonyan-chef.git
+cd bonyan-chef
 npm ci
 npm run setup # first setup only: creates local secrets, migrates and inserts seed data
 npm run dev
 ```
 
-Open http://localhost:5174 and http://localhost:5174/admin. The owner screen offers local-only demo login. This workspace has already been initialized; use `npm run dev` directly. No Telegram token, Cloudflare login or paid API is needed to cook locally.
+Open http://localhost:5174, http://localhost:5174/meals and http://localhost:5174/admin. The owner screen offers local-only demo login. After first setup, use `npm run dev` directly. No Telegram token, Cloudflare login or paid API is needed to cook locally.
 
 `npm run setup` includes seeding. Do not use it as a general database reset. Seeds use insert-if-absent and do not overwrite owner edits. For later schema changes use `npm run db:generate`, inspect the new migration, then `npm run db:migrate:local`. Never remove applied migrations or valuable local state.
 
