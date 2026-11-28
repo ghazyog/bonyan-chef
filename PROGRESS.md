@@ -2,7 +2,7 @@
 
 ## 2026-11-28: GitHub upload
 
-- User authorized running the app and uploading its source to GitHub, selecting account `ghazyog`. Preparing private repository `bonyan-chef`; this does not deploy Cloudflare or connect Telegram.
+- User authorized running the app and uploading its source to GitHub, selecting account `ghazyog`. Created private repository https://github.com/ghazyog/bonyan-chef and pushed the application to `master`; this does not deploy Cloudflare or connect Telegram.
 - Local server started on port 5174. Both desktop/mobile meal browser tests passed. Upload candidate scan found no credential-pattern matches or sensitive environment files in tracked history; local secrets, database state and build output remain excluded.
 - Updated README with portable clone and first-run instructions. Personal editor workspace file excluded from upload.
 
