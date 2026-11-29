@@ -59,9 +59,9 @@ bot.post("/webhook", async (c) => {
 				await sendMessage(
 					c.env,
 					m.chat.id,
-					"أهلًا بك في بنيان شيف. اختر مكوناتك واكتشف وجبتك القادمة.",
+					"أهلًا بك في تغذية بنيان. سجّل وجباتك وتابع السعرات والماكروز اليومية.",
 					[
-						[{ text: "افتح المطبخ", web_app: { url: origin } }],
+						[{ text: "افتح سجل التغذية", web_app: { url: origin } }],
 						...(owner
 							? [[{ text: "لوحة التحكم", web_app: { url: `${origin}/admin` } }]]
 							: []),
@@ -71,7 +71,7 @@ bot.post("/webhook", async (c) => {
 		} else if (update.callback_query)
 			await botApi(c.env, "answerCallbackQuery", {
 				callback_query_id: update.callback_query.id,
-				text: "افتح المطبخ للمتابعة",
+				text: "افتح سجل التغذية للمتابعة",
 			});
 	} catch {
 		console.error("Bot update failed");

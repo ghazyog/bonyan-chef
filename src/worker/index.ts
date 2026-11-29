@@ -7,8 +7,11 @@ import * as schema from "./db/schema";
 import type { AppEnv } from "./env";
 import { loadSession } from "./auth";
 import { imageResponse } from "./images";
+import { estimateApi } from "./routes/estimate";
 import { auth } from "./routes/auth";
-import { catalog, getCatalog } from "./routes/catalog";
+import { catalog } from "./routes/catalog";
+import { mealsApi, findMeal, adminMeals } from "./routes/meals";
+import { plateUrl } from "../shared/nutrition";
 import { admin } from "./routes/admin";
 import { bot } from "./routes/bot";
 const app = new Hono<AppEnv>();
@@ -40,6 +43,9 @@ app.use("/api/admin/*", async (c, next) => {
 });
 app.route("/api", auth);
 app.route("/api", catalog);
+app.route("/api", mealsApi);
+app.route("/api", estimateApi);
+admin.route("/", adminMeals);
 app.route("/api/admin", admin);
 app.route("/bot", bot);
 app.get("/img/:key", (c) =>
@@ -52,13 +58,13 @@ app.get("/img/:key", (c) =>
 		: c.notFound(),
 );
 app.get("/manifest.webmanifest", async (c) => {
-	const data = await getCatalog(c);
+	const settings = await c.env.DB.prepare("SELECT name,tagline FROM settings WHERE id=1").first<{name:string;tagline:string}>();
 	return c.json(
 		{
 			id: "/",
-			name: data.settings.name,
-			short_name: "بنيان شيف",
-			description: data.settings.tagline,
+			name: settings?.name ?? "تغذية بنيان",
+			short_name: "تغذية بنيان",
+			description: settings?.tagline ?? "وجباتك وأهدافك الغذائية اليومية",
 			lang: "ar",
 			dir: "rtl",
 			start_url: "/",
@@ -87,8 +93,8 @@ app.get("/manifest.webmanifest", async (c) => {
 				},
 			],
 			shortcuts: [
-				{ name: "مطبخي", url: "/" },
-				{ name: "وصفاتي المحفوظة", url: "/saved" },
+				{ name: "سجل التغذية", url: "/diary" },
+				{ name: "اختيار وجبة", url: "/meals" },
 			],
 		},
 		200,
@@ -96,14 +102,13 @@ app.get("/manifest.webmanifest", async (c) => {
 	);
 });
 app.get("/recipes/:id", async (c) => {
-	const data = await getCatalog(c),
-		r = data.recipes.find((x) => x.id === c.req.param("id"));
-	if (!r) return c.text("الوصفة غير موجودة", 404);
+	const r = await findMeal(c, c.req.param("id"));
+	if (!r) return c.env.ASSETS.fetch(new URL("/", c.req.url));
 	const page = await c.env.ASSETS.fetch(new URL("/", c.req.url));
 	return new HTMLRewriter()
 		.on("title", {
 			element(el) {
-				el.setInnerContent(`${r.ar} | Bonyan Chef`);
+				el.setInnerContent(`${r.ar} | تغذية بنيان`);
 			},
 		})
 		.on('meta[property="og:title"]', {
@@ -116,6 +121,7 @@ app.get("/recipes/:id", async (c) => {
 				el.setAttribute("content", r.description);
 			},
 		})
+		.on('meta[property="og:image"]', { element(el) { el.setAttribute("content",new URL(plateUrl(r),c.req.url).href); } })
 		.transform(page);
 });
 app.notFound((c) => c.json({ error: "غير موجود" }, 404));

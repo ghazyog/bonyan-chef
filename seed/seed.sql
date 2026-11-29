@@ -1,4 +1,4 @@
-INSERT OR IGNORE INTO settings (id,name,tagline,color) VALUES (1,'بنيان شيف','Build your next meal.','#234B3C');
+INSERT OR IGNORE INTO settings (id,name,tagline,color) VALUES (1,'تغذية بنيان','وجباتك وأهدافك الغذائية اليومية','#234B3C');
 INSERT OR IGNORE INTO ingredients_catalog (id,data) VALUES ('tomato','{"id":"tomato","name":"Tomato","ar":"طماطم","visual":"tomato","aliases":["tomatoes","طماطماية"],"tags":[],"units":["g","kg"],"form":"raw"}');
 INSERT OR IGNORE INTO ingredients_catalog (id,data) VALUES ('egg','{"id":"egg","name":"Egg","ar":"بيض","visual":"egg","aliases":["eggs","بيضة"],"tags":["egg"],"units":["piece"],"form":"raw"}');
 INSERT OR IGNORE INTO ingredients_catalog (id,data) VALUES ('onion','{"id":"onion","name":"Onion","ar":"بصل","visual":"onion","aliases":["onions"],"tags":[],"units":["g","kg"],"form":"raw"}');

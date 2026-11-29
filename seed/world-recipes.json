@@ -1,0 +1,430 @@
+[
+  {
+    "id": "burger",
+    "ar": "تشيز برجر",
+    "name": "Cheeseburger",
+    "cuisine": "أمريكي",
+    "diet": "meat",
+    "budget": "standard",
+    "parts": {
+      "sr-171793": 100,
+      "ing-18350": 55,
+      "ing-1009": 18,
+      "fresh-tomato": 20,
+      "fresh-onion": 10
+    }
+  },
+  {
+    "id": "mujadara",
+    "ar": "مجدّرة",
+    "name": "Mujadara",
+    "cuisine": "شامي",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "lentil": 125,
+      "rice": 100,
+      "onion": 45,
+      "oil": 7,
+      "cumin": 1
+    }
+  },
+  {
+    "id": "steak",
+    "ar": "ستيك ريب آي مشوي",
+    "name": "Grilled ribeye",
+    "cuisine": "أمريكي",
+    "diet": "animal",
+    "budget": "premium",
+    "parts": {
+      "ing-23197": 180,
+      "salt": 0.6
+    }
+  },
+  {
+    "id": "gazpacho",
+    "ar": "جازباتشو بالطماطم",
+    "name": "Gazpacho",
+    "cuisine": "إسباني",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "fresh-tomato": 200,
+      "ing-11205": 50,
+      "pepper": 25,
+      "oil": 6,
+      "garlic": 2,
+      "water": 40
+    }
+  },
+  {
+    "id": "dal",
+    "ar": "دال العدس",
+    "name": "Masoor dal",
+    "cuisine": "هندي",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "lentil": 140,
+      "tomato": 40,
+      "onion": 20,
+      "sr-170924": 2,
+      "oil": 5,
+      "water": 70
+    }
+  },
+  {
+    "id": "taco",
+    "ar": "تاكو الفاصوليا السوداء",
+    "name": "Black bean tacos",
+    "cuisine": "مكسيكي",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "sr-173735": 100,
+      "ing-18363": 50,
+      "fresh-tomato": 30,
+      "cilantro": 4,
+      "lemon": 6
+    }
+  },
+  {
+    "id": "greek",
+    "ar": "سلطة يونانية بالفيتا",
+    "name": "Greek salad",
+    "cuisine": "يوناني",
+    "diet": "vegetarian",
+    "budget": "standard",
+    "parts": {
+      "fresh-tomato": 80,
+      "ing-11205": 80,
+      "ing-1019": 40,
+      "pepper": 30,
+      "oil": 6,
+      "fresh-onion": 10
+    }
+  },
+  {
+    "id": "tabbouleh",
+    "ar": "تبولة",
+    "name": "Tabbouleh",
+    "cuisine": "شامي",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "parsley": 50,
+      "ing-20013": 48,
+      "fresh-tomato": 45,
+      "fresh-onion": 12,
+      "lemon": 15,
+      "oil": 6
+    }
+  },
+  {
+    "id": "couscous",
+    "ar": "كسكس بالخضار والحمص",
+    "name": "Vegetable couscous",
+    "cuisine": "مغربي",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "ing-20029": 150,
+      "chickpea": 60,
+      "carrot": 40,
+      "tomato": 30,
+      "onion": 15,
+      "oil": 5,
+      "cumin": 1
+    }
+  },
+  {
+    "id": "paella",
+    "ar": "باييّا بالجمبري",
+    "name": "Shrimp paella",
+    "cuisine": "إسباني",
+    "diet": "meat",
+    "budget": "premium",
+    "parts": {
+      "rice": 150,
+      "ing-15151": 90,
+      "tomato": 30,
+      "pepper": 20,
+      "garlic": 2,
+      "oil": 6
+    }
+  },
+  {
+    "id": "salmon",
+    "ar": "سلمون مشوي بالملح",
+    "name": "Shiozake",
+    "cuisine": "ياباني",
+    "diet": "animal",
+    "budget": "premium",
+    "parts": {
+      "sr-171998": 140,
+      "salt": 1
+    }
+  },
+  {
+    "id": "pasta",
+    "ar": "مكرونة بصلصة الطماطم",
+    "name": "Pasta al pomodoro",
+    "cuisine": "إيطالي",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "pasta": 150,
+      "tomato": 100,
+      "oil": 6,
+      "garlic": 3
+    }
+  },
+  {
+    "id": "chicken",
+    "ar": "دجاج مشوي بالملح",
+    "name": "Salt-roasted chicken",
+    "cuisine": "دولي",
+    "diet": "animal",
+    "budget": "standard",
+    "parts": {
+      "thigh": 130,
+      "salt": 0.7
+    }
+  },
+  {
+    "id": "tortilla",
+    "ar": "عجّة بطاطس إسبانية",
+    "name": "Tortilla de patatas",
+    "cuisine": "إسباني",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "potato": 120,
+      "egg": 90,
+      "onion": 25,
+      "oil": 9,
+      "salt": 0.5
+    }
+  },
+  {
+    "id": "kabsa",
+    "ar": "كبسة دجاج",
+    "name": "Chicken kabsa",
+    "cuisine": "سعودي",
+    "diet": "meat",
+    "budget": "standard",
+    "parts": {
+      "rice": 165,
+      "thigh": 95,
+      "tomato": 35,
+      "onion": 20,
+      "oil": 5,
+      "sr-170919": 0.3,
+      "ing-2010": 0.4,
+      "cumin": 0.5
+    }
+  },
+  {
+    "id": "jollof",
+    "ar": "أرز جولوف",
+    "name": "Jollof rice",
+    "cuisine": "نيجيري",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "rice": 160,
+      "tomato": 65,
+      "pepper": 30,
+      "onion": 20,
+      "oil": 6,
+      "ing-11819": 1
+    }
+  },
+  {
+    "id": "adas",
+    "ar": "شوربة عدس تركية",
+    "name": "Mercimek çorbası",
+    "cuisine": "تركي",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "lentil": 110,
+      "carrot": 30,
+      "potato": 20,
+      "onion": 18,
+      "oil": 4,
+      "water": 95,
+      "ing-2028": 0.5
+    }
+  },
+  {
+    "id": "tunis",
+    "ar": "لبلابي",
+    "name": "Lablabi",
+    "cuisine": "تونسي",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "chickpea": 120,
+      "pita": 30,
+      "water": 100,
+      "garlic": 3,
+      "cumin": 1,
+      "lemon": 10,
+      "oil": 5,
+      "ing-11819": 1
+    }
+  },
+  {
+    "id": "ful-sudani",
+    "ar": "فول بالطريقة السودانية",
+    "name": "Sudanese ful with peanut butter",
+    "cuisine": "سوداني",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "fava": 150,
+      "ing-16098": 14,
+      "fresh-tomato": 35,
+      "fresh-onion": 15,
+      "lemon": 8
+    }
+  },
+  {
+    "id": "arroz",
+    "ar": "أرز وفاصوليا سوداء",
+    "name": "Arroz com feijão",
+    "cuisine": "برازيلي",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "rice": 125,
+      "sr-173735": 120,
+      "onion": 15,
+      "garlic": 2,
+      "oil": 4
+    }
+  },
+  {
+    "id": "menemen",
+    "ar": "مينيمين",
+    "name": "Menemen",
+    "cuisine": "تركي",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "egg": 90,
+      "tomato": 90,
+      "pepper": 35,
+      "oil": 5
+    }
+  },
+  {
+    "id": "iraq",
+    "ar": "تمن باقلاء بالدجاج",
+    "name": "Timman bagilla with chicken",
+    "cuisine": "عراقي",
+    "diet": "meat",
+    "budget": "standard",
+    "parts": {
+      "rice": 140,
+      "fava": 65,
+      "breast": 75,
+      "oil": 5
+    }
+  },
+  {
+    "id": "mafe",
+    "ar": "مافيه الدجاج بالفول السوداني",
+    "name": "Chicken mafé",
+    "cuisine": "سنغالي",
+    "diet": "meat",
+    "budget": "standard",
+    "parts": {
+      "breast": 95,
+      "ing-16098": 22,
+      "tomato": 65,
+      "carrot": 35,
+      "onion": 15,
+      "water": 65
+    }
+  },
+  {
+    "id": "patatas",
+    "ar": "بطاطس برافاس",
+    "name": "Patatas bravas",
+    "cuisine": "إسباني",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "potato": 170,
+      "tomato": 45,
+      "oil": 9,
+      "ing-2028": 1,
+      "garlic": 2
+    }
+  },
+  {
+    "id": "ratatouille",
+    "ar": "راتاتوي",
+    "name": "Ratatouille",
+    "cuisine": "فرنسي",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "sr-169229": 90,
+      "tomato": 80,
+      "pepper": 50,
+      "onion": 22,
+      "garlic": 3,
+      "oil": 7
+    }
+  },
+  {
+    "id": "maqluba",
+    "ar": "مقلوبة باذنجان ودجاج",
+    "name": "Chicken and aubergine maqluba",
+    "cuisine": "فلسطيني",
+    "diet": "meat",
+    "budget": "standard",
+    "parts": {
+      "rice": 130,
+      "sr-169229": 75,
+      "thigh": 90,
+      "oil": 7,
+      "sr-171315": 0.5
+    }
+  },
+  {
+    "id": "fattoush",
+    "ar": "فتوش",
+    "name": "Fattoush",
+    "cuisine": "لبناني",
+    "diet": "vegetarian",
+    "budget": "budget",
+    "parts": {
+      "fresh-tomato": 70,
+      "ing-11205": 70,
+      "pita": 28,
+      "parsley": 12,
+      "lemon": 15,
+      "oil": 6
+    }
+  },
+  {
+    "id": "chaufarice",
+    "ar": "أرز تشاوْفا بالدجاج",
+    "name": "Arroz chaufa de pollo",
+    "cuisine": "بيروفي",
+    "diet": "meat",
+    "budget": "standard",
+    "parts": {
+      "rice": 140,
+      "egg": 40,
+      "breast": 55,
+      "ing-16123": 6,
+      "oil": 4,
+      "ing-11216": 2
+    }
+  }
+]

@@ -1,116 +1,40 @@
 import { test, expect } from "@playwright/test";
-import { defaultPreferences } from "../../src/shared/domain";
-test("prepared production pack survives offline reload and never caches private endpoints", async ({
+test("the prepared production pack logs a plate and restores its diary offline", async ({
 	page,
 	context,
-	request,
 }) => {
-	test.skip(
-		!process.env.TEST_OFFLINE,
-		"Requires the built Worker on port 5175.",
-	);
+	test.skip(!process.env.TEST_OFFLINE, "Production service worker only");
 	test.setTimeout(120000);
-	const c = await (await request.get("/api/catalog")).json(),
-		r = c.recipes.find((x: any) => x.id === "shakshuka");
 	await page.goto("/");
-	await expect(
-		page.getByRole("heading", { name: "ماذا في مطبخك؟" }),
-	).toBeVisible();
 	await page.evaluate(() => navigator.serviceWorker.ready);
-	await page.evaluate(
-		({ r, p }) =>
-			localStorage.setItem(
-				"bc:device",
-				JSON.stringify({
-					version: 1,
-					pantry: r.ingredients.map((i: any) => ({
-						id: i.id,
-						amount: i.amount,
-						unit: i.unit,
-						confirmed: true,
-					})),
-					preferences: p,
-					shopping: [],
-					saved: [],
-					likes: {},
-				}),
-			),
-		{ r, p: defaultPreferences },
+	await page.getByRole("button", { name: "جهّز الوجبات دون اتصال" }).click();
+	await expect(page.locator(".offline-controls [role=status]")).toContainText(
+		"تم تجهيز",
+		{ timeout: 90000 },
 	);
-	await page
-		.getByRole("button", { name: "جهّز الطبخ دون اتصال", exact: true })
-		.click();
-	await expect(
-		page.getByRole("status").filter({ hasText: "تم تجهيز الطبخ دون اتصال" }),
-	).toBeVisible({ timeout: 60000 });
-	await page.evaluate(async () => {
-		await fetch("/api/auth/dev-login", {
-			method: "POST",
-			headers: { "content-type": "application/json" },
-			body: "{}",
-		});
-		await fetch("/api/admin/catalog");
-		await fetch("/api/catalog", {
-			headers: { Authorization: "Bearer intentionally-invalid-test" },
-		});
-	});
 	const cached = await page.evaluate(async () => {
-		const names = await caches.keys(),
-			urls = [];
-		for (const name of names)
-			for (const r of await (await caches.open(name)).keys())
-				urls.push(new URL(r.url).pathname);
-		return urls;
-	});
-	expect(
-		cached.some(
-			(u) =>
-				u.startsWith("/api/admin") ||
-				u.startsWith("/api/auth") ||
-				u.startsWith("/bot"),
-		),
-	).toBe(false);
-	expect(cached.some((u) => u.includes("KitchenScene"))).toBe(true);
-	await context.setOffline(true);
-	await page.reload();
-	await expect(
-		page.getByText("نسخة محفوظة دون اتصال", { exact: false }),
-	).toBeVisible();
-	await page
-		.getByRole("link", { name: "وصفاتي المقترحة", exact: true })
-		.click();
-	await page
-		.getByRole("button", { name: "عرض شكشوكة", exact: true })
-		.click();
-	await page.getByRole("button", { name: "راجع الوصفة", exact: true }).click();
-	await page.getByRole("button", { name: "ابدأ الطبخ", exact: true }).click();
-	await expect(page.locator("canvas")).toBeVisible();
-	for (const step of r.steps) {
-		for (const id of step.inputs) {
-			const ing = c.ingredients.find((i: any) => i.id === id);
-			await page
-				.getByRole("button", { name: `أضف ${ing.ar}`, exact: true })
-				.click();
+		const all = await caches.keys();
+		const paths = [] as string[];
+		for (const k of all) {
+			const c = await caches.open(k);
+			for (const r of await c.keys()) paths.push(new URL(r.url).pathname);
 		}
-		await page
-			.getByRole("button", {
-				name:
-					step.action === "plate"
-						? "قدّم الطبق"
-						: step.action === "cook"
-							? "حاكِ الطهي"
-							: "الخطوة التالية",
-				exact: true,
-			})
-			.click();
-		await expect(
-			page.getByRole("button", { name: "جارٍ التحضير…" }),
-		).toHaveCount(0);
-	}
-	await expect(
-		page.getByRole("heading", { name: "صُنعت باختياراتك." }),
-	).toBeVisible();
-	const download = page.waitForEvent("download");
-	await page.getByRole("button", { name: "تنزيل صورة الطبق" }).click();
-	await (await download).saveAs(".impeccable/review/offline-dish.png");
+		return paths;
+	});
+	expect(cached).toContain("/api/meals");
+	expect(cached).toContain("/food-data/foods.json");
+	expect(cached).toContain("/food-data/dishes.json");
+	expect(cached.filter((p) => p.startsWith("/dishes/plates/"))).toHaveLength(8);
+	expect(cached.some((p) => /^\/api\/(admin|auth)/.test(p))).toBe(false);
+	await context.setOffline(true);
+	await page.goto("/recipes/potato-tray");
+	await expect(page.locator(".detail-image img")).toBeVisible();
+	await page.getByRole("button", { name: "سجّل الوجبة" }).click();
+	await page.reload();
+	await expect(page.locator(".log-row")).toContainText("330 غ");
+	await page.goto("/atlas");
+	await expect(page.locator(".world-features img")).toHaveCount(3);
+	await page.getByRole("link", { name: /مجدّرة/ }).click();
+	await expect(page.locator(".kitchen-total")).toBeVisible();
+	await expect(page.locator(".mix-row").first()).toBeVisible();
 });

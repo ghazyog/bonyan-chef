@@ -3,6 +3,8 @@ import type * as schema from "./db/schema";
 
 export interface Env {
 	DB: D1Database;
+	OPENAI_API_KEY?: string;
+	PHOTO_LIMIT: RateLimit;
 	KV: KVNamespace;
 	ASSETS: Fetcher;
 	BOT_USERNAME: string;

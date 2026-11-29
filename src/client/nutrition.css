@@ -1,0 +1,1362 @@
+/* Bonyan Nutrition. All dish photos keep their original transparent silhouette. */
+.nut-app {
+	--herb: #244c3d;
+	--ink: #21392f;
+	--sub: #536358;
+	--stroke: #dcd6c4;
+	--cream: #fcf6e9;
+	--surface: #fffaf1;
+	--terra: #93422b;
+	--protein: #587d59;
+	--carbs: #ba842a;
+	--fat: #b65f42;
+	font:
+		500 16px / 1.55 Tajawal,
+		system-ui,
+		sans-serif;
+	color: var(--ink);
+	background: var(--cream);
+	min-height: 100svh;
+	display: flex;
+	flex-direction: column;
+}
+.nut-app #content-start {
+	flex: 1;
+	outline: none;
+}
+.nut-app h1,
+.nut-app h2,
+.nut-app h3 {
+	color: var(--ink);
+	letter-spacing: 0;
+}
+.nut-app h1 {
+	font-size: clamp(2.1rem, 4vw, 3.35rem);
+	line-height: 1.2;
+}
+.nut-app h2 {
+	font-size: clamp(1.5rem, 2.3vw, 2rem);
+	line-height: 1.35;
+}
+.nut-app h3 {
+	font-size: 1.15rem;
+}
+.nut-app bdi,
+.nut-app [dir="ltr"]:is(input) {
+	font-family: Manrope, Tajawal, sans-serif;
+	font-variant-numeric: tabular-nums;
+}
+.nut-app a:focus-visible,
+.nut-app button:focus-visible,
+.nut-app input:focus-visible,
+.nut-app select:focus-visible,
+.nut-app summary:focus-visible {
+	outline: 3px solid #ae711f;
+	outline-offset: 3px;
+}
+.nut-app a:hover {
+	text-decoration: underline;
+	text-underline-offset: 4px;
+}
+.skip-nav {
+	position: absolute;
+	inset-inline-start: 1rem;
+	top: -100px;
+	z-index: 10;
+	background: white;
+	padding: 12px;
+}
+.skip-nav:focus {
+	top: 4px;
+}
+.nut-header {
+	border-bottom: 1px solid var(--stroke);
+	background: var(--cream);
+}
+.header-inner,
+.nut-main,
+.nut-footer {
+	width: min(1180px, calc(100% - 64px));
+	margin-inline: auto;
+}
+.header-inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 30px;
+	min-height: 80px;
+}
+.nut-brand,
+.header-inner nav,
+.header-inner nav a,
+.text-link,
+.back-link,
+.feature-link,
+.solid-action,
+.serving,
+.date-trigger,
+.balance-top a,
+.day-control,
+.form-title,
+.action-strip,
+.section-title,
+.journal-links,
+.inline-notice,
+.sort-label,
+.layout-switch button {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+.nut-brand {
+	gap: 8px;
+	color: var(--herb);
+}
+.nut-brand:hover {
+	text-decoration: none !important;
+}
+.nut-brand img {
+	width: 44px;
+	height: 44px;
+	object-fit: contain;
+}
+.nut-brand span {
+	display: grid;
+	line-height: 1;
+}
+.nut-brand b {
+	font-weight: 700;
+	font-size: 28px;
+}
+.nut-brand small {
+	font:
+		700 11px / 1.3 Manrope,
+		sans-serif;
+	color: var(--herb);
+	letter-spacing: 0.06em;
+}
+.header-inner nav {
+	gap: 8px;
+}
+.header-inner nav a {
+	font-weight: 700;
+	color: var(--sub);
+	border-radius: 8px;
+	padding: 10px 16px;
+	min-height: 42px;
+}
+.header-inner nav a.active {
+	background: #e8eddf;
+	color: var(--herb);
+}
+.header-inner nav svg {
+	stroke-width: 1.7;
+}
+.nut-app .nut-main {
+	max-width: 1180px;
+	padding: 34px 0 46px;
+	margin: 0 auto;
+	min-height: 0;
+}
+.page-title,
+.section-title,
+.balance-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+}
+.page-title {
+	margin-bottom: 22px;
+}
+.page-title p,
+.form-page > p,
+.muted,
+.week-note,
+.empty-log p,
+.log-info span,
+.action-strip > span {
+	color: var(--sub);
+}
+.page-title p {
+	margin-top: 3px;
+}
+.day-control {
+	direction: rtl;
+	gap: 3px;
+	background: var(--surface);
+	border: 1px solid var(--stroke);
+	border-radius: 12px;
+	padding: 3px;
+}
+.nut-app .icon-button {
+	display: inline-grid;
+	place-items: center;
+	width: 42px;
+	height: 42px;
+	min-height: 42px;
+	padding: 0;
+	border-radius: 9px;
+	color: var(--herb);
+}
+.nut-app .icon-button:hover {
+	background: #ecebdc;
+}
+.date-trigger {
+	position: relative;
+	min-height: 42px;
+	cursor: pointer;
+	font-weight: 700;
+	margin: 0;
+	white-space: nowrap;
+}
+.date-trigger input {
+	position: absolute;
+	inset: 0;
+	opacity: 0;
+	width: 100%;
+	cursor: pointer;
+}
+.date-trigger input::-webkit-calendar-picker-indicator {
+	position: absolute;
+	inset: 0;
+	width: auto;
+	height: auto;
+	cursor: pointer;
+}
+.date-trigger:focus-within {
+	outline: 2px solid #aa7229;
+}
+.daily-spread,
+.log-spread,
+.detail-columns,
+.detail-spread {
+	display: grid;
+	gap: 20px;
+	align-items: stretch;
+}
+.daily-spread {
+	grid-template-columns: 1.05fr 1fr;
+}
+.balance,
+.feature-plate,
+.journal,
+.week-panel,
+.nutrition-facts,
+.portion-panel,
+.entry-form,
+.method-panel {
+	border-radius: 20px;
+}
+.balance {
+	background: var(--herb);
+	color: #fff9ed;
+	padding: 24px 28px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+.balance h2,
+.balance a,
+.balance small {
+	color: #fff9ed;
+}
+.balance h2,
+.week-panel h2,
+.journal h2 {
+	font-size: 1.55rem;
+}
+.balance-top a {
+	color: #edeac8;
+	font-size: 0.92rem;
+	font-weight: 700;
+	min-height: 36px;
+}
+.energy-line {
+	display: flex;
+	align-items: baseline;
+	gap: 10px;
+	margin: 13px 0 0;
+}
+.energy-line strong {
+	line-height: 1.1;
+	font-size: clamp(3rem, 5.6vw, 4.8rem);
+	font-weight: 700;
+	letter-spacing: -0.04em;
+}
+.energy-line > div {
+	font-size: 1.12rem;
+}
+.energy-line small,
+.balance-macro > small {
+	display: block;
+	color: #e4e8d8;
+	font-size: 0.82rem;
+}
+.balance-note {
+	color: #e1e7d6;
+	font-size: 0.92rem;
+	margin: 3px 0 16px;
+}
+.balance-macros,
+.macro-line {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 12px;
+}
+.balance-macros {
+	border-top: 1px solid #ffffff38;
+	padding-top: 14px;
+}
+.balance-macro > span,
+.macro-line dt {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+.balance-macro > span {
+	font-size: 0.91rem;
+	color: #f4f0e0;
+}
+.dot-protein,
+.dot-carbs,
+.dot-fat {
+	height: 8px;
+	width: 8px;
+	flex: none;
+	display: inline-block;
+	border-radius: 50%;
+	background: var(--protein);
+}
+.dot-carbs {
+	background: var(--carbs);
+}
+.dot-fat {
+	background: var(--fat);
+}
+.balance .protein {
+	--tone: #b8d69d;
+}
+.balance .carbs {
+	--tone: #efc86b;
+}
+.balance .fat {
+	--tone: #eea382;
+}
+.balance-macro i {
+	background: var(--tone);
+}
+.macro-number {
+	font-size: 1.46rem;
+	line-height: 1.5;
+}
+.macro-number small {
+	color: #e2e7d8;
+	font-size: 0.81rem;
+}
+.balance-macro progress {
+	appearance: none;
+	width: 100%;
+	height: 4px;
+	border: none;
+	border-radius: 4px;
+	background: #ffffff38;
+	overflow: hidden;
+	display: block;
+	margin: 2px 0 6px;
+}
+.balance-macro progress::-webkit-progress-bar {
+	background: #ffffff38;
+}
+.balance-macro progress::-webkit-progress-value {
+	background: var(--tone);
+}
+.balance-macro progress::-moz-progress-bar {
+	background: var(--tone);
+}
+.feature-plate {
+	min-width: 0;
+	background: #edddbb;
+	color: var(--ink);
+	display: grid;
+	grid-template-columns: 0.95fr 1.05fr;
+	align-items: center;
+	position: relative;
+	isolation: isolate;
+	overflow: hidden;
+	padding: 25px 23px;
+}
+.feature-plate:hover,
+.nut-app .tile-link:hover {
+	text-decoration: none;
+}
+.feature-plate:hover .feature-link,
+.meal-tile:hover h2 {
+	text-decoration: underline;
+}
+.feature-copy {
+	position: relative;
+	z-index: 1;
+	min-width: 0;
+}
+.feature-copy h2 {
+	font-size: clamp(1.65rem, 2.8vw, 2.5rem);
+	line-height: 1.21;
+	margin: 10px 0;
+}
+.feature-copy p {
+	color: #435044;
+	font-size: 0.97rem;
+}
+.feature-link {
+	margin-top: 20px;
+	color: #643b26;
+	font-weight: 700;
+}
+.feature-img,
+.detail-image,
+.tile-image,
+.log-thumb {
+	display: grid;
+	place-items: center;
+	min-width: 0;
+}
+.nut-plate {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 1;
+	object-fit: cover;
+	transform: scale(1.12);
+	border: 0;
+	background: none;
+	filter: drop-shadow(0 9px 7px #352b1a30);
+	pointer-events: none;
+}
+.nut-plate.uploaded {
+	object-fit: contain;
+	transform: none;
+}
+.feature-img {
+	margin-inline: -10px -15px;
+}
+.feature-img .nut-plate {
+	transform: scale(1.24);
+}
+.feature-img .uploaded {
+	transform: none;
+}
+.plate-unavailable {
+	display: grid;
+	place-items: center;
+	min-height: 55px;
+	color: var(--sub);
+}
+.feature-text {
+	display: flex;
+	flex-wrap: wrap;
+	align-content: center;
+	gap: 1rem;
+}
+.log-spread {
+	grid-template-columns: 1.55fr 1fr;
+	margin-top: 22px;
+	align-items: start;
+}
+.journal,
+.week-panel,
+.portion-panel,
+.nutrition-facts,
+.entry-form,
+.method-panel {
+	border: 1px solid var(--stroke);
+	padding: 24px;
+	background: var(--surface);
+}
+.nut-main .solid-action,
+.nut-main button.solid-action {
+	display: inline-flex;
+	justify-content: center;
+	background: var(--terra);
+	color: white;
+	font-weight: 700;
+	border-radius: 10px;
+	padding: 10px 17px;
+	min-height: 44px;
+	text-decoration: none;
+	line-height: 1.4;
+}
+.nut-main .solid-action:hover,
+.nut-main button.solid-action:hover {
+	background: #763520;
+	color: white;
+	text-decoration: none;
+}
+.nut-main .text-link,
+.nut-main .back-link,
+.nut-app .nut-footer a {
+	color: var(--herb);
+	font-weight: 700;
+	width: fit-content;
+	min-height: 44px;
+	padding: 2px 0;
+}
+.nut-main .text-link:hover,
+.nut-main .back-link:hover {
+	text-decoration: underline;
+}
+.empty-log,
+.log-row,
+.entry-identity {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+}
+.empty-log {
+	padding-block: 26px;
+	border-block: 1px solid var(--stroke);
+	margin-block: 16px 6px;
+}
+.empty-log > svg {
+	flex: none;
+	color: #6b795b;
+}
+.empty-log h3 {
+	margin-bottom: 3px;
+}
+.journal-links {
+	align-items: start;
+	flex-wrap: wrap;
+	justify-content: space-between;
+}
+.journal-links details {
+	min-width: min(175px, 100%);
+	flex: 1 1 auto;
+}
+.journal-links summary {
+	text-align: end;
+}
+.nut-app summary {
+	font-weight: 700;
+	cursor: pointer;
+	padding-block: 10px;
+	min-height: 44px;
+	color: var(--herb);
+}
+.log-group {
+	margin-top: 12px;
+}
+.log-group h3 {
+	font-size: 1rem;
+	color: var(--sub);
+	margin-top: 16px;
+}
+.log-row {
+	border-bottom: 1px solid var(--stroke);
+	padding: 6px 0;
+	min-height: 64px;
+}
+.log-thumb {
+	width: 52px;
+	flex: none;
+}
+.log-info {
+	flex: 1;
+	min-width: 0;
+}
+.log-info strong,
+.log-info span {
+	display: block;
+}
+.log-info span,
+.log-row small {
+	font-size: 0.85rem;
+}
+.week-panel .muted {
+	font-size: 0.93rem;
+	margin: 0 0 10px;
+}
+.segment,
+.portion-choices {
+	display: flex;
+	align-items: center;
+	gap: 3px;
+	flex-wrap: wrap;
+}
+.segment {
+	width: fit-content;
+	max-width: 100%;
+	padding: 3px;
+	border-radius: 9px;
+	background: #eceadd;
+}
+.nut-main .segment button,
+.nut-main .portion-choices button {
+	min-height: 38px;
+	border-radius: 7px;
+	padding: 6px 12px;
+	font-weight: 700;
+	color: var(--sub);
+}
+.nut-main .segment button[aria-pressed="true"],
+.nut-main .portion-choices button[aria-pressed="true"] {
+	background: var(--herb);
+	color: white;
+}
+.week-chart {
+	display: grid;
+	grid-template-columns: repeat(7, minmax(0, 1fr));
+	gap: 2px;
+	margin-top: 10px;
+}
+.nut-main .week-chart button {
+	display: grid;
+	justify-items: center;
+	grid-template-rows: 19px 50px auto;
+	gap: 3px;
+	padding: 4px 0;
+	min-width: 0;
+	border-radius: 7px;
+	font-size: 0.78rem;
+	color: var(--sub);
+}
+.nut-main .week-chart button[aria-current],
+.nut-main .week-chart button:hover {
+	background: #ebeede;
+	color: var(--herb);
+}
+.week-chart small {
+	font-size: clamp(0.63rem, 1vw, 0.78rem);
+	white-space: nowrap;
+}
+.bar-space {
+	display: flex;
+	height: 100%;
+	width: 12px;
+	align-items: flex-end;
+	border-bottom: 2px solid #b8c0a7;
+}
+.bar-space i {
+	display: block;
+	background: #6e8a65;
+	width: 100%;
+	border-radius: 3px 3px 0 0;
+}
+.week-note {
+	font-size: 0.88rem;
+	margin-top: 8px;
+}
+.inline-notice {
+	justify-content: space-between;
+	background: #e8efdc;
+	padding: 10px 15px;
+	border-radius: 10px;
+	margin-bottom: 15px;
+}
+.nut-app .banner {
+	padding: 8px 20px;
+	margin: 0;
+	text-align: center;
+	color: #493b1c;
+	background: #f4dfaa;
+}
+.catalog-tools {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+	flex-wrap: wrap;
+	margin: 0 0 22px;
+}
+.find-meal {
+	position: relative;
+	flex: 1;
+	min-width: 200px;
+	max-width: 410px;
+}
+.find-meal svg {
+	position: absolute;
+	inset-inline-start: 13px;
+	top: 50%;
+	transform: translateY(-50%);
+	color: var(--sub);
+}
+.find-meal input {
+	width: 100%;
+	padding-inline-start: 40px;
+}
+.nut-main label {
+	margin: 0;
+	color: var(--ink);
+	font-weight: 700;
+}
+.catalog-tools .sort-label {
+	display: flex;
+	align-items: center;
+	margin: 0;
+	gap: 7px;
+}
+.layout-switch {
+	margin-inline-start: auto;
+}
+.plate-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 18px;
+}
+.meal-tile {
+	container-type: inline-size;
+	position: relative;
+	min-width: 0;
+	background: var(--surface);
+	border: 1px solid var(--stroke);
+	border-radius: 16px;
+	overflow: hidden;
+}
+.tile-link {
+	display: block;
+	color: inherit;
+}
+.tile-image {
+	height: 165px;
+	background: #f1e8d7;
+}
+.meal-tile:nth-child(3n + 2) .tile-image {
+	background: #e9eadb;
+}
+.meal-tile:nth-child(3n) .tile-image {
+	background: #f2e2d7;
+}
+.tile-image .nut-plate {
+	width: 160px;
+}
+.tile-info {
+	padding: 15px 20px;
+}
+.tile-info h2 {
+	font-size: 1.35rem;
+}
+.tile-energy {
+	font-weight: 700;
+	margin: 4px 0 9px;
+}
+.tile-energy span {
+	font-weight: 400;
+	color: var(--sub);
+}
+.nut-app .bookmark-tile {
+	position: absolute;
+	z-index: 2;
+	top: 8px;
+	inset-inline-start: 8px;
+	color: var(--herb);
+	background: var(--surface);
+	border-radius: 10px;
+}
+.macro-line {
+	padding-top: 9px;
+	border-top: 1px solid var(--stroke);
+	margin: 0;
+}
+.macro-line dt {
+	font-size: 0.85rem;
+	color: var(--sub);
+	font-weight: 500;
+}
+.macro-line dd {
+	font-weight: 700;
+	margin: 2px 0 0;
+}
+.empty-block {
+	margin-top: 20px;
+	padding: 25px;
+	background: var(--surface);
+	border: 1px solid var(--stroke);
+	border-radius: 14px;
+}
+.detail-spread {
+	grid-template-columns: minmax(0, 1.5fr) minmax(140px, 0.7fr);
+	background: #efe4cd;
+	border-radius: 20px;
+	padding: 16px clamp(22px, 4vw, 52px);
+	align-items: center;
+	margin: 8px 0 20px;
+}
+.detail-info p {
+	max-width: 57ch;
+	color: var(--sub);
+	margin: 8px 0;
+}
+.detail-image .nut-plate {
+	max-width: 215px;
+}
+.serving {
+	color: var(--sub);
+	font-weight: 700;
+}
+.detail-columns {
+	grid-template-columns: 1fr 1.05fr;
+}
+.nut-main .portion-panel,
+.nut-main .entry-form,
+.nut-main .entry-form fieldset,
+.nut-main .admin-photo > div {
+	display: grid;
+	gap: 15px;
+}
+.portion-panel,
+.nutrition-facts {
+	min-width: 0;
+}
+.nut-main label:not(.date-trigger):not(.sort-label):not(.find-meal) {
+	display: grid;
+	gap: 5px;
+}
+.nut-main input:not([type="checkbox"]),
+.nut-main select,
+.nut-main textarea {
+	border: 1px solid #aaa997;
+	background: #fffdf8;
+	border-radius: 9px;
+	min-height: 44px;
+	color: var(--ink);
+	font-weight: 500;
+}
+.nut-main input:disabled {
+	opacity: 0.65;
+}
+.portion-choices {
+	gap: 6px;
+}
+.nut-main .portion-choices button {
+	border: 1px solid var(--stroke);
+	min-width: 48px;
+}
+.action-strip {
+	gap: 13px;
+	flex-wrap: wrap;
+}
+.facts-energy {
+	margin: 10px 0;
+	color: var(--herb);
+}
+.facts-energy strong {
+	font:
+		700 2.85rem / 1.2 Manrope,
+		sans-serif;
+}
+.facts-energy span {
+	margin-inline-start: 8px;
+	color: var(--sub);
+	font-size: 0.93rem;
+}
+.nutrition-facts .macro-line {
+	padding-block: 13px;
+}
+.nut-table,
+.ingredient-lines {
+	padding: 0;
+	margin: 0;
+	list-style: none;
+}
+.nut-table > div,
+.ingredient-lines li {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 12px;
+	padding: 8px 0;
+	border-top: 1px solid var(--stroke);
+}
+.nut-table dd {
+	margin: 0;
+	font-weight: 700;
+}
+.method-panel {
+	margin-top: 18px;
+	padding-block: 10px;
+}
+.method-panel p {
+	margin: 9px 0;
+	color: var(--sub);
+}
+.method-panel a {
+	text-decoration: underline;
+}
+.ingredient-lines {
+	max-width: 650px;
+}
+.nut-app .form-page {
+	max-width: 700px;
+}
+.form-page > p {
+	margin: 7px 0 18px;
+}
+.form-page h1 {
+	font-size: clamp(2rem, 4vw, 2.8rem);
+}
+.fields-two {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 14px;
+}
+.fields-two > * {
+	min-width: 0;
+}
+.entry-form .solid-action {
+	justify-self: start;
+}
+.entry-form legend {
+	font-weight: 700;
+	margin: 0 0 7px;
+}
+.entry-form fieldset {
+	border: 0;
+	padding: 0;
+	min-width: 0;
+}
+.preview-totals,
+.delete-confirm {
+	background: #eceee0;
+	border-radius: 11px;
+	padding: 14px;
+}
+.preview-totals h3 {
+	margin-bottom: 6px;
+}
+.nut-main .danger {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	color: #963c2a;
+	text-decoration: underline;
+}
+.entry-identity img,
+.admin-meals img {
+	width: 55px;
+}
+.admin-meals {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 10px;
+	margin-top: 14px;
+}
+.nut-main .admin-meals button {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	background: var(--surface);
+	border: 1px solid var(--stroke);
+	border-radius: 12px;
+	text-align: start;
+}
+.admin-meals span {
+	margin-inline-start: auto;
+}
+.admin-editor {
+	max-width: 760px;
+}
+.admin-photo,
+.ingredient-edit {
+	display: grid;
+	align-items: end;
+	gap: 10px;
+}
+.admin-photo {
+	grid-template-columns: 100px 1fr;
+	align-items: center;
+}
+.ingredient-edit {
+	grid-template-columns: minmax(0, 1fr) minmax(80px, 0.5fr) auto;
+}
+.admin-photo input {
+	width: 100%;
+	padding: 5px;
+}
+.nut-app .nut-footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 18px;
+	border: 0;
+	border-top: 1px solid var(--stroke);
+	background: none;
+	padding: 18px 0 26px;
+	text-align: start;
+}
+.nut-footer strong {
+	font-size: 1rem;
+}
+.nut-footer p,
+.nut-footer a {
+	font-size: 0.9rem;
+}
+.nut-footer p {
+	color: var(--sub);
+}
+.nut-footer .offline-controls {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 5px;
+}
+.nut-footer .offline-controls span:empty,
+.nut-footer .offline-controls:not(:has(button)) {
+	display: none;
+}
+.dsh-root .macro-line {
+	gap: 6px;
+	grid-template-columns: 1fr;
+}
+.dsh-root .macro-line > div {
+	display: flex;
+	justify-content: space-between;
+}
+.dsh-root .macro-line dd {
+	margin: 0;
+}
+@media (max-width: 900px) {
+	.header-inner,
+	.nut-main,
+	.nut-footer {
+		width: calc(100% - 38px);
+	}
+	.daily-spread,
+	.log-spread,
+	.detail-columns {
+		gap: 14px;
+	}
+	.feature-plate {
+		padding: 18px 16px;
+	}
+	.balance,
+	.journal,
+	.week-panel,
+	.portion-panel,
+	.nutrition-facts {
+		padding: 19px;
+	}
+	.plate-grid {
+		gap: 12px;
+	}
+	.tile-info {
+		padding: 13px;
+	}
+	.catalog-tools {
+		gap: 9px;
+	}
+	.find-meal {
+		max-width: none;
+	}
+	.layout-switch {
+		margin-inline-start: 0;
+	}
+	.log-spread {
+		grid-template-columns: 1.3fr 1fr;
+	}
+}
+@media (max-width: 700px) {
+	.header-inner,
+	.nut-main,
+	.nut-footer {
+		width: calc(100% - 28px);
+	}
+	.header-inner {
+		min-height: 65px;
+		gap: 8px;
+	}
+	.nut-brand img {
+		width: 34px;
+		height: 34px;
+	}
+	.nut-brand b {
+		font-size: 22px;
+	}
+	.nut-brand small {
+		font-size: 9px;
+	}
+	.nut-brand {
+		gap: 4px;
+	}
+	.header-inner nav {
+		gap: 2px;
+	}
+	.header-inner nav a {
+		padding: 8px;
+		font-size: 0.92rem;
+		gap: 4px;
+	}
+	.header-inner nav a svg {
+		width: 15px;
+	}
+	.nut-app .nut-main {
+		padding: 22px 0 28px;
+	}
+	.page-title {
+		margin-bottom: 16px;
+		gap: 10px;
+	}
+	.page-title h1 {
+		font-size: 2rem;
+	}
+	.page-title p {
+		font-size: 0.94rem;
+	}
+	.daily-spread,
+	.log-spread,
+	.detail-columns {
+		grid-template-columns: 1fr;
+	}
+	.balance,
+	.journal,
+	.week-panel,
+	.portion-panel,
+	.nutrition-facts,
+	.entry-form {
+		padding: 18px;
+	}
+	.feature-plate {
+		grid-template-columns: 1fr 0.9fr;
+		min-height: 150px;
+	}
+	.feature-copy h2 {
+		font-size: 1.65rem;
+		margin: 6px 0;
+	}
+	.feature-img {
+		height: 145px;
+	}
+	.feature-img .nut-plate {
+		width: 145px;
+	}
+	.feature-link {
+		margin-top: 8px;
+	}
+	.energy-line {
+		margin-top: 6px;
+	}
+	.balance-note {
+		margin-bottom: 12px;
+	}
+	.log-spread {
+		margin-top: 15px;
+	}
+	.plate-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+	.tile-image {
+		height: 135px;
+	}
+	.tile-image .nut-plate {
+		width: 130px;
+	}
+	.tile-info h2 {
+		font-size: 1.15rem;
+	}
+	.tile-info .macro-line {
+		gap: 4px;
+	}
+	.tile-info .macro-line dt {
+		font-size: 0.72rem;
+		gap: 3px;
+	}
+	.tile-info .macro-line i {
+		width: 5px;
+		height: 5px;
+	}
+	.detail-spread {
+		gap: 10px;
+		padding: 15px;
+		grid-template-columns: 1.4fr 1fr;
+	}
+	.detail-spread h1 {
+		font-size: 1.9rem;
+	}
+	.detail-spread p {
+		font-size: 0.93rem;
+	}
+	.nut-footer {
+		flex-wrap: wrap;
+	}
+	.catalog-tools .find-meal {
+		flex: 1 1 100%;
+	}
+	.library .page-title {
+		align-items: start;
+		flex-wrap: wrap;
+	}
+	.week-chart small {
+		font-size: 0.82rem;
+	}
+}
+@media (max-width: 450px) {
+	.header-inner {
+		gap: 3px;
+	}
+	.header-inner nav a {
+		flex-direction: column;
+		justify-content: center;
+		gap: 1px;
+		font-size: 0.78rem;
+		min-width: 48px;
+		padding: 5px 4px;
+	}
+	.nut-main .day-control .icon-button {
+		width: 29px;
+	}
+	.day-control,
+	.date-trigger {
+		gap: 2px;
+	}
+	.date-trigger {
+		font-size: 0.82rem;
+	}
+	.date-trigger svg {
+		width: 14px;
+	}
+	.page-title h1 {
+		font-size: 1.85rem;
+	}
+	.plate-grid {
+		gap: 9px;
+	}
+	.tile-image {
+		height: 112px;
+	}
+	.tile-image .nut-plate {
+		width: 112px;
+	}
+	.tile-info {
+		padding: 10px;
+	}
+	.tile-info .macro-line dt {
+		font-size: 0.72rem;
+	}
+	.tile-info .macro-line dd {
+		font-size: 0.83rem;
+	}
+	.tile-info .macro-line i {
+		display: none;
+	}
+	.tile-energy {
+		font-size: 0.85rem;
+	}
+	.catalog-tools .sort-label {
+		gap: 4px;
+		font-size: 0.88rem;
+	}
+	.catalog-tools select {
+		max-width: 146px;
+	}
+	.layout-switch button {
+		font-size: 0.83rem;
+		padding-inline: 8px !important;
+	}
+	.fields-two {
+		gap: 10px;
+	}
+	.nut-main .icon-button {
+		width: 38px;
+	}
+	.log-row {
+		gap: 7px;
+	}
+	.log-thumb {
+		width: 38px;
+	}
+	.admin-meals {
+		grid-template-columns: 1fr;
+	}
+	.nut-app .nut-footer {
+		gap: 6px 12px;
+	}
+	.journal-links {
+		display: grid;
+		gap: 0;
+	}
+	.journal-links summary {
+		text-align: start;
+	}
+	.detail-spread {
+		grid-template-columns: 1.2fr 0.8fr;
+	}
+	.detail-info h1 {
+		font-size: 1.65rem;
+	}
+	.detail-info .serving {
+		font-size: 0.83rem;
+	}
+	.ingredient-edit {
+		grid-template-columns: 1fr 76px 36px;
+	}
+	.admin-photo {
+		grid-template-columns: 65px 1fr;
+	}
+	.menu-search {
+		min-width: 0;
+	}
+}
+@container (max-width: 230px) {
+	.tile-info .macro-line {
+		grid-template-columns: 1fr;
+		gap: 2px;
+	}
+	.tile-info .macro-line > div {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 4px;
+		min-height: 22px;
+	}
+	.tile-info .macro-line dt {
+		font-size: 0.83rem;
+		gap: 5px;
+	}
+	.tile-info .macro-line dd {
+		font-size: 0.88rem;
+		white-space: nowrap;
+		margin: 0;
+	}
+	.tile-info .macro-line i {
+		display: inline-block;
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.nut-app * {
+		scroll-behavior: auto !important;
+	}
+}
+
+.portion-estimate.compact,
+.other-nutrients-heading {
+	display: none;
+}
+@media (max-width: 700px) {
+	.portion-estimate.compact,
+	.other-nutrients-heading {
+		display: block;
+	}
+	.portion-estimate.full,
+	.nutrition-facts:not(:has(.nut-table)) {
+		display: none;
+	}
+	.portion-estimate.compact {
+		padding: 12px 0 10px;
+		border-block: 1px solid var(--stroke);
+	}
+	.portion-estimate.compact h3 {
+		font-size: 1.06rem;
+	}
+	.portion-estimate.compact .facts-energy {
+		margin: 4px 0 6px;
+	}
+	.portion-estimate.compact .facts-energy strong {
+		font-size: 2rem;
+	}
+	.portion-estimate.compact .macro-line {
+		border: 0;
+		padding: 0;
+	}
+	.other-nutrients-heading {
+		margin-bottom: 8px;
+	}
+}

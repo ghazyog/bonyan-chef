@@ -1,0 +1,508 @@
+/* Bonyan colours on the supplied Fernly grid, shells and card geometry. */
+.nut-app .nutrition-workspace {
+	--background: #eae9e2;
+	--muted: #f5f4ee;
+	--card: #fffdf8;
+	--foreground: #21392f;
+	--muted-foreground: #58675e;
+	--border: #dddfd5;
+	--secondary: var(--muted);
+	--paper: var(--card);
+	--line: var(--border);
+	font-family: Tajawal, Manrope, sans-serif;
+	background: var(--background);
+	color: var(--foreground);
+}
+.nutrition-workspace .fy-board,
+.nutrition-workspace .fy-toolbar,
+.fy-rail {
+	background: var(--muted);
+}
+.fy-board {
+	overflow-wrap: break-word;
+}
+.fy-board #content-start {
+	min-width: 0;
+}
+.fy-board .nut-main {
+	width: 100%;
+	max-width: 1280px;
+	margin: 0 auto;
+	padding: 0;
+}
+.fy-board .nut-footer {
+	width: 100%;
+	max-width: none;
+	margin: 28px 0 0;
+	padding: 16px 4px 0;
+	font-size: 0.88rem;
+}
+.fy-rail {
+	display: none;
+}
+.fy-brand,
+.fy-small-brand,
+.fy-nav-link,
+.fy-camera,
+.fy-top-actions,
+.fy-section-head,
+.fy-meal-list a,
+.fy-action,
+.fy-inline-link {
+	display: flex;
+	align-items: center;
+}
+.fy-brand {
+	gap: 10px;
+	font-size: 26px;
+	font-weight: 700;
+	color: var(--herb);
+}
+.fy-brand span {
+	display: grid;
+	line-height: 0.99;
+}
+.fy-brand small {
+	font:
+		600 11px Manrope,
+		sans-serif;
+	letter-spacing: 0.06em;
+	margin-top: 4px;
+}
+.fy-food-search {
+	background: var(--card);
+	border-radius: 99px;
+	display: flex;
+	align-items: center;
+	padding: 0 12px;
+	max-width: 380px;
+	flex: 1;
+	min-width: 0;
+	height: 46px;
+}
+.fy-food-search input {
+	flex: 1;
+	min-width: 0;
+	border: 0;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	outline: 0;
+}
+.fy-food-search:focus-within {
+	outline: 2px solid var(--herb);
+}
+.fy-food-search button,
+.fy-top-actions .icon-button,
+.fy-camera {
+	display: grid;
+	place-items: center;
+	width: 40px;
+	height: 40px;
+	flex: none;
+	background: transparent;
+	border: 0;
+	color: var(--herb);
+	cursor: pointer;
+}
+.fy-top-actions {
+	gap: 12px;
+	margin-inline-start: auto;
+}
+.fy-top-actions .day-control {
+	display: flex;
+	align-items: center;
+	border: 0;
+	background: var(--card);
+	padding: 0 4px;
+	border-radius: 99px;
+}
+.fy-top-actions .day-control input {
+	font-size: 13px;
+	min-width: 0;
+	background: transparent;
+	border: 0;
+	color: var(--ink);
+}
+.fy-top-actions .day-control label {
+	margin: 0;
+}
+.fy-camera {
+	background: var(--card);
+	border-radius: 50%;
+}
+.fy-phone {
+	position: fixed;
+	inset: auto 10px max(10px, env(safe-area-inset-bottom));
+	z-index: 40;
+	max-width: 370px;
+	margin: auto;
+	pointer-events: none;
+}
+.fy-dock,
+.fy-mobile-menu {
+	background: var(--card);
+	box-shadow: 0 5px 28px #16322729;
+	pointer-events: auto;
+}
+.fy-dock {
+	border-radius: 50px;
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	padding: 5px;
+}
+.fy-dock .fy-nav-link {
+	flex-direction: column;
+	gap: 2px;
+	padding: 6px 2px;
+	font-size: 11px;
+	border-radius: 40px;
+	min-height: 44px;
+	justify-content: center;
+}
+.fy-nav-link {
+	gap: 12px;
+	color: var(--muted-foreground);
+	background: transparent;
+	border: 0;
+	font: inherit;
+	cursor: pointer;
+	text-decoration: none;
+}
+.fy-nav-link.current {
+	color: var(--fy-800);
+	font-weight: 700;
+}
+.fy-dock .current {
+	background: var(--fy-soft);
+}
+.fy-mobile-menu {
+	border-radius: 20px;
+	padding: 8px;
+	margin-bottom: 8px;
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+}
+.fy-mobile-menu .fy-nav-link {
+	padding: 12px;
+}
+.fy-diary h1 {
+	font-size: clamp(30px, 2.7vw, 38px);
+	line-height: 1.15;
+	font-weight: 700;
+}
+.fy-diary .fy-grid h2 {
+	font-size: 18px;
+	line-height: 1.3;
+	color: inherit;
+	font-weight: 700;
+}
+.fy-diary .fy-grid article h2 {
+	font-size: 16.5px;
+}
+.fy-action {
+	min-height: 44px;
+	justify-content: center;
+	gap: 8px;
+	padding: 9px 18px;
+	border-radius: 100px;
+	font-weight: 700;
+	text-decoration: none;
+}
+.fy-diary article strong {
+	font-family: Manrope, Tajawal, sans-serif;
+	font-weight: 600;
+}
+.fy-diary .fy-grid article {
+	min-height: 150px;
+}
+.fy-diary .fy-grid section {
+	min-width: 0;
+}
+.fy-history .segment {
+	margin-top: 10px;
+}
+.fy-diary .week-chart {
+	height: 142px;
+	margin-top: 5px;
+	direction: ltr;
+}
+.fy-diary .week-chart button {
+	min-width: 0;
+	background: transparent;
+}
+.fy-diary .week-chart .bar-space {
+	width: 75%;
+	max-width: 58px;
+	border-radius: 99px;
+	background: transparent;
+}
+.fy-diary .week-chart i {
+	width: 100%;
+	border-radius: 99px;
+	background: var(--fy-700);
+}
+.fy-diary .week-chart .fy-hatch {
+	height: 100% !important;
+	background: repeating-linear-gradient(
+		-45deg,
+		#a7afa5 0 2px,
+		transparent 2px 7px
+	);
+}
+.fy-diary .week-chart [aria-current] i:not(.fy-hatch) {
+	background: var(--fy-strong);
+}
+.fy-diary .week-note {
+	font-size: 12px;
+	margin: 8px 0 0;
+}
+.fy-pick,
+.fy-scan,
+.fy-progress {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+.fy-pick img {
+	height: 95px;
+	width: 100%;
+	object-fit: contain;
+	filter: drop-shadow(0 4px 3px #162f2020);
+}
+.fy-pick .fy-action {
+	margin-top: auto;
+	font-size: 14px;
+}
+.fy-pick small,
+.fy-section-head > span,
+.fy-meal-list small,
+.fy-progress > p {
+	color: var(--fy-faint);
+	font-size: 13px;
+}
+.fy-section-head {
+	justify-content: space-between;
+	gap: 10px;
+}
+.fy-meal-list {
+	padding: 0;
+	margin: 15px 0 0;
+	list-style: none;
+	display: grid;
+	gap: 10px;
+}
+.fy-meal-list a {
+	gap: 10px;
+}
+.fy-meal-list img {
+	width: 42px;
+	height: 42px;
+	object-fit: contain;
+}
+.fy-meal-list span {
+	display: grid;
+	line-height: 1.35;
+}
+.fy-scan {
+	justify-content: space-between;
+	min-height: 184px;
+	background: var(--fy-deep);
+	color: #eff7eb;
+}
+.fy-scan p {
+	font-size: 14px;
+	margin: 0;
+	color: #d2ded2;
+}
+.fy-scan .fy-action {
+	background: #f5f8ed;
+	color: var(--fy-950);
+	align-self: start;
+	padding-inline: 14px;
+	font-size: 14px;
+}
+.fy-progress p {
+	text-align: center;
+}
+.fy-inline-link {
+	gap: 6px;
+	justify-content: center;
+	border: 0;
+	background: transparent;
+	color: var(--herb);
+	cursor: pointer;
+}
+.fy-journal .empty-log {
+	padding: 16px 0;
+	min-height: 110px;
+}
+.fy-journal .journal-links {
+	margin: 10px 0 0;
+}
+.fy-journal .log-row {
+	grid-template-columns: 32px minmax(0, 1fr) auto 36px;
+	gap: 6px;
+}
+.fy-nutrients {
+	margin-top: 16px;
+	background: var(--card);
+	padding: 14px 20px;
+	border-radius: 20px;
+}
+.fy-nutrients summary {
+	cursor: pointer;
+	color: var(--herb);
+}
+@media (min-width: 1024px) {
+	.fy-rail {
+		display: flex;
+		flex: 0 0 clamp(205px, 16vw, 254px);
+		flex-direction: column;
+		gap: 34px;
+		border-radius: 26px;
+		padding: 30px 0 18px;
+		position: sticky;
+		top: 14px;
+		height: calc(100dvh - 28px);
+		overflow: auto;
+	}
+	.fy-brand {
+		padding: 0 24px;
+	}
+	.fy-rail nav {
+		display: grid;
+		gap: 3px;
+	}
+	.fy-rail .fy-nav-link {
+		min-height: 44px;
+		padding: 9px 24px;
+		border-inline-start: 4px solid transparent;
+	}
+	.fy-rail .fy-nav-link.current {
+		border-color: var(--herb);
+	}
+	.fy-rail .fy-nav-link:hover {
+		background: var(--fy-soft);
+	}
+	.fy-rail-camera {
+		display: grid;
+		gap: 12px;
+		padding: 18px;
+		margin: auto 16px 0;
+		border-radius: 20px;
+	}
+	.fy-rail-camera strong {
+		font-size: 21px;
+		line-height: 1.2;
+	}
+	.fy-rail-camera span {
+		display: flex;
+		align-items: center;
+		gap: 6px;
+		font-size: 13px;
+	}
+	.fy-small-brand,
+	.fy-phone {
+		display: none;
+	}
+}
+@media (max-width: 1023px) {
+	.fy-board {
+		padding-bottom: 90px;
+	}
+}
+@media (max-width: 640px) {
+	.fy-toolbar {
+		flex-wrap: wrap;
+	}
+	.fy-top-actions {
+		width: 100%;
+		justify-content: space-between;
+	}
+	.fy-top-actions .day-control {
+		flex: 1;
+		max-width: 260px;
+		justify-content: space-between;
+	}
+	.fy-diary .fy-grid article {
+		min-height: 126px;
+	}
+	.fy-diary .fy-grid article h2 {
+		font-size: 15px;
+	}
+	.fy-pick img {
+		height: 125px;
+	}
+}
+
+.nutrition-workspace :is(input, textarea)::placeholder {
+	color: var(--muted-foreground);
+	opacity: 1;
+}
+.fy-board .nut-main,
+.fy-board .nut-footer {
+	--muted: var(--muted-foreground);
+}
+.fy-rail .fy-brand small,
+.fy-week small {
+	color: var(--muted-foreground);
+}
+.fy-diary article > p:first-of-type {
+	line-height: 1;
+	padding-top: 12px;
+	margin: auto 0 8px;
+}
+.fy-diary article > p:last-of-type {
+	line-height: 1.4;
+}
+.fy-diary article button {
+	padding: 0;
+	min-height: 38px;
+	width: 38px;
+	height: 38px;
+}
+.fy-diary article.fy-hero button {
+	background: #eff5e9;
+	color: var(--fy-950);
+}
+.fy-diary .fy-week {
+	display: grid;
+	grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.fy-diary .fy-week button {
+	display: grid;
+	grid-template-rows: 20px minmax(0, 1fr) 18px;
+	align-items: end;
+	justify-items: center;
+	gap: 4px;
+	padding: 0 0 2px;
+	min-height: 0;
+	height: 100%;
+	color: var(--foreground);
+}
+.fy-diary .fy-week .bar-space {
+	border: 0;
+	height: 100%;
+}
+.fy-history .segment button {
+	min-height: 32px;
+	padding: 4px 10px;
+	font-size: 13px;
+}
+.fy-history .segment button[aria-pressed="true"] {
+	background: var(--card);
+	color: var(--herb);
+	box-shadow: 0 1px 3px #19362724;
+	border-radius: 8px;
+}
+@media (min-width: 1024px) {
+	.fy-rail {
+		flex-basis: 224px;
+	}
+}
+@media (min-width: 1280px) {
+	.fy-rail {
+		flex-basis: 252px;
+	}
+}

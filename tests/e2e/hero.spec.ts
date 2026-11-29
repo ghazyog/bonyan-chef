@@ -1,93 +1,69 @@
 import { test, expect } from "@playwright/test";
-test("hero recipe: pantry, missing item, shopping, cooking, export, owner login", async ({
+test("targets, scaled portions, edit and remove a meal across local reloads", async ({
 	page,
-	request,
 }) => {
-	test.setTimeout(90000);
-	const errors: string[] = [];
-	page.on("pageerror", (e) => errors.push(e.message));
-	await page.goto("/");
-	await expect(
-		page.getByRole("heading", { name: "ماذا في مطبخك؟" }),
-	).toBeVisible();
+	await page.goto("/diary");
+	await page.getByRole("link", { name: "ضبط أهدافي" }).click();
+	for (const [key, value] of Object.entries({
+		kcal: 2100,
+		protein: 120,
+		carbs: 240,
+		fat: 65,
+	}))
+		await page.locator('input[name="' + key + '"]').fill(String(value));
+	await page.getByRole("button", { name: "حفظ الأهداف" }).click();
+	await expect(page.locator(".nut-energy")).toContainText(/2\D?100/);
+	await page.getByRole("link", { name: "تسجيل وجبة", exact: true }).click();
 	await page
-		.getByLabel("اكتب مكوناتك", { exact: true })
-		.fill("عندي طماطم وبيض وبصل وزيت");
-	await page.getByRole("button", { name: "أضف المكونات", exact: true }).click();
-	await expect(page.getByLabel("كمية طماطم")).toBeVisible();
-	const c = await (await request.get("/api/catalog")).json();
-	expect(c.recipes).toHaveLength(8);
-	await page.goto("/recipes/shakshuka");
-	await page.getByRole("button", { name: "أضف للتسوق" }).first().click();
-	await expect(
-		page.getByRole("button", { name: "في قائمة التسوق" }),
-	).toBeVisible();
-	const confirms = page.getByRole("button", { name: "لديّ الكمية المطلوبة" });
-	while (await confirms.count()) await confirms.first().click();
-	await page.getByRole("button", { name: "ابدأ الطبخ", exact: true }).click();
-	await expect(page.locator("canvas")).toBeVisible();
-	await page.getByRole("button", { name: "أضف بيض", exact: true }).click();
-	await expect(
-		page.getByRole("status").filter({ hasText: "هذا المكوّن" }),
-	).toBeVisible();
-	for (const step of c.recipes.find((r: any) => r.id === "shakshuka").steps) {
-		for (const id of step.inputs) {
-			const ing = c.ingredients.find((i: any) => i.id === id);
-			await page
-				.getByRole("button", { name: `أضف ${ing.ar}`, exact: true })
-				.click();
-		}
-		await page
-			.getByRole("button", {
-				name:
-					step.action === "plate"
-						? "قدّم الطبق"
-						: step.action === "cook"
-							? "حاكِ الطهي"
-							: "الخطوة التالية",
-				exact: true,
-			})
-			.click();
-		await expect(
-			page.getByRole("button", { name: "جارٍ التحضير…" }),
-		).toHaveCount(0);
-	}
-	await expect(
-		page.getByRole("heading", { name: "صُنعت باختياراتك." }),
-	).toBeVisible();
-	const download = page.waitForEvent("download");
-	await page.getByRole("button", { name: "تنزيل صورة الطبق" }).click();
-	const file = await download;
-	await file.saveAs(".impeccable/review/shakshuka.png");
-	await page.screenshot({
-		path: ".impeccable/review/result.png",
-		fullPage: true,
-	});
-	await page.goto("/admin");
-	await page
-		.getByRole("button", { name: "دخول تجريبي (على جهازك فقط)", exact: true })
+		.locator(".meal-tile")
+		.filter({ hasText: "كشري مصري" })
+		.getByRole("link")
 		.click();
-	await expect(
-		page.getByRole("heading", { name: "وصفات المطبخ" }),
-	).toBeVisible();
-	await page.goto("/");
-	await expect(
-		page.getByRole("heading", { name: "ماذا في مطبخك؟" }),
-	).toBeVisible();
-	await page.screenshot({
-		path: ".impeccable/review/desktop.png",
-		fullPage: true,
-	});
-	await page.setViewportSize({ width: 360, height: 800 });
-	await page.emulateMedia({ reducedMotion: "reduce" });
-	await page.screenshot({
-		path: ".impeccable/review/mobile.png",
-		fullPage: true,
-	});
-	expect(
-		await page.evaluate(
-			() => document.documentElement.scrollWidth <= window.innerWidth,
-		),
-	).toBe(true);
-	expect(errors).toEqual([]);
+	await page.getByRole("button", { name: "100 غ", exact: true }).click();
+	await expect(page.getByLabel("وزن الطعام المأكول (غ)")).toHaveValue("100");
+	const energy = await page.locator(".facts-energy:visible strong").innerText();
+	await page.getByLabel("نوع الوجبة").selectOption("dinner");
+	await page.getByRole("button", { name: "سجّل الوجبة" }).click();
+	await expect(page.locator(".log-group h3")).toHaveText("عشاء");
+	await expect(page.locator(".nut-energy strong")).toHaveText(energy);
+	await page.reload();
+	await expect(page.locator(".log-row")).toContainText("100 غ");
+	await page.getByRole("link", { name: "تعديل كشري مصري" }).click();
+	await page.getByLabel("الوزن المأكول (غ)").fill("200");
+	await page.getByRole("button", { name: "حفظ التعديل" }).click();
+	await expect(page.locator(".log-row")).toContainText("200 غ");
+	await page.getByRole("button", { name: "اليوم السابق" }).click();
+	await expect(page.locator(".log-row")).toHaveCount(0);
+	await page.getByRole("button", { name: "اليوم التالي" }).click();
+	await page.getByRole("link", { name: "تعديل كشري مصري" }).click();
+	await page.getByRole("button", { name: "حذف الوجبة", exact: true }).click();
+	await page.getByRole("button", { name: "تأكيد الحذف" }).click();
+	await expect(page.locator(".nut-energy strong")).toHaveText("0");
+	await expect(page.locator(".log-row")).toHaveCount(0);
+});
+test("manual label keeps unknown extras and scales the recorded weight on the chosen day", async ({
+	page,
+}) => {
+	await page.goto("/?date=2026-09-01");
+	await page.getByRole("link", { name: "إدخال طعام يدويًا" }).click();
+	await page.getByLabel("اسم الطعام").fill("زبادي");
+	await page.getByLabel("الوزن المأكول (غ)").fill("150");
+	for (const [name, value] of [
+		["السعرات (سعرة)", "90"],
+		["بروتين (غ)", "8"],
+		["كربوهيدرات (غ)", "10"],
+		["دهون (غ)", "2"],
+	])
+		await page.getByLabel(name, { exact: true }).fill(value);
+	await page.getByRole("button", { name: "سجّل الطعام" }).click();
+	await expect(page).toHaveURL(/date=2026-09-01/);
+	await expect(page.locator(".nut-energy strong")).toHaveText("135");
+	await expect(page.locator(".log-row")).toContainText("12 غ بروتين");
+	await page.getByText("كل قيم اليوم الغذائية").click();
+	await expect(page.locator(".nut-table")).toContainText("غير متاح");
+	await page.getByRole("button", { name: "بروتين", exact: true }).click();
+	await expect(page.locator(".week-chart [aria-current]")).toHaveAttribute(
+		"aria-label",
+		/12 غ بروتين/,
+	);
 });

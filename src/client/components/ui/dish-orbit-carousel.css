@@ -37,14 +37,6 @@
 	transform-origin: center;
 	direction: ltr;
 }
-.dsh-arc {
-	position: absolute;
-	inset: 0;
-	width: 1040px;
-	height: 580px;
-	pointer-events: none;
-	opacity: 0.42;
-}
 .dsh-root .dsh-btn {
 	appearance: none;
 	background: none;
@@ -410,13 +402,7 @@
 		align-items: center;
 		padding: 22px 14px;
 	}
-	.dsh-arc {
-		width: 140%;
-		height: auto;
-		left: -40%;
-		top: 0;
-	}
-	.dsh-pager {
+.dsh-pager {
 		left: 0;
 		top: 24px;
 		z-index: 2;

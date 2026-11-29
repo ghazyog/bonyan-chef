@@ -7,31 +7,31 @@ web
 
 ## Users
 
-People selecting Egyptian meals from their available ingredients; an owner maintaining the recipe catalog.
+Arabic-speaking people who train and want to track food by edible portion, plus the owner who maintains the Egyptian meal directory.
 
 ## Product Purpose
 
-Turn an explicitly entered pantry into explainable meal recommendations and an interactive cooking simulation with downloadable dish imagery.
+Let a member see today's actual intake, register Egyptian food quickly, and compare calories and macros with goals they choose themselves.
 
 ## Operating Context
 
-Arabic-first responsive browser, Telegram Mini App and PWA. Guest pantry and preferences stay on device. User approved the supplied full workflow and brand on 2026-10-27.
+RTL browser, Telegram Mini App and installable PWA. The diary, dated targets and bookmarks stay in the current browser. The offline pack is prepared explicitly. The owner manages the shared directory online.
 
 ## Capabilities and Constraints
 
-Eight curated variants, real procedural 3D, explicit quantity uncertainty, hard dietary filters, local D1 development, same-origin Worker API and protected owner dashboard. No account or external AI key required for guest cooking. Publication needs separate approval.
+Eight supplied top-view plate cutouts with a subtle silhouette shadow. Serving weights, ingredients and per-100 g references must be visible and traceable. Use estimated values for modeled portions and keep missing label data unknown. Diary entries retain the values that were current when recorded.
 
 ## Brand Commitments
 
-Use the supplied Bonyan Chef brand kit unchanged as visual authority: outlined logo, ingredient art, warm Egyptian kitchen palette, Manrope and Tajawal. The supplied cooking layout and screen sequence are binding.
+Retain the Bonyan mark, warm cream surfaces, herb green, terracotta actions, Tajawal and Manrope. Food imagery shows the actual plate from above. The meal browser can animate between plates in two dimensions.
 
 ## Product Principles
 
-- Explain matches and missing ingredients truthfully.
-- Keep preview state separate from actual availability.
-- Show real cooking instructions separately from simulated timing.
-- Preserve guest access and platform authentication protections.
+- Put earned intake, chosen targets and today's record ahead of browsing.
+- Support common portions, exact grams, food labels and past dates.
+- Make the difference between observed intake and estimated recipe composition explicit.
+- Mark a day without entries as unlogged on the trend.
 
 ## Accessibility & Inclusion
 
-Arabic RTL, English ingredient aliases, keyboard alternatives to every drag, visible focus, 360px layouts, reduced motion and usable WebGL fallback.
+Arabic RTL layout, legible units, keyboard access, reduced motion, visible focus, responsive layouts at 360 px and persistent guest access.

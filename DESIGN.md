@@ -1,305 +1,311 @@
 ---
-name: Bonyan Chef
-description: A warm Egyptian kitchen for choosing ingredients and preparing a meal together.
+name: Bonyan Nutrition
+description: An Arabic food diary, atlas and recipe kitchen for recording meals by edible portion.
 colors:
-  herb: "#234b3c"
-  herb-hover: "#193a2e"
-  terracotta: "#c65b3d"
-  action: "#a63f29"
-  action-hover: "#8c321f"
-  text-hover: "#9a3d29"
+  brand-herb: "#234b3c"
+  brand-terracotta: "#c65b3d"
+  brand-cream: "#fff6e8"
   saffron: "#e9b949"
-  cream: "#fff6e8"
-  paper: "#fffaf2"
-  field: "#fffdf7"
-  ink: "#232925"
-  muted: "#596459"
-  line: "#d7d6bd"
-  field-border: "#8a9987"
-  chip-border: "#65796d"
-  panel: "#eceedd"
-  selected: "#e9eddd"
-  tray-action: "#e4e8d6"
-  scene: "#efe4cd"
-  ready: "#e4eddf"
-  check: "#f7e7b7"
-  check-ink: "#59420f"
-  missing: "#f5dfd6"
-  missing-ink: "#85351f"
-  notice: "#f6e3bc"
+  herb: "#244c3d"
+  terra: "#93422b"
+  terra-hover: "#763520"
+  on-action: "#ffffff"
+  cream: "#fcf6e9"
+  desk: "#f6f1e4"
+  panel: "#fffcf5"
+  line: "#dcd9ca"
+  surface: "#fffaf1"
+  ink: "#21392f"
+  sub: "#536358"
+  stroke: "#dcd6c4"
+  field: "#fffdf8"
+  field-border: "#aaa997"
+  focus: "#ae711f"
+  active-nav: "#e8eddf"
+  segment-track: "#eceadd"
+  balance-text: "#fff9ed"
+  protein: "#587d59"
+  carbs: "#ba842a"
+  fat: "#b65f42"
+  balance-protein: "#b8d69d"
+  balance-carbs: "#efc86b"
+  balance-fat: "#eea382"
+  feature: "#edddbb"
+  detail: "#efe4cd"
+  tile-oat: "#f1e8d7"
+  tile-sage: "#e9eadb"
+  tile-clay: "#f2e2d7"
 typography:
   display:
     fontFamily: "Tajawal, system-ui, sans-serif"
-    fontSize: "clamp(32px, 4.3vw, 56px)"
+    fontSize: "clamp(2.1rem, 4vw, 3.35rem)"
     fontWeight: 700
     lineHeight: 1.2
   headline:
     fontFamily: "Tajawal, system-ui, sans-serif"
-    fontSize: "26px"
+    fontSize: "clamp(1.5rem, 2.3vw, 2rem)"
     fontWeight: 700
     lineHeight: 1.35
   title:
     fontFamily: "Tajawal, system-ui, sans-serif"
-    fontSize: "19px"
+    fontSize: "1.35rem"
     fontWeight: 700
-    lineHeight: 1.5
+    lineHeight: 1.35
   body:
     fontFamily: "Tajawal, system-ui, sans-serif"
     fontSize: "16px"
-    fontWeight: 400
-    lineHeight: 1.75
+    fontWeight: 500
+    lineHeight: 1.55
   label:
     fontFamily: "Tajawal, system-ui, sans-serif"
-    fontSize: "14px"
-    fontWeight: 500
-    lineHeight: 1.5
-  supporting:
-    fontFamily: "Tajawal, system-ui, sans-serif"
-    fontSize: "14px"
-    fontWeight: 400
-    lineHeight: 1.6
-  latin:
+    fontSize: "16px"
+    fontWeight: 700
+    lineHeight: 1.55
+  energy:
+    fontFamily: "Manrope, Tajawal, sans-serif"
+    fontSize: "clamp(3rem, 5.6vw, 4.8rem)"
+    fontWeight: 700
+    lineHeight: 1.1
+    letterSpacing: "-0.04em"
+  portion-energy:
     fontFamily: "Manrope, sans-serif"
-    fontSize: "14px"
-  time:
-    fontFamily: "Manrope, sans-serif"
-    fontSize: "48px"
+    fontSize: "2.85rem"
+    fontWeight: 700
+    lineHeight: 1.2
+  atlas-count:
+    fontFamily: "Manrope, Tajawal, sans-serif"
+    fontSize: "clamp(1.6rem, 3vw, 2.65rem)"
     fontWeight: 700
 rounded:
-  field: "12px"
-  tray: "18px"
-  card: "24px"
-  toolbar: "30px"
-  entry: "40px"
-  pill: "999px"
+  segment-option: "7px"
+  nav: "8px"
+  field: "9px"
+  action: "10px"
+  date: "12px"
+  tile: "16px"
+  panel: "20px"
+  portal-action: "100px"
 spacing:
-  label-gap: "6px"
-  compact: "8px"
-  control-gap: "12px"
-  grid-gap: "16px"
-  group: "20px"
-  card: "24px"
-  panel: "28px"
-  section: "32px"
-  columns: "40px"
-  page: "48px"
+  label-gap: "5px"
+  inline: "8px"
+  macro: "12px"
+  tablet: "14px"
+  fields: "15px"
+  tile: "18px"
+  spread: "20px"
+  panel: "24px"
 components:
   button-primary:
-    backgroundColor: "{colors.herb}"
-    textColor: "{colors.cream}"
-    rounded: "{rounded.pill}"
-    padding: "12px 24px"
+    backgroundColor: "{colors.terra}"
+    textColor: "{colors.on-action}"
+    rounded: "{rounded.action}"
+    padding: "10px 17px"
   button-primary-hover:
-    backgroundColor: "{colors.herb-hover}"
-  button-accent:
-    backgroundColor: "{colors.action}"
-    textColor: "{colors.cream}"
-    rounded: "{rounded.pill}"
-    padding: "12px 24px"
-  button-accent-hover:
-    backgroundColor: "{colors.action-hover}"
-  input:
+    backgroundColor: "{colors.terra-hover}"
+  button-text:
+    textColor: "{colors.herb}"
+    padding: "2px 0"
+  button-icon:
+    textColor: "{colors.herb}"
+    rounded: "{rounded.field}"
+    size: "42px"
+  quantity-field:
     backgroundColor: "{colors.field}"
     textColor: "{colors.ink}"
     rounded: "{rounded.field}"
     padding: "10px 12px"
   navigation:
+    textColor: "{colors.sub}"
+    rounded: "{rounded.nav}"
+    padding: "10px 16px"
+  navigation-current:
+    backgroundColor: "{colors.active-nav}"
     textColor: "{colors.herb}"
-  chip:
-    backgroundColor: "transparent"
-    textColor: "{colors.herb}"
-    rounded: "{rounded.pill}"
-    padding: "6px 12px"
-  chip-selected:
+  navigation-current-sidebar:
     backgroundColor: "{colors.herb}"
-    textColor: "{colors.cream}"
-  status-ready:
-    backgroundColor: "{colors.ready}"
-    textColor: "{colors.herb}"
-    rounded: "{rounded.pill}"
-    padding: "6px 12px"
-  status-check:
-    backgroundColor: "{colors.check}"
-    textColor: "{colors.check-ink}"
-    rounded: "{rounded.pill}"
-    padding: "6px 12px"
-  status-missing:
-    backgroundColor: "{colors.missing}"
-    textColor: "{colors.missing-ink}"
-    rounded: "{rounded.pill}"
-    padding: "6px 12px"
-  ingredient-card:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.card}"
-    padding: "16px 8px 18px"
-  ingredient-card-selected:
-    backgroundColor: "{colors.selected}"
-  recipe-card:
-    backgroundColor: "{colors.paper}"
-    rounded: "{rounded.card}"
-  step-panel:
+    textColor: "{colors.surface}"
+    rounded: "{rounded.nav}"
+    padding: "11px 14px"
+  portal-diary-link:
+    backgroundColor: "{colors.herb}"
+    textColor: "#fff9eb"
+    rounded: "{rounded.portal-action}"
+    padding: "10px 22px"
+  workspace-panel:
     backgroundColor: "{colors.panel}"
-    rounded: "{rounded.card}"
-    padding: "28px"
-  dish-orbit-panel:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.ink}"
-    rounded: "20px"
-    padding: "20px 22px"
-  dish-orbit-action:
-    backgroundColor: "{colors.herb}"
-    textColor: "{colors.cream}"
+    rounded: "{rounded.panel}"
+    padding: "clamp(16px, 2.4vw, 30px)"
+  segmented-control:
+    backgroundColor: "{colors.segment-track}"
     rounded: "{rounded.field}"
-    padding: "11px 18px"
+    padding: "3px"
+  segment-selected:
+    backgroundColor: "{colors.herb}"
+    textColor: "{colors.on-action}"
+    rounded: "{rounded.segment-option}"
+    padding: "6px 12px"
+  date-control:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.date}"
+    padding: "3px"
+  daily-balance:
+    backgroundColor: "{colors.herb}"
+    textColor: "{colors.balance-text}"
+    rounded: "{rounded.panel}"
+    padding: "24px 28px"
+  meal-tile:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.tile}"
+  portion-estimate-compact:
+    textColor: "{colors.ink}"
+    padding: "12px 0 10px"
 ---
 
-# Design System: Bonyan Chef
+# Design System: Bonyan Nutrition
 
 ## Overview
 
-**Creative North Star: "The warm Egyptian kitchen"**
+**Creative North Star: "The Egyptian food diary"**
 
-The supplied Bonyan Chef identity is the authority: a cream kitchen, herb green lettering, terracotta ingredient art, the supplied outlined logo, and generous rounded surfaces. Tajawal gives the Arabic interface its voice; Manrope supports English ingredient names and numerical emphasis. The atmosphere is welcoming and practical, with quiet dividers and clear actions.
+The welcome screen opens on BONYAN lettering filled with Egyptian food photography. Members can open their dated diary immediately or scroll into the dish carousel. In the diary, the recorded calorie total sits beside a familiar plate that opens its portion editor.
 
-Ingredient illustrations make the pantry approachable. The cooking experience uses actual stateful Three.js geometry, and its dish covers are original procedural PNG exports. Keep the identity assets and the simulation distinct in purpose. This document records the implemented local review build; PRODUCT.md and the kitchen surface contract retain product and screen-sequence authority.
+The food atlas and recipe kitchen share the diary’s cream workspace. Herb green marks the selected desktop destination and the leading statistic. Fine rules align bilingual food names, edible weights and nutrients, with terracotta actions for composing a recipe or recording a portion.
 
 **Key Characteristics:**
 
-- Cream canvas, herb actions, terracotta food accents.
-- Arabic RTL with local Tajawal and Manrope fonts.
-- Supplied SVG identity and ingredient art, with rounded cards and pill actions.
-- Flat tonal panels around a stateful cooking scene.
-- Visible availability, preview and timing explanations.
+- Arabic RTL reading order with visible units and isolated numeric runs.
+- Eight supplied overhead cutouts with shadows that follow the plate silhouette.
+- A right-hand desktop navigation rail and a horizontally scrollable phone navigation row.
+- Dated intake and targets, with estimates placed beside the portion controls.
+- Protein, carbohydrates and fat in a consistent order across the diary and directory.
 
 ## Colors
 
-Warm cream and paper surfaces carry deep herb typography, earthy illustration colors and restrained semantic status tints. Frontmatter values are normative; the descriptive names below explain their roles.
-
 ### Primary
 
-- **Herb** anchors headings, links, selected filters, primary actions, progress and keyboard focus. Its deeper hover tone signals action.
+- **Diary herb green** (#244c3d) fills the daily balance and selected segments. Links and line icons use the same green on cream.
+- **Bonyan mark green** (#234b3c) belongs to the supplied identity artwork. Keep the original green and terracotta paths in the mark.
 
 ### Secondary
 
-- **Terracotta** belongs to the supplied food art and identity. **Action** is its darker text and action companion, used for the highlighted pantry headline and caret; the kit also defines an accent button variant.
+- **Action terracotta** (#93422b) gives the main record and save actions white lettering. Its darker clay hover keeps the label legible.
+- **Bonyan mark terracotta** (#c65b3d) colors the steam in the identity artwork.
 
 ### Tertiary
 
-- **Saffron** marks saved recipe controls and text selection.
-- **Ready**, **Check**, and **Missing** pair pale green, yellow and clay surfaces with their corresponding dark text. Status always has a written label.
-- **Notice** backs unresolved ingredient and offline/error messages.
+- **Protein green, carbohydrate ochre and fat clay** (#587d59, #ba842a, #b65f42) identify nutrients on paper. Each has a lighter companion for the dark balance panel.
+- **Ochre focus** (#ae711f) identifies keyboard focus on diary controls. **Bonyan saffron** (#e9b949) remains the text-selection color.
 
 ### Neutral
 
-- **Cream** is the page canvas; **Paper** is the ingredient and recipe card surface; **Field** is the form-control surface.
-- **Ink** is body text. **Muted** is supporting copy, English names, metadata and fully opaque placeholders.
-- **Line** separates sections and bounds cards. **Field Border** and **Chip Border** provide stronger control edges.
-- **Panel** groups pantry totals, instructions and cooking steps. **Selected** indicates a chosen ingredient. **Tray Action** grounds the Add action. **Scene** is the WebGL scene background and its CSS fallback.
+- **Diary cream** (#fcf6e9) grounds the welcome. The workspace uses the slightly darker desk color behind light panels, with fine lines separating filters, ingredients and search results.
+- **Green-black ink** (#21392f) carries headings and values. Secondary ink carries units, dates and descriptions. Soft rules divide rows, and form edges are stronger than panel borders.
+- **Featured plate background** (#edddbb) frames the diary photograph. Use the paler sand on the portion header and alternate oat, sage and blush across library image wells.
 
-**The Status Has Words Rule.** Color supports availability; it never replaces the explicit ready, quantity-check, missing or preview label.
+**The Macro Label Rule.** Pair each nutrient color with its Arabic name and its value in grams.
 
 ## Typography
 
-**Display and body font:** Tajawal, with system-ui and sans-serif fallbacks for Arabic. **Latin and numeric font:** Manrope, with sans-serif fallback. Local Fontsource imports supply Tajawal Arabic weights 400, 500 and 700, and Manrope Latin weights 500 and 700. No remote font request is required.
+**Display Font:** Tajawal (with system-ui, sans-serif)
+**Body Font:** Tajawal (with system-ui, sans-serif)
+**Numeric figures** use Manrope with Tajawal and sans-serif fallbacks.
 
-The Arabic hierarchy is broad and readable, with bold green headings, comfortable paragraph leading and compact metadata. English aliases stay secondary. The app shell uses a base line-height of 1.5; paragraphs increase it to the body value in frontmatter. Body size follows the browser's normal 16px base rather than an explicit root size.
+Local Arabic faces use weights 400, 500 and 700. Manrope provides Latin weights 500 and 700. Apply tabular figures to isolated numbers and left-to-right quantity fields. The joined Arabic letters keep their natural spacing. The BONYAN aperture uses a separate 900-weight Arial Black/Arial stack. It reads left to right, with the surrounding Arabic copy right to left.
 
-- **Display:** page headings use the fluid display role. The mobile pantry headline is explicitly 42px, mobile cooking headings 34px, and owner headings 36px.
-- **Headline:** section headings use the headline role, reducing to 24px at the mobile breakpoint.
-- **Title:** card headings and prominent step instructions use 19px; instructions retain paragraph leading.
-- **Body:** normal descriptive copy uses the body role. Pantry introduction copy is 20px on desktop and 18px on mobile.
-- **Label and supporting:** preference labels and status text use 14px; ingredient aliases use 12px and ingredient names use 18px, reducing to 16px on mobile.
-- **Time:** the review duration uses the large Manrope time role. Step counters also use Manrope.
+### Hierarchy
 
-**The Local Pairing Rule.** Preserve Tajawal for Arabic and Manrope for English labels and numerical emphasis; new surfaces inherit the same pairing.
-
-The Egyptian meals carousel pairs a lighter English dish name with a heavier Arabic name in the center of the composition. Its CSS requests weights 400 and 800 respectively while retaining the existing local fonts. Title sizes adapt to their content. Isolate slash-separated carousel counts with LTR `bdi` inside the Arabic interface; recommendation scores use natural Arabic wording such as “17 من 100”.
+- **Display** (Tajawal, 700, 2.1–3.35rem): the page heading. Diary and directory headings reduce to 2rem at 700px and 1.85rem at 450px.
+- **Headline** (Tajawal, 700, 1.5–2rem): section headings. The balance, journal and weekly chart use 1.55rem. The feature dish can use up to 2.5rem.
+- **Title** (Tajawal, 700, 1.35rem): directory dish names wrap as needed and reduce to 1.15rem on phones.
+- **Body** (Tajawal, 500, 16px): interface copy has 1.55 line height. Descriptive paragraphs have 1.75 line height.
+- **Label** (Tajawal, 700, 16px): the field name and unit stay together.
+- **Energy** (Manrope, 700, 3–4.8rem): the largest numeric scale belongs to the recorded daily total.
+- **Portion energy** (Manrope, 700, 2.85rem): the estimated total reduces to 2rem inside the compact phone estimate.
 
 ## Layout
 
-The document is Arabic RTL. Main content is centered within a 1240px maximum width, including 24px side padding; desktop vertical padding is 48px above and 80px below. The header uses the same centered alignment, a minimum height of 104px, a 190px logo and 44px navigation targets. Section spacing is mostly 24–48px, with compact gaps for related fields.
+At 1100px and wider, the workspace places a 185px navigation rail on the right. The rail’s contents stick to the top. Main content and footer are centered in the remaining column, capped at 1180px with at least 27px on either side. Below 1100px the navigation moves above the workspace. At 700px and below the brand sits above a scrollable row, and the main content has 14px gutters.
 
-Desktop pantry introduction uses a 1.4:1 grid with a 56px gap. The pantry body pairs a flexible ingredient area with a 330px sidebar and a 40px gap. Ingredient choices form four columns. Recipe cards form two columns with a 32px gap. Review content uses a 1.3:1 split and a 48px gap. Owner pages use a 220px navigation column, 40px gap, and forms no wider than 600px.
+The diary places the balance to the right of the featured plate (1.05fr to 1fr). The journal and seven-day chart follow in a wider and narrower column (1.55fr to 1fr). At 700px and below, the reading order is balance, plate, journal, chart.
 
-At 1000px and below, ingredient choices become three columns, the pantry sidebar narrows to 300px, and entry text and its action stack. The cooking step column narrows from 320px to 280px and scene height from 460px to 400px.
+The directory has three columns on desktop and two at 700px and below. A tile at most 230px wide gives each macro its own row. The label and dot sit at the start, with the value and unit together at the opposite edge. This rule follows the tile width. The balance and portion estimate retain three macro columns on phones.
 
-At 700px and below, main padding is 32px 18px 48px. Header navigation occupies a second row, the logo is 166px wide, and the pantry, recipes, review, cooking and owner layouts become single columns. Ingredients retain three columns with 10px gaps. The scene becomes 320px tall; its ingredient tray scrolls horizontally below it and precedes the instruction panel. Desktop cooking places the scene on the left and steps on the right using an LTR grid with RTL children. Recipe covers are 240px tall at every width: the final stylesheet declaration overrides the earlier mobile cover-height rule.
-
-Panels use 28px padding by default, generally 24px on mobile; review instructions use 32px desktop padding. Keep flexible columns shrinkable and the tray within its parent. The reviewed 360px layout is the narrow-screen reference. Telegram safe-area variables pad the app edges; the footer includes both browser and Telegram bottom insets.
-
-The Egyptian meals carousel has its own responsive composition: circular plate on the left, paired titles and actions in the center, and an RTL information panel on the right, with a pastel arc and thumbnail navigation below. Its desktop canvas scales from 1040 by 580px within the available container. Below an actual container width of 760px it stacks the plate, titles, actions, information, thumbnails and caption in normal document flow. This component boundary is independent of the shell's 700px mobile breakpoint.
-
-Only the collection at `/meals` enables a finite pinned scroll sequence. Pinning requires an actual component width of at least 760px, a viewport at least 760px wide and 650px high, and reduced motion disabled. The pin releases after the last dish and is removed when those conditions stop matching. Embedded recommendations, narrow containers and reduced-motion mode retain ordinary page scrolling.
+The portion screen pairs the edible quantity form on the right with live nutrition facts on the left. At 700px and below, the calorie and macro estimate moves into the form between the quantity presets and meal type. A separate panel below holds additional nutrients. The image and Arabic copy remain side by side in the portion header. Goal and manual-entry forms use a centered column of up to 700px.
 
 ## Elevation & Depth
 
-The implemented screens primarily use flat color layers, thin borders and spacing. Ingredient cards, recipe cards and sage panels have no ambient shadow. Food depth comes from the actual 3D scene. The supplied generic card primitive retains an ambient shadow token, but current page cards do not apply that primitive.
+Paper panels, low-contrast borders and horizontal rules separate the diary. The food photographs supply the depth. The optional plate viewer uses a broader shadow on the active plate and a smaller one on its thumbnails.
 
-- **Brand card shadow:** `0 12px 32px #234b3c12`, reserved for the supplied generic card style.
-- **Focus separation:** `0 0 0 3px var(--bc-cream)` accompanies a 3px herb outline with a 3px offset in the final cascade.
+- **Overhead plate** (`drop-shadow(0 9px 7px #352b1a30)`): use on directory, feature and portion photographs.
 
-**The Quiet Surface Rule.** Keep existing pantry, recipe and instruction surfaces flat; retain depth in the dish geometry and the visible keyboard focus treatment.
-
-The dish orbit surface has a scoped exception: transparent dish images use `drop-shadow(0 12px 10px #2329252b) drop-shadow(0 2px 3px #2329251a)` and its information panel uses `0 22px 45px -30px #23292544`. These soft shadows separate the orbiting plate and paper panel from the arc; they do not change the existing flat card system. Do not add a circular border, background or clipping to the dish images.
+**The Plate Shadow Rule.** Apply the shadow to the transparent photograph so it follows the original plate silhouette.
 
 ## Shapes
 
-The supplied brand radius is 24px. Ingredient cards, recipe cards, major panels and scene clipping use it consistently. Field and notice corners are smaller; tray tiles use the intermediate tray radius. Primary buttons, filter chips and status badges are full pills. Toolbar actions use their own rounded outline shape. Saved controls and ingredient selection markers are circular.
-
-The desktop pantry art is an arched still life with `50% 50% 24px 24px` corners; mobile uses the ordinary card shape. Keep the supplied SVG marks, ingredient silhouettes and kitchen tile pattern unchanged. Standard inline interface icons are 21px, based on 24-unit SVG viewboxes with rounded 1.8-unit strokes; the mobile header uses 17px icons.
+Large diary and portion panels use a 20px corner. Directory cards clip their tinted image well to a 16px corner. Actions, fields and segmented choices use smaller corners (10px, 9px and 7px). The 8px nutrient dots remain circular. The bounds of each plate come from its own photographed edge and transparent background.
 
 ## Components
 
-### Buttons
+### Actions and fields
 
-Confident pills with herb fill, cream text and weight 700. Primary actions have a 48px minimum height and 12px by 24px padding; the pantry entry action uses 12px by 20px. Hover deepens the fill and press moves down 1px. Transform and background transitions are 160ms with the default CSS easing. The supplied accent variant uses the Action colors; the current main workflows use herb primary actions. Disabled primary buttons have 0.5 opacity and a not-allowed cursor; other disabled buttons use 0.55. Ordinary text and toolbar actions have a 44px minimum height, 8px by 12px padding, and the Text Hover color on hover. Preserve the common focus treatment.
+- **Primary** record and save buttons use terracotta, bold white Arabic labels, a 10px corner and a minimum height of 44px. Links such as “عرض الحصة” open a portion. The feature link uses a dark clay tone.
+- **Secondary** navigation and manual-entry actions use herb text, often with a line icon. Independent bookmark buttons expose their pressed state and fill the bookmark when saved.
+- **Focus** on buttons, links and fields is visible as a 3px ochre outline with a 3px offset. Native quantity, search, date and select controls retain keyboard access. Typed quantities use left-to-right digits.
+- **Selected** modes and portion presets use white text on herb. Mode buttons share a pale segmented track. Presets have individual borders and wrap when space runs out.
 
-### Chips and status badges
+### Header and date
 
-Equipment and filter chips are outlined pills with a 44px minimum target, 14px text and the final 6px by 12px padding. Pressed chips use herb and cream. Hover changes chip text to Text Hover through the shared button rule. Status badges are noninteractive, have 14px text and 6px by 12px padding; use the actual status words alongside their green, yellow or clay tint.
+Use the supplied Bonyan mark beside بنيان with Nutrition underneath. Seven icon-and-text links connect الرئيسية, يومي, أطلس الطعام, مطبخي, الوجبات, المحفوظات and أهدافي. The active sidebar link uses cream lettering on solid herb. Horizontal navigation uses a pale green selection. At 450px and below the workspace icons sit above their labels. The welcome has a horizontal desktop header and a brand-only header at 700px and below. The earlier-day arrow sits to the right of the date picker.
 
-### Cards / Containers
+### Welcome and dish orbit
 
-Ingredient choices are Paper cards with a thin Line border, centered supplied SVG art, a bold Arabic name, smaller English alias and circular plus/check marker. Default minimum height is 170px; selected choices use a 2px herb border and Selected fill. Mobile minimum height is 144px. Desktop art fits 90px by 86px, mobile art 70px square.
+Center the Arabic title above the BONYAN glyphs. The letters clip a single overhead composition assembled from the supplied plates. Place the short Arabic description and green diary link below the word, with the discovery link at the foot of the viewport. Scrolling enlarges the B and reveals the Egyptian dish orbit on a herb field. With reduced motion the orbit follows the word in normal document flow. The orbit header links to the atlas, and each selected dish offers portion details and a bookmark.
 
-Recipe cards show the user's transparent dish PNGs with `object-fit: contain` and a soft silhouette shadow. Their information area uses 28px padding, reducing to 24px on mobile. A circular bookmark control sits over the cover, using saffron when saved. Include a title, English name, written availability badge, timing/match metadata, explanation and review action. Cards themselves have no hover lift; their controls carry interaction states.
+### Food atlas
 
-### Inputs / Fields
+Under the heading, three numeric tiles count dishes, ingredient records and named cuisines. The dish count occupies the dark herb tile on the right. In the initial dishes view, the burger, mujadara and taco cards link to editable recipes. Each carries an overhead photograph, cuisine, Arabic dish name and calories per serving. On phones all three cards stay in one row, with each photograph above its text.
 
-Native text inputs, selects and textareas use Field fill, Ink text, a 1px Field Border, the field radius, 44px minimum height and 10px by 12px padding. Placeholders are Muted at opacity 1. Labels sit 6px above their fields. The main pantry entry wraps a borderless input and primary action in a shared pill; ingredient search uses an underline. Owner controls inherit the interface font, including catalog textareas. The kit's unused generic input class has different dimensions; follow the actual native field styling for current screens. No custom invalid-field visual state is implemented; errors are explained in written notices.
+The results panel starts with the dishes/ingredients switch and inline Arabic or English search. Dishes have labeled cuisine, diet, budget and sort controls. On phones the filters occupy two columns. The result count and a per-100 g key precede the ruled list. Opening a row shows its reference, portion weight, recalculated nutrients and record action. Complete recipes also link to the kitchen.
 
-### Navigation
+### Recipe kitchen
 
-Herb text links use a transparent 2px lower border at rest; the current route receives a herb border and weight 700. Hover underlines the link with a 5px text-underline offset. Mobile retains visible text navigation in a full-width second row. The owner sidebar uses a Ready-tinted rounded current item and becomes a wrapping horizontal group on mobile.
+Give ingredients the wider right column and the portion calculation the left column, using a 1.35fr / 0.8fr grid with an 18px gap. At 700px and below the portions panel follows the ingredients. Keep the search icon inside the field and the addable matches immediately below. Each chosen ingredient has its own gram input and remove action.
 
-### Cooking scene, tray and step panel
+A 4px herb top rule identifies the portion panel. It shows whole-recipe energy, final cooked weight, the weight eaten and the resulting nutrient table. The meal selector and terracotta diary action follow. The optional photo or name estimate opens above both panels for ingredient review.
 
-The clipped scene contains real geometry. An inset pill with a dashed Field Border labels the drop target; the initial empty pan is valid before ingredients are added. Each 106px-wide tray tile combines supplied ingredient art with a full-width keyboard-accessible Add action. Added tiles fade to 0.55 opacity and their actions disable. The step panel uses the Panel fill, card radius, explicit step counter, instructions, full-width primary action and a separate statement of actual recipe duration.
+### Daily balance and goals
 
-The normal simulated transition lasts 850ms, reduced to 100ms under reduced motion; CSS animations and transitions are removed and scene ingredient movement is suppressed in that mode. The result exposes rotate/reset, export and save actions. Procedural covers and exports must depict the corresponding dish, including the filled soup surfaces and visible separate potato slices. Keep missing-ingredient preview visibly labelled and preserve the usable text fallback when WebGL is unavailable.
+Show recorded calories first, then protein, carbohydrates and fat. A dated goal adds the chosen target, the remaining or excess amount and three slim macro progress bars. An unset goal leaves the recorded figures visible and presents the link to set targets. The goal form prints its effective date and gives each of the four targets a labeled field with its unit.
 
-### Egyptian dish orbit carousel
+### Meal journal and week
 
-The reusable carousel and Egyptian catalog adapter present the eight published recipes on `/meals` and reuse the same composition for pantry recommendations. They retain the cream/herb identity, local font pairing and actual catalog content. A transparent top-view dish with a soft shadow, the lighter/heavier title pair, a softly colored arc and the right-hand information panel form this surface's signature. The panel uses the `dish-orbit-panel` treatment; its review action uses `dish-orbit-action`, a local rounded-rectangle variation on the main pill actions.
+Group entries by meal type. Each row shows food identity, edible grams, protein, calories and an edit action. The empty state offers the first meal and a manual food entry. The weekly chart has seven selectable days, a calories/protein switch and a count of logged days. An em dash and an empty plot position identify an unlogged day.
 
-GSAP moves outgoing and incoming plates around an off-center orbit, wipes the two title lines in opposing directions, fades the information and reshapes the arc. Reduced motion selects the next dish immediately and removes thumbnail/pager transitions and scroll pinning. Buttons, thumbnail choices, RTL arrow keys, Home/End and horizontal plate swipes provide equivalent selection routes; hidden dish content is inert and changes are announced. Keep visible focus, selected thumbnail/pager states and explicit information/ingredients tabs.
+### Meal directory and saved meals
 
-The primary action opens the real recipe review; save and feedback use the existing device state. Recommendations retain their original ranking and quantity checks. All eight meals use the user's supplied transparent photographs; procedural renders remain load-error fallbacks. Captions identify illustrative imagery. Do not imply that carousel photography replaces the stateful cooking scene. Implementation and asset details live in `docs/dish-orbit-carousel.md`.
+Each tile opens a portion and has a separately operable bookmark at its upper right. Show the Arabic dish name, reference energy, serving weight and the three macro values. The eight supplied cutouts depict shakshuka, ful medames, koshari, taameya, lentil soup, molokhia with rice and chicken, chicken with potatoes, and rice with vermicelli. Center the overhead photograph on the tinted background. A single photo may serve as the larger diary feature and a small journal thumbnail.
+
+Search matches dishes and ingredients. The sort control offers directory order, higher protein and lower calories. The grid is the initial view. The optional two-dimensional plate viewer keeps the same food, saving and portion actions and supports reduced motion.
+
+### Portion and manual entry
+
+Put the dish name, description, reference weight and bookmark beside the portion photograph. The weight editor offers grams or servings, including 100 g, half, one, one and a half, and two servings. Changing the amount updates calories and macros immediately. Show fiber, total sugar, saturated fat and sodium in separate ruled rows. The disclosure lists reference ingredients, their edible weights and the linked source. The record action shows the selected diary date alongside it.
+
+Manual food entry groups label values with their reference weight and the amount eaten. Show the scaled preview before saving. Unknown secondary label values appear as غير متاح in the nutrient table.
 
 ## Do's and Don'ts
 
-### Do:
+### Do
 
-- **Do** preserve the supplied cream, herb and terracotta identity, outlined logo, SVG ingredient art and 24px card language.
-- **Do** keep Arabic RTL, local font pairing, visible keyboard focus and keyboard Add alternatives.
-- **Do** use written status and quantity explanations alongside semantic colors.
-- **Do** keep procedural dish covers consistent with the actual cooking geometry and exports.
-- **Do** preserve the 360px layout, scrolling ingredient tray and reduced-motion behavior.
+- Do keep the selected date visible when setting targets or recording a portion.
+- Do show the reference serving weight beside its energy and identify portion values as estimates.
+- Do let Arabic dish names wrap and give each nutrient a full row when a directory tile is narrow.
+- Do keep a day without entries visibly unlogged in the weekly chart.
+- Do label atlas list values per 100 g and pictured recipe values per serving.
 
-### Don't:
+### Don't
 
-- **Don't** substitute generated visual comps or decorative ingredient art for the stateful cooking scene.
-- **Don't** imply that a preview changes pantry availability or that simulation timing measures cooking doneness.
-- **Don't** replace the supplied identity, fonts or rounded shapes with a new visual system.
-- **Don't** dim placeholders with opacity or add ambient shadows to the currently flat page cards.
+- Don't crop individual directory or orbit plates to a circle. Keep the photographed rim and its shadow intact.
+- Don't fill a missing label value with zero or draw a goal bar before a member sets a target.

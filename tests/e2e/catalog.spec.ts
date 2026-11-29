@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { mkdir } from "node:fs/promises";
+import type { Meal } from "../../src/shared/nutrition";
 import { rank } from "../../src/shared/recommender";
 import { defaultPreferences } from "../../src/shared/domain";
 test("public API parity, privacy, admin publication and validation", async ({
@@ -62,141 +62,65 @@ test("public API parity, privacy, admin publication and validation", async ({
 	});
 	expect((await request.get("/api/recipes/review-draft")).status()).toBe(404);
 });
-test("every supported dish completes with keyboard controls and exports its actual scene", async ({
-	page,
+
+test("owner publishes nutrition portions and protects concurrent edits", async ({
 	request,
 }) => {
-	test.setTimeout(180000);
-	await mkdir(".impeccable/review/dishes", { recursive: true });
-	const c = await (await request.get("/api/catalog")).json();
-	for (const r of c.recipes) {
-		await page.goto("/");
-		await expect(
-			page.getByRole("heading", { name: "ماذا في مطبخك؟" }),
-		).toBeVisible();
-		await page.evaluate(
-			({ r, p }) => {
-				localStorage.setItem(
-					"bc:device",
-					JSON.stringify({
-						version: 1,
-						pantry: r.ingredients
-							.filter((i: any) => !i.optional)
-							.map((i: any) => ({
-								id: i.id,
-								amount: i.amount,
-								unit: i.unit,
-								confirmed: true,
-							})),
-						preferences: { ...p, servings: r.servings },
-						shopping: [],
-						saved: [],
-						likes: {},
-					}),
-				);
-			},
-			{ r, p: defaultPreferences },
+	const collection = "/api/admin/meals",
+		id = "nutrition-test-draft",
+		url = collection + "/" + id;
+	expect((await request.get(collection)).status()).toBe(401);
+	expect((await request.post(collection, { data: {} })).status()).toBe(401);
+	const publicMeals = async (): Promise<Meal[]> =>
+		(await (await request.get("/api/meals")).json()).meals;
+	await request.post("/api/auth/dev-login", { data: {} });
+	const ownerMeals = async (): Promise<Meal[]> =>
+		(await (await request.get(collection)).json()).meals;
+	const available = await ownerMeals(),
+		existing = available.find((m) => m.id === id);
+	const draft = {
+		...available.find((m) => m.id === "koshari")!,
+		id,
+		state: "draft",
+		revision: existing?.revision ?? 1,
+	};
+	try {
+		const initial = existing
+			? await request.put(url, { data: draft })
+			: await request.post(collection, { data: draft });
+		expect(initial.status()).toBe(200);
+		const saved: Meal = (await initial.json()).meal;
+		expect((await request.post(collection, { data: saved })).status()).toBe(
+			409,
 		);
-		await page.goto(`/recipes/${r.id}`);
-		await page.getByRole("button", { name: "ابدأ الطبخ", exact: true }).click();
-		await expect(page.locator("canvas")).toBeVisible();
-		for (const step of r.steps) {
-			for (const id of step.inputs.filter(
-				(id: string) => !r.ingredients.find((i: any) => i.id === id).optional,
-			)) {
-				const name = c.ingredients.find((i: any) => i.id === id).ar;
-				await page
-					.getByRole("button", { name: `أضف ${name}`, exact: true })
-					.focus();
-				await page.keyboard.press("Enter");
-			}
-			await page
-				.getByRole("button", {
-					name:
-						step.action === "plate"
-							? "قدّم الطبق"
-							: step.action === "cook"
-								? "حاكِ الطهي"
-								: "الخطوة التالية",
-					exact: true,
+		expect(await publicMeals()).not.toContainEqual(
+			expect.objectContaining({ id }),
+		);
+		expect(
+			(
+				await request.put(url, {
+					data: { ...saved, state: "published", items: [] },
 				})
-				.click();
-			await expect(
-				page.getByRole("button", { name: "جارٍ التحضير…" }),
-			).toHaveCount(0);
-		}
-		await expect(
-			page.getByRole("heading", { name: "صُنعت باختياراتك." }),
-		).toBeVisible();
-		const download = page.waitForEvent("download");
-		await page.getByRole("button", { name: "تنزيل صورة الطبق" }).click();
-		await (await download).saveAs(`.impeccable/review/dishes/${r.visual}.png`);
+			).status(),
+		).toBe(400);
+		const published = await request.put(url, {
+			data: { ...saved, state: "published" },
+		});
+		expect(published.status()).toBe(200);
+		expect(await publicMeals()).toContainEqual(
+			expect.objectContaining({ id, items: saved.items }),
+		);
+		expect((await request.put(url, { data: saved })).status()).toBe(409);
+	} finally {
+		const current = (await ownerMeals()).find((m) => m.id === id);
+		if (current)
+			expect(
+				(
+					await request.put(url, { data: { ...current, state: "archived" } })
+				).status(),
+			).toBe(200);
 	}
-});
-test("touch-width pointer drag, outside drop and reduced motion", async ({
-	page,
-	request,
-}) => {
-	await page.setViewportSize({ width: 360, height: 800 });
-	await page.emulateMedia({ reducedMotion: "reduce" });
-	const c = await (await request.get("/api/catalog")).json(),
-		r = c.recipes.find((r: any) => r.id === "shakshuka");
-	await page.goto("/");
-	await expect(
-		page.getByRole("heading", { name: "ماذا في مطبخك؟" }),
-	).toBeVisible();
-	await page.evaluate(
-		({ r, p }) =>
-			localStorage.setItem(
-				"bc:device",
-				JSON.stringify({
-					version: 1,
-					pantry: r.ingredients.map((i: any) => ({
-						id: i.id,
-						amount: i.amount,
-						unit: i.unit,
-						confirmed: true,
-					})),
-					preferences: p,
-					shopping: [],
-					saved: [],
-					likes: {},
-				}),
-			),
-		{ r, p: defaultPreferences },
+	expect(await publicMeals()).not.toContainEqual(
+		expect.objectContaining({ id }),
 	);
-	await page.goto("/recipes/shakshuka");
-	await page.getByRole("button", { name: "ابدأ الطبخ", exact: true }).click();
-	await expect(page.locator("canvas")).toBeVisible();
-	const handle = page
-		.locator(".tray-item")
-		.filter({ has: page.getByText("زيت", { exact: true }) })
-		.locator(".drag-handle");
-	await handle.scrollIntoViewIfNeeded();
-	const from = await handle.boundingBox();
-	await page.mouse.move(from!.x + 30, from!.y + 20);
-	await page.mouse.down();
-	await page.mouse.move(5, 5, { steps: 6 });
-	await page.mouse.up();
-	await expect(
-		page.getByRole("button", { name: "أضف زيت", exact: true }),
-	).toBeEnabled();
-	await page.getByTestId("cooking-target").scrollIntoViewIfNeeded();
-	await handle.scrollIntoViewIfNeeded();
-	const a = await handle.boundingBox(),
-		b = await page.getByTestId("cooking-target").boundingBox();
-	await page.mouse.move(a!.x + 30, a!.y + 20);
-	await page.mouse.down();
-	await page.mouse.move(b!.x + b!.width / 2, b!.y + b!.height / 2, {
-		steps: 8,
-	});
-	await page.mouse.up();
-	await expect(
-		page.getByRole("button", { name: "أضف زيت", exact: true }),
-	).toBeDisabled();
-	expect(
-		await page.evaluate(
-			() => document.documentElement.scrollWidth <= innerWidth,
-		),
-	).toBe(true);
 });

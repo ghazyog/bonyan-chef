@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-06T09:20:33.569062+00:00",
-  "title": "Design System: Bonyan Chef",
+  "generatedAt": "2026-11-28T23:19:04.987Z",
+  "title": "Design System: Bonyan Nutrition",
   "extensions": {
     "colorMeta": {
-      "herb": {
+      "brand-herb": {
         "role": "primary",
-        "displayName": "Herb",
+        "displayName": "Bonyan mark green",
         "tonalRamp": [
           "oklch(15% 0.0527 166.94)",
           "oklch(26% 0.0527 166.94)",
@@ -18,23 +18,9 @@
           "oklch(95% 0.0527 166.94)"
         ]
       },
-      "herb-hover": {
-        "role": "primary",
-        "displayName": "Herb Hover",
-        "tonalRamp": [
-          "oklch(15% 0.0449 167.50)",
-          "oklch(26% 0.0449 167.50)",
-          "oklch(38% 0.0449 167.50)",
-          "oklch(49% 0.0449 167.50)",
-          "oklch(61% 0.0449 167.50)",
-          "oklch(72% 0.0449 167.50)",
-          "oklch(84% 0.0449 167.50)",
-          "oklch(95% 0.0449 167.50)"
-        ]
-      },
-      "terracotta": {
+      "brand-terracotta": {
         "role": "secondary",
-        "displayName": "Terracotta",
+        "displayName": "Bonyan mark terracotta",
         "tonalRamp": [
           "oklch(15% 0.1441 36.53)",
           "oklch(26% 0.1441 36.53)",
@@ -46,219 +32,345 @@
           "oklch(95% 0.1441 36.53)"
         ]
       },
-      "action": {
-        "role": "secondary",
-        "displayName": "Action",
+      "brand-cream": {
+        "role": "neutral",
+        "displayName": "Bonyan cream",
         "tonalRamp": [
-          "oklch(15% 0.1408 33.72)",
-          "oklch(26% 0.1408 33.72)",
-          "oklch(38% 0.1408 33.72)",
-          "oklch(49% 0.1408 33.72)",
-          "oklch(61% 0.1408 33.72)",
-          "oklch(72% 0.1408 33.72)",
-          "oklch(84% 0.1408 33.72)",
-          "oklch(95% 0.1408 33.72)"
-        ]
-      },
-      "action-hover": {
-        "role": "secondary",
-        "displayName": "Action Hover",
-        "tonalRamp": [
-          "oklch(15% 0.1267 33.63)",
-          "oklch(26% 0.1267 33.63)",
-          "oklch(38% 0.1267 33.63)",
-          "oklch(49% 0.1267 33.63)",
-          "oklch(61% 0.1267 33.63)",
-          "oklch(72% 0.1267 33.63)",
-          "oklch(84% 0.1267 33.63)",
-          "oklch(95% 0.1267 33.63)"
-        ]
-      },
-      "text-hover": {
-        "role": "secondary",
-        "displayName": "Text Hover",
-        "tonalRamp": [
-          "oklch(15% 0.1292 33.75)",
-          "oklch(26% 0.1292 33.75)",
-          "oklch(38% 0.1292 33.75)",
-          "oklch(49% 0.1292 33.75)",
-          "oklch(61% 0.1292 33.75)",
-          "oklch(72% 0.1292 33.75)",
-          "oklch(84% 0.1292 33.75)",
-          "oklch(95% 0.1292 33.75)"
+          "oklch(15% 0.0208 79.1)",
+          "oklch(26% 0.0208 79.1)",
+          "oklch(38% 0.0208 79.1)",
+          "oklch(49% 0.0208 79.1)",
+          "oklch(61% 0.0208 79.1)",
+          "oklch(72% 0.0208 79.1)",
+          "oklch(84% 0.0208 79.1)",
+          "oklch(95% 0.0208 79.1)"
         ]
       },
       "saffron": {
         "role": "tertiary",
-        "displayName": "Saffron",
+        "displayName": "Bonyan saffron",
         "tonalRamp": [
-          "oklch(15% 0.1379 85.20)",
-          "oklch(26% 0.1379 85.20)",
-          "oklch(38% 0.1379 85.20)",
-          "oklch(49% 0.1379 85.20)",
-          "oklch(61% 0.1379 85.20)",
-          "oklch(72% 0.1379 85.20)",
-          "oklch(84% 0.1379 85.20)",
-          "oklch(95% 0.1379 85.20)"
+          "oklch(15% 0.1379 85.2)",
+          "oklch(26% 0.1379 85.2)",
+          "oklch(38% 0.1379 85.2)",
+          "oklch(49% 0.1379 85.2)",
+          "oklch(61% 0.1379 85.2)",
+          "oklch(72% 0.1379 85.2)",
+          "oklch(84% 0.1379 85.2)",
+          "oklch(95% 0.1379 85.2)"
+        ]
+      },
+      "herb": {
+        "role": "primary",
+        "displayName": "Diary herb green",
+        "tonalRamp": [
+          "oklch(15% 0.0527 167.01)",
+          "oklch(26% 0.0527 167.01)",
+          "oklch(38% 0.0527 167.01)",
+          "oklch(49% 0.0527 167.01)",
+          "oklch(61% 0.0527 167.01)",
+          "oklch(72% 0.0527 167.01)",
+          "oklch(84% 0.0527 167.01)",
+          "oklch(95% 0.0527 167.01)"
+        ]
+      },
+      "terra": {
+        "role": "secondary",
+        "displayName": "Action terracotta",
+        "tonalRamp": [
+          "oklch(15% 0.1154 36.69)",
+          "oklch(26% 0.1154 36.69)",
+          "oklch(38% 0.1154 36.69)",
+          "oklch(49% 0.1154 36.69)",
+          "oklch(61% 0.1154 36.69)",
+          "oklch(72% 0.1154 36.69)",
+          "oklch(84% 0.1154 36.69)",
+          "oklch(95% 0.1154 36.69)"
+        ]
+      },
+      "terra-hover": {
+        "role": "secondary",
+        "displayName": "Pressed clay",
+        "tonalRamp": [
+          "oklch(15% 0.0973 38.36)",
+          "oklch(26% 0.0973 38.36)",
+          "oklch(38% 0.0973 38.36)",
+          "oklch(49% 0.0973 38.36)",
+          "oklch(61% 0.0973 38.36)",
+          "oklch(72% 0.0973 38.36)",
+          "oklch(84% 0.0973 38.36)",
+          "oklch(95% 0.0973 38.36)"
+        ]
+      },
+      "on-action": {
+        "role": "neutral",
+        "displayName": "White action text",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
         ]
       },
       "cream": {
         "role": "neutral",
-        "displayName": "Cream",
+        "displayName": "Diary cream",
         "tonalRamp": [
-          "oklch(15% 0.0208 79.10)",
-          "oklch(26% 0.0208 79.10)",
-          "oklch(38% 0.0208 79.10)",
-          "oklch(49% 0.0208 79.10)",
-          "oklch(61% 0.0208 79.10)",
-          "oklch(72% 0.0208 79.10)",
-          "oklch(84% 0.0208 79.10)",
-          "oklch(95% 0.0208 79.10)"
+          "oklch(15% 0.0183 86.15)",
+          "oklch(26% 0.0183 86.15)",
+          "oklch(38% 0.0183 86.15)",
+          "oklch(49% 0.0183 86.15)",
+          "oklch(61% 0.0183 86.15)",
+          "oklch(72% 0.0183 86.15)",
+          "oklch(84% 0.0183 86.15)",
+          "oklch(95% 0.0183 86.15)"
         ]
       },
-      "paper": {
+      "surface": {
         "role": "neutral",
-        "displayName": "Paper",
+        "displayName": "Warm paper",
         "tonalRamp": [
-          "oklch(15% 0.0118 79.79)",
-          "oklch(26% 0.0118 79.79)",
-          "oklch(38% 0.0118 79.79)",
-          "oklch(49% 0.0118 79.79)",
-          "oklch(61% 0.0118 79.79)",
-          "oklch(72% 0.0118 79.79)",
-          "oklch(84% 0.0118 79.79)",
-          "oklch(95% 0.0118 79.79)"
-        ]
-      },
-      "field": {
-        "role": "neutral",
-        "displayName": "Field",
-        "tonalRamp": [
-          "oklch(15% 0.0082 91.48)",
-          "oklch(26% 0.0082 91.48)",
-          "oklch(38% 0.0082 91.48)",
-          "oklch(49% 0.0082 91.48)",
-          "oklch(61% 0.0082 91.48)",
-          "oklch(72% 0.0082 91.48)",
-          "oklch(84% 0.0082 91.48)",
-          "oklch(95% 0.0082 91.48)"
+          "oklch(15% 0.013 82.4)",
+          "oklch(26% 0.013 82.4)",
+          "oklch(38% 0.013 82.4)",
+          "oklch(49% 0.013 82.4)",
+          "oklch(61% 0.013 82.4)",
+          "oklch(72% 0.013 82.4)",
+          "oklch(84% 0.013 82.4)",
+          "oklch(95% 0.013 82.4)"
         ]
       },
       "ink": {
         "role": "neutral",
-        "displayName": "Ink",
+        "displayName": "Green-black ink",
         "tonalRamp": [
-          "oklch(15% 0.0112 156.40)",
-          "oklch(26% 0.0112 156.40)",
-          "oklch(38% 0.0112 156.40)",
-          "oklch(49% 0.0112 156.40)",
-          "oklch(61% 0.0112 156.40)",
-          "oklch(72% 0.0112 156.40)",
-          "oklch(84% 0.0112 156.40)",
-          "oklch(95% 0.0112 156.40)"
+          "oklch(15% 0.0352 166.03)",
+          "oklch(26% 0.0352 166.03)",
+          "oklch(38% 0.0352 166.03)",
+          "oklch(49% 0.0352 166.03)",
+          "oklch(61% 0.0352 166.03)",
+          "oklch(72% 0.0352 166.03)",
+          "oklch(84% 0.0352 166.03)",
+          "oklch(95% 0.0352 166.03)"
         ]
       },
-      "muted": {
+      "sub": {
         "role": "neutral",
-        "displayName": "Muted",
+        "displayName": "Secondary ink",
         "tonalRamp": [
-          "oklch(15% 0.0220 145.23)",
-          "oklch(26% 0.0220 145.23)",
-          "oklch(38% 0.0220 145.23)",
-          "oklch(49% 0.0220 145.23)",
-          "oklch(61% 0.0220 145.23)",
-          "oklch(72% 0.0220 145.23)",
-          "oklch(84% 0.0220 145.23)",
-          "oklch(95% 0.0220 145.23)"
+          "oklch(15% 0.0262 155.28)",
+          "oklch(26% 0.0262 155.28)",
+          "oklch(38% 0.0262 155.28)",
+          "oklch(49% 0.0262 155.28)",
+          "oklch(61% 0.0262 155.28)",
+          "oklch(72% 0.0262 155.28)",
+          "oklch(84% 0.0262 155.28)",
+          "oklch(95% 0.0262 155.28)"
         ]
       },
-      "line": {
+      "stroke": {
         "role": "neutral",
-        "displayName": "Line",
+        "displayName": "Divider",
         "tonalRamp": [
-          "oklch(15% 0.0336 105.20)",
-          "oklch(26% 0.0336 105.20)",
-          "oklch(38% 0.0336 105.20)",
-          "oklch(49% 0.0336 105.20)",
-          "oklch(61% 0.0336 105.20)",
-          "oklch(72% 0.0336 105.20)",
-          "oklch(84% 0.0336 105.20)",
-          "oklch(95% 0.0336 105.20)"
+          "oklch(15% 0.0251 91.63)",
+          "oklch(26% 0.0251 91.63)",
+          "oklch(38% 0.0251 91.63)",
+          "oklch(49% 0.0251 91.63)",
+          "oklch(61% 0.0251 91.63)",
+          "oklch(72% 0.0251 91.63)",
+          "oklch(84% 0.0251 91.63)",
+          "oklch(95% 0.0251 91.63)"
+        ]
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "Field paper",
+        "tonalRamp": [
+          "oklch(15% 0.0069 88.64)",
+          "oklch(26% 0.0069 88.64)",
+          "oklch(38% 0.0069 88.64)",
+          "oklch(49% 0.0069 88.64)",
+          "oklch(61% 0.0069 88.64)",
+          "oklch(72% 0.0069 88.64)",
+          "oklch(84% 0.0069 88.64)",
+          "oklch(95% 0.0069 88.64)"
         ]
       },
       "field-border": {
         "role": "neutral",
-        "displayName": "Field Border",
+        "displayName": "Field edge",
         "tonalRamp": [
-          "oklch(15% 0.0313 140.46)",
-          "oklch(26% 0.0313 140.46)",
-          "oklch(38% 0.0313 140.46)",
-          "oklch(49% 0.0313 140.46)",
-          "oklch(61% 0.0313 140.46)",
-          "oklch(72% 0.0313 140.46)",
-          "oklch(84% 0.0313 140.46)",
-          "oklch(95% 0.0313 140.46)"
+          "oklch(15% 0.0253 104.41)",
+          "oklch(26% 0.0253 104.41)",
+          "oklch(38% 0.0253 104.41)",
+          "oklch(49% 0.0253 104.41)",
+          "oklch(61% 0.0253 104.41)",
+          "oklch(72% 0.0253 104.41)",
+          "oklch(84% 0.0253 104.41)",
+          "oklch(95% 0.0253 104.41)"
         ]
       },
-      "chip-border": {
-        "role": "neutral",
-        "displayName": "Chip Border",
+      "focus": {
+        "role": "tertiary",
+        "displayName": "Ochre focus",
         "tonalRamp": [
-          "oklch(15% 0.0299 158.94)",
-          "oklch(26% 0.0299 158.94)",
-          "oklch(38% 0.0299 158.94)",
-          "oklch(49% 0.0299 158.94)",
-          "oklch(61% 0.0299 158.94)",
-          "oklch(72% 0.0299 158.94)",
-          "oklch(84% 0.0299 158.94)",
-          "oklch(95% 0.0299 158.94)"
+          "oklch(15% 0.1196 68.59)",
+          "oklch(26% 0.1196 68.59)",
+          "oklch(38% 0.1196 68.59)",
+          "oklch(49% 0.1196 68.59)",
+          "oklch(61% 0.1196 68.59)",
+          "oklch(72% 0.1196 68.59)",
+          "oklch(84% 0.1196 68.59)",
+          "oklch(95% 0.1196 68.59)"
         ]
       },
-      "panel": {
-        "role": "neutral",
-        "displayName": "Panel",
+      "active-nav": {
+        "role": "primary",
+        "displayName": "Active navigation",
         "tonalRamp": [
-          "oklch(15% 0.0226 112.27)",
-          "oklch(26% 0.0226 112.27)",
-          "oklch(38% 0.0226 112.27)",
-          "oklch(49% 0.0226 112.27)",
-          "oklch(61% 0.0226 112.27)",
-          "oklch(72% 0.0226 112.27)",
-          "oklch(84% 0.0226 112.27)",
-          "oklch(95% 0.0226 112.27)"
+          "oklch(15% 0.0193 122.84)",
+          "oklch(26% 0.0193 122.84)",
+          "oklch(38% 0.0193 122.84)",
+          "oklch(49% 0.0193 122.84)",
+          "oklch(61% 0.0193 122.84)",
+          "oklch(72% 0.0193 122.84)",
+          "oklch(84% 0.0193 122.84)",
+          "oklch(95% 0.0193 122.84)"
         ]
       },
-      "selected": {
+      "segment-track": {
         "role": "neutral",
-        "displayName": "Selected",
+        "displayName": "Segment background",
         "tonalRamp": [
-          "oklch(15% 0.0216 118.23)",
-          "oklch(26% 0.0216 118.23)",
-          "oklch(38% 0.0216 118.23)",
-          "oklch(49% 0.0216 118.23)",
-          "oklch(61% 0.0216 118.23)",
-          "oklch(72% 0.0216 118.23)",
-          "oklch(84% 0.0216 118.23)",
-          "oklch(95% 0.0216 118.23)"
+          "oklch(15% 0.0174 99.61)",
+          "oklch(26% 0.0174 99.61)",
+          "oklch(38% 0.0174 99.61)",
+          "oklch(49% 0.0174 99.61)",
+          "oklch(61% 0.0174 99.61)",
+          "oklch(72% 0.0174 99.61)",
+          "oklch(84% 0.0174 99.61)",
+          "oklch(95% 0.0174 99.61)"
         ]
       },
-      "tray-action": {
+      "balance-text": {
         "role": "neutral",
-        "displayName": "Tray Action",
+        "displayName": "Balance text",
         "tonalRamp": [
-          "oklch(15% 0.0243 117.06)",
-          "oklch(26% 0.0243 117.06)",
-          "oklch(38% 0.0243 117.06)",
-          "oklch(49% 0.0243 117.06)",
-          "oklch(61% 0.0243 117.06)",
-          "oklch(72% 0.0243 117.06)",
-          "oklch(84% 0.0243 117.06)",
-          "oklch(95% 0.0243 117.06)"
+          "oklch(15% 0.0171 84.59)",
+          "oklch(26% 0.0171 84.59)",
+          "oklch(38% 0.0171 84.59)",
+          "oklch(49% 0.0171 84.59)",
+          "oklch(61% 0.0171 84.59)",
+          "oklch(72% 0.0171 84.59)",
+          "oklch(84% 0.0171 84.59)",
+          "oklch(95% 0.0171 84.59)"
         ]
       },
-      "scene": {
+      "protein": {
+        "role": "tertiary",
+        "displayName": "Protein green",
+        "tonalRamp": [
+          "oklch(15% 0.0692 145.21)",
+          "oklch(26% 0.0692 145.21)",
+          "oklch(38% 0.0692 145.21)",
+          "oklch(49% 0.0692 145.21)",
+          "oklch(61% 0.0692 145.21)",
+          "oklch(72% 0.0692 145.21)",
+          "oklch(84% 0.0692 145.21)",
+          "oklch(95% 0.0692 145.21)"
+        ]
+      },
+      "carbs": {
+        "role": "tertiary",
+        "displayName": "Carbohydrate ochre",
+        "tonalRamp": [
+          "oklch(15% 0.1214 75.65)",
+          "oklch(26% 0.1214 75.65)",
+          "oklch(38% 0.1214 75.65)",
+          "oklch(49% 0.1214 75.65)",
+          "oklch(61% 0.1214 75.65)",
+          "oklch(72% 0.1214 75.65)",
+          "oklch(84% 0.1214 75.65)",
+          "oklch(95% 0.1214 75.65)"
+        ]
+      },
+      "fat": {
+        "role": "tertiary",
+        "displayName": "Fat clay",
+        "tonalRamp": [
+          "oklch(15% 0.1205 39.01)",
+          "oklch(26% 0.1205 39.01)",
+          "oklch(38% 0.1205 39.01)",
+          "oklch(49% 0.1205 39.01)",
+          "oklch(61% 0.1205 39.01)",
+          "oklch(72% 0.1205 39.01)",
+          "oklch(84% 0.1205 39.01)",
+          "oklch(95% 0.1205 39.01)"
+        ]
+      },
+      "balance-protein": {
+        "role": "tertiary",
+        "displayName": "Protein on herb",
+        "tonalRamp": [
+          "oklch(15% 0.0831 130.59)",
+          "oklch(26% 0.0831 130.59)",
+          "oklch(38% 0.0831 130.59)",
+          "oklch(49% 0.0831 130.59)",
+          "oklch(61% 0.0831 130.59)",
+          "oklch(72% 0.0831 130.59)",
+          "oklch(84% 0.0831 130.59)",
+          "oklch(95% 0.0831 130.59)"
+        ]
+      },
+      "balance-carbs": {
+        "role": "tertiary",
+        "displayName": "Carbohydrates on herb",
+        "tonalRamp": [
+          "oklch(15% 0.1204 86.98)",
+          "oklch(26% 0.1204 86.98)",
+          "oklch(38% 0.1204 86.98)",
+          "oklch(49% 0.1204 86.98)",
+          "oklch(61% 0.1204 86.98)",
+          "oklch(72% 0.1204 86.98)",
+          "oklch(84% 0.1204 86.98)",
+          "oklch(95% 0.1204 86.98)"
+        ]
+      },
+      "balance-fat": {
+        "role": "tertiary",
+        "displayName": "Fat on herb",
+        "tonalRamp": [
+          "oklch(15% 0.1004 44.56)",
+          "oklch(26% 0.1004 44.56)",
+          "oklch(38% 0.1004 44.56)",
+          "oklch(49% 0.1004 44.56)",
+          "oklch(61% 0.1004 44.56)",
+          "oklch(72% 0.1004 44.56)",
+          "oklch(84% 0.1004 44.56)",
+          "oklch(95% 0.1004 44.56)"
+        ]
+      },
+      "feature": {
         "role": "neutral",
-        "displayName": "Scene",
+        "displayName": "Featured plate background",
+        "tonalRamp": [
+          "oklch(15% 0.0482 85.78)",
+          "oklch(26% 0.0482 85.78)",
+          "oklch(38% 0.0482 85.78)",
+          "oklch(49% 0.0482 85.78)",
+          "oklch(61% 0.0482 85.78)",
+          "oklch(72% 0.0482 85.78)",
+          "oklch(84% 0.0482 85.78)",
+          "oklch(95% 0.0482 85.78)"
+        ]
+      },
+      "detail": {
+        "role": "neutral",
+        "displayName": "Portion header background",
         "tonalRamp": [
           "oklch(15% 0.0328 85.48)",
           "oklch(26% 0.0328 85.48)",
@@ -270,315 +382,306 @@
           "oklch(95% 0.0328 85.48)"
         ]
       },
-      "ready": {
-        "role": "tertiary",
-        "displayName": "Ready",
+      "tile-oat": {
+        "role": "neutral",
+        "displayName": "Oat plate background",
         "tonalRamp": [
-          "oklch(15% 0.0209 134.09)",
-          "oklch(26% 0.0209 134.09)",
-          "oklch(38% 0.0209 134.09)",
-          "oklch(49% 0.0209 134.09)",
-          "oklch(61% 0.0209 134.09)",
-          "oklch(72% 0.0209 134.09)",
-          "oklch(84% 0.0209 134.09)",
-          "oklch(95% 0.0209 134.09)"
+          "oklch(15% 0.0246 83.42)",
+          "oklch(26% 0.0246 83.42)",
+          "oklch(38% 0.0246 83.42)",
+          "oklch(49% 0.0246 83.42)",
+          "oklch(61% 0.0246 83.42)",
+          "oklch(72% 0.0246 83.42)",
+          "oklch(84% 0.0246 83.42)",
+          "oklch(95% 0.0246 83.42)"
         ]
       },
-      "check": {
-        "role": "tertiary",
-        "displayName": "Check",
+      "tile-sage": {
+        "role": "neutral",
+        "displayName": "Sage plate background",
         "tonalRamp": [
-          "oklch(15% 0.0645 91.81)",
-          "oklch(26% 0.0645 91.81)",
-          "oklch(38% 0.0645 91.81)",
-          "oklch(49% 0.0645 91.81)",
-          "oklch(61% 0.0645 91.81)",
-          "oklch(72% 0.0645 91.81)",
-          "oklch(84% 0.0645 91.81)",
-          "oklch(95% 0.0645 91.81)"
+          "oklch(15% 0.02 109.87)",
+          "oklch(26% 0.02 109.87)",
+          "oklch(38% 0.02 109.87)",
+          "oklch(49% 0.02 109.87)",
+          "oklch(61% 0.02 109.87)",
+          "oklch(72% 0.02 109.87)",
+          "oklch(84% 0.02 109.87)",
+          "oklch(95% 0.02 109.87)"
         ]
       },
-      "check-ink": {
-        "role": "tertiary",
-        "displayName": "Check Ink",
+      "tile-clay": {
+        "role": "neutral",
+        "displayName": "Blush plate background",
         "tonalRamp": [
-          "oklch(15% 0.0725 82.89)",
-          "oklch(26% 0.0725 82.89)",
-          "oklch(38% 0.0725 82.89)",
-          "oklch(49% 0.0725 82.89)",
-          "oklch(61% 0.0725 82.89)",
-          "oklch(72% 0.0725 82.89)",
-          "oklch(84% 0.0725 82.89)",
-          "oklch(95% 0.0725 82.89)"
+          "oklch(15% 0.023 56.95)",
+          "oklch(26% 0.023 56.95)",
+          "oklch(38% 0.023 56.95)",
+          "oklch(49% 0.023 56.95)",
+          "oklch(61% 0.023 56.95)",
+          "oklch(72% 0.023 56.95)",
+          "oklch(84% 0.023 56.95)",
+          "oklch(95% 0.023 56.95)"
         ]
       },
-      "missing": {
-        "role": "tertiary",
-        "displayName": "Missing",
+      "desk": {
+        "role": "neutral",
+        "displayName": "Workspace cream",
         "tonalRamp": [
-          "oklch(15% 0.0272 43.65)",
-          "oklch(26% 0.0272 43.65)",
-          "oklch(38% 0.0272 43.65)",
-          "oklch(49% 0.0272 43.65)",
-          "oklch(61% 0.0272 43.65)",
-          "oklch(72% 0.0272 43.65)",
-          "oklch(84% 0.0272 43.65)",
-          "oklch(95% 0.0272 43.65)"
+          "oklch(15% 0.018 89.36)",
+          "oklch(26% 0.018 89.36)",
+          "oklch(38% 0.018 89.36)",
+          "oklch(49% 0.018 89.36)",
+          "oklch(61% 0.018 89.36)",
+          "oklch(72% 0.018 89.36)",
+          "oklch(84% 0.018 89.36)",
+          "oklch(95% 0.018 89.36)"
         ]
       },
-      "missing-ink": {
-        "role": "tertiary",
-        "displayName": "Missing Ink",
+      "panel": {
+        "role": "neutral",
+        "displayName": "Workspace panel",
         "tonalRamp": [
-          "oklch(15% 0.1156 36.19)",
-          "oklch(26% 0.1156 36.19)",
-          "oklch(38% 0.1156 36.19)",
-          "oklch(49% 0.1156 36.19)",
-          "oklch(61% 0.1156 36.19)",
-          "oklch(72% 0.1156 36.19)",
-          "oklch(84% 0.1156 36.19)",
-          "oklch(95% 0.1156 36.19)"
+          "oklch(15% 0.0098 87.47)",
+          "oklch(26% 0.0098 87.47)",
+          "oklch(38% 0.0098 87.47)",
+          "oklch(49% 0.0098 87.47)",
+          "oklch(61% 0.0098 87.47)",
+          "oklch(72% 0.0098 87.47)",
+          "oklch(84% 0.0098 87.47)",
+          "oklch(95% 0.0098 87.47)"
         ]
       },
-      "notice": {
-        "role": "tertiary",
-        "displayName": "Notice",
+      "line": {
+        "role": "neutral",
+        "displayName": "Workspace divider",
         "tonalRamp": [
-          "oklch(15% 0.0550 85.06)",
-          "oklch(26% 0.0550 85.06)",
-          "oklch(38% 0.0550 85.06)",
-          "oklch(49% 0.0550 85.06)",
-          "oklch(61% 0.0550 85.06)",
-          "oklch(72% 0.0550 85.06)",
-          "oklch(84% 0.0550 85.06)",
-          "oklch(95% 0.0550 85.06)"
+          "oklch(15% 0.0205 97.56)",
+          "oklch(26% 0.0205 97.56)",
+          "oklch(38% 0.0205 97.56)",
+          "oklch(49% 0.0205 97.56)",
+          "oklch(61% 0.0205 97.56)",
+          "oklch(72% 0.0205 97.56)",
+          "oklch(84% 0.0205 97.56)",
+          "oklch(95% 0.0205 97.56)"
         ]
       }
     },
     "typographyMeta": {
       "display": {
-        "displayName": "Arabic display",
-        "purpose": "Page headings with specific mobile overrides."
+        "displayName": "Page heading",
+        "purpose": "Names the diary, directory or individual plate."
+      },
+      "headline": {
+        "displayName": "Section heading",
+        "purpose": "Introduces a section such as the portion editor or its estimate."
+      },
+      "title": {
+        "displayName": "Meal title",
+        "purpose": "Names the plate on a directory card."
       },
       "body": {
-        "displayName": "Arabic body",
-        "purpose": "Tajawal paragraphs with comfortable leading."
+        "displayName": "Interface text",
+        "purpose": "Default Arabic text. Paragraphs have additional leading."
       },
-      "latin": {
-        "displayName": "Latin supporting",
-        "purpose": "English ingredient names and aliases using local Manrope."
+      "label": {
+        "displayName": "Field label",
+        "purpose": "Identifies an editable quantity, unit or meal type."
       },
-      "time": {
-        "displayName": "Recipe duration",
-        "purpose": "Large Manrope duration in the review panel."
+      "energy": {
+        "displayName": "Recorded energy",
+        "purpose": "Largest figure in the daily balance."
+      },
+      "portion-energy": {
+        "displayName": "Estimated energy",
+        "purpose": "Calories calculated for the current portion."
+      },
+      "atlas-count": {
+        "displayName": "Atlas count",
+        "purpose": "Displays the dish, ingredient and named cuisine counts in the summary tiles."
       }
     },
     "shadows": [
       {
-        "name": "brand-card",
-        "value": "0 12px 32px #234b3c12",
-        "purpose": "Supplied generic card primitive; current page cards remain flat."
+        "name": "Plate cutout",
+        "value": "drop-shadow(0 9px 7px #352b1a30)",
+        "purpose": "Soft silhouette shadow for the featured dish, directory tiles, journal thumbnails and portion header."
       },
       {
-        "name": "focus-separation",
-        "value": "0 0 0 3px var(--bc-cream)",
-        "purpose": "Cream separation around a 3px herb outline, with a 3px outline offset."
-      },
-      {
-        "name": "dish-orbit-plate",
+        "name": "Plate viewer",
         "value": "drop-shadow(0 12px 10px #2329252b) drop-shadow(0 2px 3px #2329251a)",
-        "purpose": "Soft silhouette depth beneath transparent top-view dishes, without a circular border or background; existing page cards stay flat."
+        "purpose": "Larger image in the optional two-dimensional plate browser."
       },
       {
-        "name": "dish-orbit-panel",
-        "value": "0 22px 45px -30px #23292544",
-        "purpose": "Scoped separation of the carousel paper information panel from its pastel arc."
+        "name": "Plate viewer thumbnail",
+        "value": "drop-shadow(0 3px 3px #23292526)",
+        "purpose": "Small plate images in the viewer's selection strip."
+      },
+      {
+        "name": "Atlas plate",
+        "value": "drop-shadow(0 6px 5px #37280d24)",
+        "purpose": "Anchors the three curated recipe cutouts to their tinted cards."
+      },
+      {
+        "name": "Welcome orbit panel",
+        "value": "0 16px 48px #17291f1f",
+        "purpose": "Separates the cream orbit from the herb field."
       }
     ],
     "motion": [
       {
-        "name": "button-transition",
-        "value": "transform 160ms ease, background 160ms ease",
-        "purpose": "Pill action hover and pressed feedback."
+        "name": "Plate enters",
+        "value": "950ms",
+        "purpose": "The incoming plate rotates to rest using the viewer's power3.out easing."
       },
       {
-        "name": "simulation",
-        "value": "850ms",
-        "purpose": "Normal simulated step duration; distinct from actual cooking time."
+        "name": "Plate exits",
+        "value": "620ms",
+        "purpose": "The departing plate rotates out and fades using power2.in easing."
       },
       {
-        "name": "simulation-reduced",
-        "value": "100ms",
-        "purpose": "Reduced-motion simulation; CSS transitions and animated scene movement are suppressed."
-      },
-      {
-        "name": "dish-orbit-exit",
-        "value": "620ms power2.in; rotation 50deg in travel direction",
-        "purpose": "Outgoing carousel plate around the off-center orbit."
-      },
-      {
-        "name": "dish-orbit-entry",
-        "value": "950ms power3.out; rotation from -50deg in travel direction to 0deg",
-        "purpose": "Incoming carousel plate; title lines use opposing 700ms power3.out wipes and information fades in over 500ms."
-      },
-      {
-        "name": "dish-orbit-thumbnail",
-        "value": "transform 600ms cubic-bezier(0.65, 0, 0.35, 1)",
-        "purpose": "Moves the visible thumbnail strip; removed under reduced motion."
-      },
-      {
-        "name": "dish-orbit-scroll",
-        "value": "440px per transition; finite sequence",
-        "purpose": "Only /meals opts into pinning. Requires actual container width >=760px, viewport width >=760px and height >=650px, and reduced motion disabled. Pin cleanup runs when conditions change. Embedded recommendations use ordinary scrolling."
-      },
-      {
-        "name": "dish-orbit-reduced",
-        "value": "immediate selection; no orbit, pin or pager/thumbnail transition",
-        "purpose": "Preserves all carousel selection controls and ordinary document scrolling under reduced motion."
+        "name": "Reduced motion",
+        "value": "0ms",
+        "purpose": "Show the selected plate immediately and present the welcome orbit in document flow."
       }
     ],
     "breakpoints": [
       {
-        "name": "compact-desktop",
-        "value": "1000px"
+        "name": "Desktop workspace rail (minimum width)",
+        "value": "1100px"
       },
       {
-        "name": "mobile",
+        "name": "Compact desktop gutters",
+        "value": "900px"
+      },
+      {
+        "name": "Single-column diary and kitchen, stacked atlas detail, brand-only welcome header",
         "value": "700px"
       },
       {
-        "name": "dish-orbit-container",
-        "value": "760px",
-        "purpose": "Actual container width controls desktop composition versus the stacked flow; also gates pinning."
+        "name": "Icon-over-label navigation",
+        "value": "450px"
       },
       {
-        "name": "dish-orbit-pin-height",
-        "value": "650px",
-        "purpose": "Minimum viewport height for optional finite desktop pinning; width and motion gates also apply."
+        "name": "Stacked directory macros (tile container)",
+        "value": "230px"
       }
     ]
   },
   "components": [
     {
-      "name": "Primary button",
+      "name": "Record or save",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Main workflow action, including keyboard ingredient entry.",
-      "html": "<button class=\"ds-primary\" lang=\"ar\" dir=\"rtl\">أضف المكونات <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 5v14M5 12h14\"/></g></svg></button>",
-      "css": ".ds-primary{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;display:inline-flex;align-items:center;justify-content:center;gap:12px;font-weight:700;min-height:48px;padding:12px 24px;border:0;border-radius:999px;background:var(--bc-herb,#234b3c);color:var(--bc-cream,#fff6e8);cursor:pointer;transition:transform 160ms,background 160ms;}.ds-primary svg{width:21px;height:21px;}.ds-primary:hover{background:#193a2e;color:var(--bc-cream,#fff6e8);}.ds-primary:active{transform:translateY(1px);}.ds-primary:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}.ds-primary:disabled{opacity:.5;cursor:not-allowed;}@media(prefers-reduced-motion:reduce){.ds-primary{transition:none;}}"
+      "description": "Terracotta action for recording the current portion or saving a form.",
+      "html": "<button type=\"button\" class=\"ds-record\" dir=\"rtl\" lang=\"ar\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"M12 5v14\"></path></svg>سجّل الوجبة</button>",
+      "css": ".ds-record { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 17px; border: 0; border-radius: 10px; background: var(--terra, #93422b); color: #fff; font: 700 16px/1.4 Tajawal, system-ui, sans-serif; cursor: pointer; } .ds-record:hover:not(:disabled) { background: #763520; } .ds-record:focus-visible { outline: 3px solid #ae711f; outline-offset: 3px; } .ds-record:disabled { opacity: .55; cursor: not-allowed; }"
     },
     {
-      "name": "Accent button",
+      "name": "Manual food entry link",
       "kind": "button",
-      "refersTo": "button-accent",
-      "description": "Supplied accent variant; primary workflows use herb.",
-      "html": "<button class=\"ds-accent\" lang=\"ar\" dir=\"rtl\">أضف المكونات <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 5v14M5 12h14\"/></g></svg></button>",
-      "css": ".ds-accent{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;display:inline-flex;align-items:center;justify-content:center;gap:12px;font-weight:700;min-height:48px;padding:12px 24px;border:0;border-radius:999px;background:var(--bc-action,#a63f29);color:var(--bc-cream,#fff6e8);cursor:pointer;transition:transform 160ms,background 160ms;}.ds-accent svg{width:21px;height:21px;}.ds-accent:hover{background:#8c321f;color:var(--bc-cream,#fff6e8);}.ds-accent:active{transform:translateY(1px);}.ds-accent:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}.ds-accent:disabled{opacity:.5;cursor:not-allowed;}@media(prefers-reduced-motion:reduce){.ds-accent{transition:none;}}"
+      "refersTo": "button-text",
+      "description": "Herb-colored secondary action from the journal or directory.",
+      "html": "<a class=\"ds-manual\" href=\"/quick-entry\" dir=\"rtl\" lang=\"ar\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"M12 5v14\"></path></svg>إدخال طعام يدويًا</a>",
+      "css": ".ds-manual { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 2px 0; color: var(--herb, #244c3d); font: 700 16px/1.55 Tajawal, system-ui, sans-serif; text-decoration: none; } .ds-manual:hover { text-decoration: underline; text-underline-offset: 4px; } .ds-manual:focus-visible { outline: 3px solid #ae711f; outline-offset: 3px; }"
     },
     {
-      "name": "Native field",
+      "name": "Bookmark",
+      "kind": "button",
+      "refersTo": "button-icon",
+      "description": "An independent pressed button saves a dish without opening its portion.",
+      "html": "<button type=\"button\" class=\"ds-bookmark\" dir=\"rtl\" lang=\"ar\" aria-label=\"حفظ شكشوكة\" aria-pressed=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z\"></path></svg></button>",
+      "css": ".ds-bookmark { display: inline-grid; place-items: center; width: 42px; height: 42px; padding: 0; border: 0; border-radius: 10px; background: transparent; color: var(--herb, #244c3d); cursor: pointer; } .ds-bookmark[aria-pressed=\"true\"] svg { fill: currentColor; } .ds-bookmark:hover { background: #ecebdc; } .ds-bookmark:focus-visible { outline: 3px solid #ae711f; outline-offset: 3px; }"
+    },
+    {
+      "name": "Edible weight field",
       "kind": "input",
-      "refersTo": "input",
-      "description": "Labelled field with the corrected opaque placeholder.",
-      "html": "<label class=\"ds-field\" lang=\"ar\" dir=\"rtl\">اسم المكوّن<input class=\"ds-input\" placeholder=\"اكتب اسم المكوّن\" /></label>",
-      "css": ".ds-field{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;display:grid;gap:6px;font-weight:500;color:var(--bc-ink,#232925);}.ds-input{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;min-height:44px;padding:10px 12px;border:1px solid #8a9987;border-radius:12px;background:#fffdf7;color:var(--bc-ink,#232925);caret-color:var(--bc-action,#a63f29);max-width:100%;}.ds-input::placeholder{color:var(--muted,#596459);opacity:1;}.ds-input:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}"
+      "refersTo": "quantity-field",
+      "description": "Arabic label and unit with a native left-to-right number field.",
+      "html": "<label class=\"ds-weight\" dir=\"rtl\" lang=\"ar\">وزن الطعام المأكول (غ)<input type=\"number\" dir=\"ltr\" min=\"0.001\" max=\"20000\" step=\"any\" value=\"100\"></label>",
+      "css": ".ds-weight { display: grid; gap: 5px; color: var(--ink, #21392f); font: 700 16px/1.55 Tajawal, system-ui, sans-serif; } .ds-weight input { min-width: 0; min-height: 44px; padding: 10px 12px; border: 1px solid #aaa997; border-radius: 9px; background: #fffdf8; color: var(--ink, #21392f); font: 500 16px/1.55 Manrope, Tajawal, sans-serif; font-variant-numeric: tabular-nums; } .ds-weight input:focus-visible { outline: 3px solid #ae711f; outline-offset: 3px; } .ds-weight input:disabled { opacity: .65; }"
     },
     {
       "name": "Main navigation",
       "kind": "nav",
       "refersTo": "navigation",
-      "description": "Current route uses bold text and an underline border.",
-      "html": "<nav class=\"ds-nav\" aria-label=\"القائمة الرئيسية\" lang=\"ar\" dir=\"rtl\"><a class=\"ds-nav-link\" href=\"#pantry\" aria-current=\"page\">مطبخي</a><a class=\"ds-nav-link\" href=\"#recipes\">وصفاتي المقترحة</a><a class=\"ds-nav-link\" href=\"#saved\">المحفوظات</a></nav>",
-      "css": ".ds-nav{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;display:flex;align-items:center;gap:32px;flex-wrap:wrap;}.ds-nav-link{display:flex;align-items:center;min-height:44px;border-bottom:2px solid transparent;color:var(--bc-herb,#234b3c);text-decoration:none;text-underline-offset:5px;}.ds-nav-link[aria-current=\"page\"]{border-bottom-color:var(--bc-herb,#234b3c);font-weight:700;}.ds-nav-link:hover{text-decoration:underline;}.ds-nav-link:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}@media(max-width:700px){.ds-nav{gap:8px;justify-content:space-between;font-size:14px;}}"
+      "description": "Seven RTL destinations in a desktop sidebar or scrollable top row. The current atlas link shows the active treatment.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"القائمة الرئيسية\" dir=\"rtl\" lang=\"ar\"><a href=\"/\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-house lucide-home\" aria-hidden=\"true\"><path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"></path><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"></path></svg>الرئيسية</a><a href=\"/diary\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-calendar-days\" aria-hidden=\"true\"><path d=\"M8 2v3\"></path><path d=\"M16 2v3\"></path><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"></rect><path d=\"M3 9h18\"></path><path d=\"M8 13h.01\"></path><path d=\"M12 13h.01\"></path><path d=\"M16 13h.01\"></path><path d=\"M8 17h.01\"></path><path d=\"M12 17h.01\"></path><path d=\"M16 17h.01\"></path></svg>يومي</a><a href=\"/atlas\" aria-current=\"page\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-globe\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"></path><path d=\"M2 12h20\"></path></svg>أطلس الطعام</a><a href=\"/kitchen\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chef-hat\" aria-hidden=\"true\"><path d=\"M10 11v5\"></path><path d=\"M14 11v5\"></path><path d=\"M6 12.65c0-.457-.316-.844-.727-1.041A4 4 0 017.52 4.034a1.53 1.53 0 001.367-.547 4 4 0 016.225 0 1.53 1.53 0 001.367.547 4 4 0 012.248 7.575c-.411.197-.727.584-.727 1.04V19a2 2 0 01-2 2H8a2 2 0 01-2-2z\"></path><path d=\"M6 16h12\"></path></svg>مطبخي</a><a href=\"/meals\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-book-open\" aria-hidden=\"true\"><path d=\"M12 5v16\"></path><path d=\"M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z\"></path></svg>الوجبات</a><a href=\"/saved\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-bookmark\" aria-hidden=\"true\"><path d=\"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z\"></path></svg>المحفوظات</a><a href=\"/goals\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-target\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><circle cx=\"12\" cy=\"12\" r=\"6\"></circle><circle cx=\"12\" cy=\"12\" r=\"2\"></circle></svg>أهدافي</a></nav>",
+      "css": ".ds-nav { display:flex; align-items:center; gap:8px; max-width:100%; overflow-x:auto; font:700 16px/1.55 Tajawal,system-ui,sans-serif; } .ds-nav a { display:inline-flex; flex:none; align-items:center; gap:8px; min-height:42px; padding:10px 16px; border-radius:8px; color:var(--sub,#536358); text-decoration:none; } .ds-nav a[aria-current=\"page\"] { background:#e8eddf; color:var(--herb,#244c3d); } .ds-nav a:hover { text-decoration:underline; text-underline-offset:4px; } .ds-nav a:focus-visible { outline:3px solid #ae711f; outline-offset:-3px; } .ds-nav svg { flex:none; stroke-width:1.7; } @media (min-width:1100px) { .ds-nav { display:grid; width:185px; gap:6px; background:var(--surface,#fffaf1); } .ds-nav a { padding:11px 14px; } .ds-nav a[aria-current=\"page\"] { color:var(--surface,#fffaf1); background:var(--herb,#244c3d); } } @media (max-width:900px) { .ds-nav a { padding:7px 9px; } } @media (max-width:700px) { .ds-nav { gap:2px; } .ds-nav a { gap:4px; font-size:.84rem; } .ds-nav svg { width:14px; } } @media (max-width:450px) { .ds-nav a { flex-direction:column; justify-content:center; min-width:48px; gap:1px; } }"
     },
     {
-      "name": "Filter chip",
+      "name": "Portion mode switch",
       "kind": "chip",
-      "refersTo": "chip",
-      "description": "Outlined and pressed chip states.",
-      "html": "<div class=\"ds-chips\" lang=\"ar\" dir=\"rtl\"><button class=\"ds-chip\" aria-pressed=\"false\">بدون بيض</button><button class=\"ds-chip\" aria-pressed=\"true\">بدون لحوم</button></div>",
-      "css": ".ds-chips{display:flex;gap:8px;flex-wrap:wrap;}.ds-chip{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;font-size:14px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 12px;border:1px solid #65796d;border-radius:999px;background:transparent;color:var(--bc-herb,#234b3c);cursor:pointer;}.ds-chip[aria-pressed=\"true\"]{background:var(--bc-herb,#234b3c);color:var(--bc-cream,#fff6e8);}.ds-chip:hover:not(:disabled){color:#9a3d29;}.ds-chip:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}"
+      "refersTo": "segmented-control",
+      "description": "A pale track groups mutually exclusive portion modes. The selected mode uses herb green.",
+      "html": "<div class=\"ds-segments\" role=\"group\" aria-label=\"طريقة تحديد الحصة\" dir=\"rtl\" lang=\"ar\"><button type=\"button\" aria-pressed=\"true\">بعدد الحصص</button><button type=\"button\" aria-pressed=\"false\">بالجرام</button></div>",
+      "css": ".ds-segments { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 3px; padding: 3px; border-radius: 9px; background: #eceadd; } .ds-segments button { min-height: 38px; padding: 6px 12px; border: 0; border-radius: 7px; color: var(--sub, #536358); background: transparent; font: 700 16px/1.55 Tajawal, system-ui, sans-serif; cursor: pointer; } .ds-segments button[aria-pressed=\"true\"] { color: #fff; background: var(--herb, #244c3d); } .ds-segments button:hover:not([aria-pressed=\"true\"]) { color: #9a3d29; } .ds-segments button:focus-visible { outline: 3px solid #ae711f; outline-offset: 3px; }"
     },
     {
-      "name": "Availability badges",
-      "kind": "chip",
-      "refersTo": "status-ready",
-      "description": "Noninteractive badges retain explicit availability language.",
-      "html": "<div class=\"ds-statuses\" lang=\"ar\" dir=\"rtl\"><span class=\"ds-status ds-ready\">جاهزة بالمكونات</span><span class=\"ds-status ds-check\">راجع الكميات</span><span class=\"ds-status ds-missing\">تحتاج إضافات</span></div>",
-      "css": ".ds-statuses{display:flex;gap:8px;flex-wrap:wrap;}.ds-status{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;font-size:14px;padding:6px 12px;border-radius:999px;}.ds-ready{background:#e4eddf;color:var(--bc-herb,#234b3c);}.ds-check{background:#f7e7b7;color:#59420f;}.ds-missing{background:#f5dfd6;color:#85351f;}"
-    },
-    {
-      "name": "Ingredient choice",
+      "name": "Daily balance",
       "kind": "card",
-      "refersTo": "ingredient-card",
-      "description": "Supplied ingredient SVG with a real button selection state.",
-      "html": "<button class=\"ds-ingredient\" lang=\"ar\" dir=\"rtl\" aria-pressed=\"false\"><span class=\"ds-art\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100\" height=\"100\" viewBox=\"0 0 100 100\"><path fill=\"#C65B3D\" d=\"M27 38C7 42 8 86 43 92C78 101 100 69 87 45Q75 27 57 37Q42 27 27 38Z\"/><path fill=\"#234B3C\" d=\"m50 40-18-9 14 1 3-16 6 16 17-4-13 13 9 9-18-5-12 9Z\"/></svg></span><strong>طماطم</strong><small lang=\"en\">Tomato</small><span class=\"ds-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 5v14M5 12h14\"/></g></svg></span></button>",
-      "css": ".ds-ingredient{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;position:relative;display:flex;flex-direction:column;align-items:center;min-height:170px;width:180px;padding:16px 8px 18px;border:1px solid var(--line,#d7d6bd);border-radius:24px;background:var(--paper,#fffaf2);color:var(--bc-ink,#232925);cursor:pointer;}.ds-art svg{width:90px;height:86px;}.ds-ingredient strong{font-size:18px;}.ds-ingredient small{font-family:Manrope,sans-serif;font-size:12px;line-height:1.6;color:var(--muted,#596459);}.ds-mark{position:absolute;top:8px;inset-inline-end:8px;width:24px;height:24px;display:grid;place-items:center;border-radius:50%;background:var(--paper,#fffaf2);}.ds-mark svg{width:16px;height:16px;}.ds-ingredient[aria-pressed=\"true\"]{border:2px solid var(--bc-herb,#234b3c);background:#e9eddd;}.ds-ingredient:hover:not(:disabled){color:#9a3d29;}.ds-ingredient:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}@media(max-width:700px){.ds-ingredient{min-height:144px;padding:12px 4px;}.ds-art svg{width:70px;height:70px;}.ds-ingredient strong{font-size:16px;}}"
+      "refersTo": "daily-balance",
+      "description": "A selected day with no records shows zero intake and an invitation to set dated targets.",
+      "html": "<section class=\"ds-balance\" dir=\"rtl\" lang=\"ar\" aria-label=\"ملخص التغذية\"><div class=\"ds-balance-head\"><h2>حصيلة اليوم</h2><a href=\"/goals\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 5H3\"></path><path d=\"M12 19H3\"></path><path d=\"M14 3v4\"></path><path d=\"M16 17v4\"></path><path d=\"M21 12h-9\"></path><path d=\"M21 19h-5\"></path><path d=\"M21 5h-7\"></path><path d=\"M8 10v4\"></path><path d=\"M8 12H3\"></path></svg>ضبط أهدافي</a></div><div class=\"ds-balance-energy\"><strong><bdi>0</bdi></strong><span>سعرة مسجّلة</span></div><p>حدّد أهدافك لتعرف المتبقي من السعرات والماكروز.</p><dl class=\"ds-balance-macros\"><div><dt><i class=\"ds-balance-protein\" aria-hidden=\"true\"></i>بروتين</dt><dd><bdi>0</bdi> غ</dd></div><div><dt><i class=\"ds-balance-carbs\" aria-hidden=\"true\"></i>كربوهيدرات</dt><dd><bdi>0</bdi> غ</dd></div><div><dt><i class=\"ds-balance-fat\" aria-hidden=\"true\"></i>دهون</dt><dd><bdi>0</bdi> غ</dd></div></dl></section>",
+      "css": ".ds-balance { background: var(--herb, #244c3d); color: #fff9ed; border-radius: 20px; padding: 24px 28px; font: 500 16px/1.55 Tajawal, system-ui, sans-serif; } .ds-balance h2 { margin: 0; font-size: 1.55rem; line-height: 1.35; } .ds-balance-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; } .ds-balance-head a { display: inline-flex; align-items: center; min-height: 36px; gap: 8px; color: #edeac8; font-size: .92rem; font-weight: 700; text-decoration: none; } .ds-balance-head a:hover { text-decoration: underline; text-underline-offset: 4px; } .ds-balance-head a:focus-visible { outline: 3px solid #ae711f; outline-offset: 3px; } .ds-balance-energy { display: flex; align-items: baseline; gap: 10px; margin-top: 13px; } .ds-balance-energy strong { font-size: clamp(3rem,5.6vw,4.8rem); line-height: 1.1; letter-spacing: -.04em; } .ds-balance p { margin: 3px 0 16px; color: #e1e7d6; font-size: .92rem; } .ds-balance bdi { font-family: Manrope, Tajawal, sans-serif; font-variant-numeric: tabular-nums; } .ds-balance-macros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0; } .ds-balance-macros dt { display: flex; align-items: center; gap: 6px; color: var(--sub, #536358); font-size: .85rem; font-weight: 500; } .ds-balance-macros dd { margin: 2px 0 0; font-weight: 700; white-space: nowrap; } .ds-balance-macros i { display: inline-block; flex: none; width: 8px; height: 8px; border-radius: 50%; } .ds-balance-protein { background: var(--protein, #587d59); } .ds-balance-carbs { background: var(--carbs, #ba842a); } .ds-balance-fat { background: var(--fat, #b65f42); } .ds-balance-macros { border-top: 1px solid #ffffff38; padding-top: 14px; } .ds-balance-macros dt { color: #f4f0e0; font-size: .91rem; } .ds-balance-macros dd { font-size: 1.46rem; font-weight: 500; } .ds-balance-protein { background: #b8d69d; } .ds-balance-carbs { background: #efc86b; } .ds-balance-fat { background: #eea382; } @media (max-width: 700px) { .ds-balance { padding: 18px; } }"
     },
     {
-      "name": "Recipe information card",
+      "name": "Meal directory tile",
       "kind": "card",
-      "refersTo": "recipe-card",
-      "description": "Self-contained card information region; production adds its original procedural PNG cover above.",
-      "html": "<article class=\"ds-recipe\" lang=\"ar\" dir=\"rtl\"><div class=\"ds-recipe-info\"><h2>شكشوكة</h2><p class=\"ds-recipe-en\" lang=\"en\">Egyptian-style shakshuka</p><p>بيض في صلصة الطماطم والفلفل.</p><p class=\"ds-recipe-meta\">40 دقيقة</p><a class=\"ds-recipe-action\" href=\"#review\">راجع الوصفة</a></div></article>",
-      "css": ".ds-recipe{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;max-width:460px;overflow:hidden;border:1px solid var(--line,#d7d6bd);border-radius:24px;background:var(--paper,#fffaf2);color:var(--bc-ink,#232925);}.ds-recipe-info{padding:28px;}.ds-recipe h2{font-size:26px;line-height:1.35;font-weight:700;color:var(--bc-herb,#234b3c);margin:0;}.ds-recipe p{line-height:1.75;margin:10px 0;}.ds-recipe-en{font-family:Manrope,sans-serif;font-size:14px;color:var(--muted,#596459);}.ds-recipe-meta{font-weight:700;color:var(--bc-herb,#234b3c);}.ds-recipe-action{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;margin-top:16px;border-radius:999px;background:var(--bc-herb,#234b3c);color:var(--bc-cream,#fff6e8);font-weight:700;text-decoration:none;transition:transform 160ms,background 160ms;}.ds-recipe-action:hover{background:#193a2e;}.ds-recipe-action:active{transform:translateY(1px);}.ds-recipe-action:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}@media(max-width:700px){.ds-recipe-info{padding:24px;}.ds-recipe h2{font-size:24px;}}@media(prefers-reduced-motion:reduce){.ds-recipe-action{transition:none;}}"
+      "refersTo": "meal-tile",
+      "description": "Shakshuka from the supplied photographs, with its reference weight, estimated energy and three macros.",
+      "html": "<article class=\"ds-meal\" dir=\"rtl\" lang=\"ar\"><button class=\"ds-meal-save\" type=\"button\" aria-label=\"حفظ شكشوكة\" aria-pressed=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z\"></path></svg></button><a class=\"ds-meal-link\" href=\"/recipes/shakshuka\"><div class=\"ds-meal-well\"><img width=\"150\" height=\"150\" alt=\"\" src=\"data:image/webp;base64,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\"></div><div class=\"ds-meal-info\"><h2>شكشوكة</h2><p><bdi>228</bdi> سعرة <span>· حصة 270 غ</span></p><dl class=\"ds-meal-macros\"><div><dt><i class=\"ds-meal-protein\" aria-hidden=\"true\"></i>بروتين</dt><dd><bdi>14.4</bdi> غ</dd></div><div><dt><i class=\"ds-meal-carbs\" aria-hidden=\"true\"></i>كربوهيدرات</dt><dd><bdi>9.6</bdi> غ</dd></div><div><dt><i class=\"ds-meal-fat\" aria-hidden=\"true\"></i>دهون</dt><dd><bdi>14.9</bdi> غ</dd></div></dl></div></a></article>",
+      "css": ".ds-meal { position: relative; container-type: inline-size; width: min(100%,382px); border: 1px solid var(--stroke, #dcd6c4); border-radius: 16px; overflow: hidden; background: var(--surface, #fffaf1); color: var(--ink, #21392f); font: 500 16px/1.55 Tajawal, system-ui, sans-serif; } .ds-meal-link { display: block; color: inherit; text-decoration: none; } .ds-meal-link:hover h2 { text-decoration: underline; } .ds-meal-link:focus-visible { outline: 3px solid #ae711f; outline-offset: -3px; } .ds-meal-save { position: absolute; z-index: 1; top: 8px; inset-inline-start: 8px; display: grid; place-items: center; width: 42px; height: 42px; border: 0; border-radius: 10px; color: var(--herb, #244c3d); background: transparent; cursor: pointer; } .ds-meal-save:hover { background: #ecebdc; } .ds-meal-save:focus-visible { outline: 3px solid #ae711f; outline-offset: 3px; } .ds-meal-save[aria-pressed=\"true\"] svg { fill: currentColor; } .ds-meal-well { display: grid; place-items: center; height: 165px; background: #f1e8d7; } .ds-meal-well img { width: 160px; height: auto; transform: scale(1.12); filter: drop-shadow(0 9px 7px #352b1a30); } .ds-meal-info { padding: 15px 20px; } .ds-meal-info h2 { margin: 0; font-size: 1.35rem; line-height: 1.35; } .ds-meal-info p { margin: 4px 0 9px; font-weight: 700; } .ds-meal-info p span { color: var(--sub, #536358); font-weight: 400; } .ds-meal-info bdi { font-family: Manrope, Tajawal, sans-serif; font-variant-numeric: tabular-nums; } .ds-meal-macros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0; } .ds-meal-macros dt { display: flex; align-items: center; gap: 6px; color: var(--sub, #536358); font-size: .85rem; font-weight: 500; } .ds-meal-macros dd { margin: 2px 0 0; font-weight: 700; white-space: nowrap; } .ds-meal-macros i { display: inline-block; flex: none; width: 8px; height: 8px; border-radius: 50%; } .ds-meal-protein { background: var(--protein, #587d59); } .ds-meal-carbs { background: var(--carbs, #ba842a); } .ds-meal-fat { background: var(--fat, #b65f42); } .ds-meal-macros { padding-top: 9px; border-top: 1px solid var(--stroke, #dcd6c4); } @media (max-width: 900px) { .ds-meal-info { padding: 13px; } } @media (max-width: 700px) { .ds-meal-well { height: 135px; } .ds-meal-well img { width: 130px; } .ds-meal-info h2 { font-size: 1.15rem; } } @media (max-width: 450px) { .ds-meal-well { height: 112px; } .ds-meal-well img { width: 112px; } .ds-meal-info { padding: 10px; } } @container (max-width: 230px) { .ds-meal-macros { grid-template-columns: 1fr; gap: 2px; } .ds-meal-macros > div { display: flex; align-items: baseline; justify-content: space-between; min-height: 22px; gap: 4px; } .ds-meal-macros dt { font-size: .83rem; gap: 5px; } .ds-meal-macros dd { font-size: .88rem; margin: 0; } }"
     },
     {
-      "name": "Cooking step panel",
+      "name": "Phone portion estimate",
       "kind": "custom",
-      "refersTo": "step-panel",
-      "description": "Sage instructions with a separate statement of actual cooking time.",
-      "html": "<aside class=\"ds-step\" lang=\"ar\" dir=\"rtl\"><span class=\"ds-step-count\">1 / 6</span><h2>أضف نكهة جديدة</h2><p class=\"ds-step-instruction\">جهّز الخضار ودفّئ الزيت في مقلاة على نار متوسطة.</p><button class=\"ds-step-action\">الخطوة التالية</button><small>وقت الوصفة الفعلي: 40 دقيقة. المحاكاة لا تدل على نضج الطعام.</small></aside>",
-      "css": ".ds-step{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;max-width:320px;padding:28px;border-radius:24px;background:#eceedd;color:var(--bc-ink,#232925);}.ds-step-count{display:block;margin-bottom:20px;font-family:Manrope,sans-serif;color:var(--muted,#596459);}.ds-step h2{font-size:26px;line-height:1.35;font-weight:700;margin:0;color:var(--bc-herb,#234b3c);}.ds-step-instruction{font-size:19px;line-height:1.75;margin:20px 0;}.ds-step small{display:block;font-size:14px;line-height:1.6;color:var(--muted,#596459);}.ds-step-action{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;width:100%;min-height:48px;padding:12px 24px;margin:20px 0;border:0;border-radius:999px;background:var(--bc-herb,#234b3c);color:var(--bc-cream,#fff6e8);font-weight:700;cursor:pointer;transition:transform 160ms,background 160ms;}.ds-step-action:hover{background:#193a2e;}.ds-step-action:active{transform:translateY(1px);}.ds-step-action:focus-visible{outline:3px solid var(--bc-herb,#234b3c);outline-offset:3px;box-shadow:0 0 0 3px var(--bc-cream,#fff6e8);}.ds-step-action:disabled{opacity:.5;cursor:not-allowed;}@media(max-width:700px){.ds-step{padding:24px;}.ds-step h2{font-size:24px;}}@media(prefers-reduced-motion:reduce){.ds-step-action{transition:none;}}"
+      "refersTo": "portion-estimate-compact",
+      "description": "The calorie and macro estimate appears below the quantity presets and above the meal-type selector.",
+      "html": "<div class=\"ds-estimate\" dir=\"rtl\" lang=\"ar\" aria-live=\"polite\"><h3>القيم التقديرية لحصّتك</h3><p><strong>228</strong> سعرة <span>في 270 غ</span></p><dl class=\"ds-estimate-macros\"><div><dt><i class=\"ds-estimate-protein\" aria-hidden=\"true\"></i>بروتين</dt><dd><bdi>14.4</bdi> غ</dd></div><div><dt><i class=\"ds-estimate-carbs\" aria-hidden=\"true\"></i>كربوهيدرات</dt><dd><bdi>9.6</bdi> غ</dd></div><div><dt><i class=\"ds-estimate-fat\" aria-hidden=\"true\"></i>دهون</dt><dd><bdi>14.9</bdi> غ</dd></div></dl></div>",
+      "css": ".ds-estimate { padding: 12px 0 10px; border-block: 1px solid var(--stroke, #dcd6c4); color: var(--ink, #21392f); font: 500 16px/1.55 Tajawal, system-ui, sans-serif; } .ds-estimate h3 { margin: 0; font-size: 1.06rem; } .ds-estimate p { margin: 4px 0 6px; color: var(--herb, #244c3d); } .ds-estimate p strong { font: 700 2rem/1.2 Manrope, sans-serif; } .ds-estimate p span { margin-inline-start: 8px; color: var(--sub, #536358); font-size: .93rem; } .ds-estimate bdi { font-family: Manrope, Tajawal, sans-serif; font-variant-numeric: tabular-nums; } .ds-estimate-macros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0; } .ds-estimate-macros dt { display: flex; align-items: center; gap: 6px; color: var(--sub, #536358); font-size: .85rem; font-weight: 500; } .ds-estimate-macros dd { margin: 2px 0 0; font-weight: 700; white-space: nowrap; } .ds-estimate-macros i { display: inline-block; flex: none; width: 8px; height: 8px; border-radius: 50%; } .ds-estimate-protein { background: var(--protein, #587d59); } .ds-estimate-carbs { background: var(--carbs, #ba842a); } .ds-estimate-fat { background: var(--fat, #b65f42); }"
     },
     {
-      "name": "Dish orbit information panel",
-      "kind": "custom",
-      "refersTo": "dish-orbit-panel",
-      "description": "Static information-panel excerpt of the Egyptian dish orbit surface. Production pairs it with the circular plate, opposing title wipes, arc and thumbnails. Real recipe review, save and feedback use the catalog adapter.",
-      "html": "<aside class=\"ds-orbit-panel\" lang=\"ar\" dir=\"rtl\"><div class=\"ds-orbit-tabs\" role=\"tablist\" aria-label=\"تفاصيل الوجبة\"><button id=\"ds-orbit-overview\" role=\"tab\" aria-selected=\"true\" aria-controls=\"ds-orbit-content\">عن الطبق</button><button role=\"tab\" aria-selected=\"false\" tabindex=\"-1\">المكونات</button></div><div id=\"ds-orbit-content\" role=\"tabpanel\" aria-labelledby=\"ds-orbit-overview\"><strong>بنيان شيف</strong><p class=\"ds-orbit-kitchen\">من اختيار المكونات إلى التقديم</p><p class=\"ds-orbit-desc\">بيض في صلصة الطماطم والفلفل.</p></div></aside>",
-      "css": ".ds-orbit-panel{font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.5;width:257px;max-width:100%;padding:20px 22px;border-radius:20px;background:var(--paper,#fffaf2);color:var(--bc-ink,#232925);box-shadow:0 22px 45px -30px #23292544;}.ds-orbit-tabs{display:flex;gap:22px;margin-bottom:18px;border-bottom:1px solid var(--line,#d7d6bd);}.ds-orbit-tabs button{font:inherit;font-size:14px;min-height:44px;padding:0;background:none;border:0;border-bottom:2px solid transparent;color:var(--muted,#596459);cursor:pointer;}.ds-orbit-tabs button[aria-selected=\"true\"]{color:var(--bc-herb,#234b3c);border-bottom-color:var(--bc-herb,#234b3c);font-weight:700;}.ds-orbit-panel strong{font-size:21px;line-height:1.35;}.ds-orbit-kitchen{font-size:12px;color:var(--muted,#596459);margin:4px 0 16px;}.ds-orbit-desc{font-size:15px;line-height:1.65;min-height:100px;}.ds-orbit-tabs button:hover{color:var(--bc-herb,#234b3c);}.ds-orbit-tabs button:active{transform:translateY(1px);}.ds-orbit-tabs button:focus-visible{outline:2px solid var(--bc-herb,#234b3c);outline-offset:3px;}"
+      "name": "Atlas summary",
+      "kind": "card",
+      "refersTo": "workspace-panel",
+      "description": "Three desktop and phone tiles. The dish count leads on the right in herb, followed by ingredient records and named cuisines.",
+      "html": "<div class=\"ds-counts\" dir=\"rtl\" lang=\"ar\"><div><bdi>1,779</bdi><span>طبق في الدليل</span></div><div><bdi>9,521</bdi><span>سجل مكوّن</span></div><div><bdi>27</bdi><span>مطبخًا مسمّى</span></div></div>",
+      "css": ".ds-counts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; font:500 16px/1.55 Tajawal,system-ui,sans-serif; } .ds-counts>div { display:flex; flex-direction:column; align-items:flex-start; padding:clamp(16px,2.4vw,30px); background:var(--panel,#fffcf5); color:var(--ink,#21392f); border:1px solid var(--line,#dcd9ca); border-radius:20px; } .ds-counts>div:first-child { background:var(--herb,#244c3d); border-color:var(--herb,#244c3d); color:var(--surface,#fffaf1); } .ds-counts bdi { font:700 clamp(1.6rem,3vw,2.65rem)/1.55 Manrope,Tajawal,sans-serif; font-variant-numeric:tabular-nums; } .ds-counts span { font-size:.97rem; } @media (max-width:700px) { .ds-counts { gap:6px; } .ds-counts>div { padding:12px 8px; border-radius:13px; } .ds-counts span { font-size:.79rem; } }"
     }
   ],
   "narrative": {
-    "northStar": "The warm Egyptian kitchen",
-    "overview": "The supplied Bonyan Chef identity is the authority: a cream kitchen, herb green lettering, terracotta ingredient art, the supplied outlined logo, and generous rounded surfaces. Tajawal gives the Arabic interface its voice; Manrope supports English ingredient names and numerical emphasis. The atmosphere is welcoming and practical, with quiet dividers and clear actions.\n\nIngredient illustrations make the pantry approachable. The cooking experience uses actual stateful Three.js geometry, and its dish covers are original procedural PNG exports. Keep the identity assets and the simulation distinct in purpose. This document records the implemented local review build; PRODUCT.md and the kitchen surface contract retain product and screen-sequence authority.",
+    "northStar": "The Egyptian food diary",
+    "overview": "The welcome screen opens on BONYAN lettering filled with Egyptian food photography. Members can open their dated diary immediately or scroll into the dish carousel. In the diary, the recorded calorie total sits beside a familiar plate that opens its portion editor.\n\nThe food atlas and recipe kitchen share the diary’s cream workspace. Herb green marks the selected desktop destination and the leading statistic. Fine rules align bilingual food names, edible weights and nutrients, with terracotta actions for composing a recipe or recording a portion.",
     "keyCharacteristics": [
-      "Cream canvas, herb actions, terracotta food accents.",
-      "Arabic RTL with local Tajawal and Manrope fonts.",
-      "Supplied SVG identity and ingredient art, with rounded cards and pill actions.",
-      "Flat tonal panels around a stateful cooking scene.",
-      "Visible availability, preview and timing explanations."
+      "Arabic RTL reading order with visible units and isolated numeric runs.",
+      "Eight supplied overhead cutouts with shadows that follow the plate silhouette.",
+      "A right-hand desktop navigation rail and a horizontally scrollable phone navigation row.",
+      "Dated intake and targets, with estimates placed beside the portion controls.",
+      "Protein, carbohydrates and fat in a consistent order across the diary and directory."
     ],
     "rules": [
       {
-        "name": "The Status Has Words Rule",
-        "body": "Color supports availability; it never replaces the explicit ready, quantity-check, missing or preview label.",
+        "name": "The Macro Label Rule",
+        "body": "Pair each nutrient color with its Arabic name and its value in grams.",
         "section": "colors"
       },
       {
-        "name": "The Local Pairing Rule",
-        "body": "Preserve Tajawal for Arabic and Manrope for English labels and numerical emphasis; new surfaces inherit the same pairing.",
-        "section": "typography"
-      },
-      {
-        "name": "The Quiet Surface Rule",
-        "body": "Keep existing pantry, recipe and instruction surfaces flat; retain depth in the dish geometry and the visible keyboard focus treatment.",
+        "name": "The Plate Shadow Rule",
+        "body": "Apply the shadow to the transparent photograph so it follows the original plate silhouette.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "**Do** preserve the supplied cream, herb and terracotta identity, outlined logo, SVG ingredient art and 24px card language.",
-      "**Do** keep Arabic RTL, local font pairing, visible keyboard focus and keyboard Add alternatives.",
-      "**Do** use written status and quantity explanations alongside semantic colors.",
-      "**Do** keep procedural dish covers consistent with the actual cooking geometry and exports.",
-      "**Do** preserve the 360px layout, scrolling ingredient tray and reduced-motion behavior."
+      "Do keep the selected date visible when setting targets or recording a portion.",
+      "Do show the reference serving weight beside its energy and identify portion values as estimates.",
+      "Do let Arabic dish names wrap and give each nutrient a full row when a directory tile is narrow.",
+      "Do keep a day without entries visibly unlogged in the weekly chart.",
+      "Do label atlas list values per 100 g and pictured recipe values per serving."
     ],
     "donts": [
-      "**Don't** substitute generated visual comps or decorative ingredient art for the stateful cooking scene.",
-      "**Don't** imply that a preview changes pantry availability or that simulation timing measures cooking doneness.",
-      "**Don't** replace the supplied identity, fonts or rounded shapes with a new visual system.",
-      "**Don't** dim placeholders with opacity or add ambient shadows to the currently flat page cards."
+      "Don't crop individual directory or orbit plates to a circle. Keep the photographed rim and its shadow intact.",
+      "Don't fill a missing label value with zero or draw a goal bar before a member sets a target."
     ]
   }
 }

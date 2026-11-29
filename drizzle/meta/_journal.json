@@ -15,6 +15,13 @@
       "when": 1793071000784,
       "tag": "0001_cooking",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1795900800000,
+      "tag": "0002_nutrition",
+      "breakpoints": true
     }
   ]
 }

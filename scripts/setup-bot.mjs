@@ -28,9 +28,9 @@ await call('setWebhook', {
   allowed_updates: ['message', 'callback_query'],
   drop_pending_updates: true,
 });
-await call('setMyCommands', { commands: [{ command: 'start', description: 'افتح المطبخ' }] });
+await call('setMyCommands', { commands: [{ command: 'start', description: 'افتح سجل التغذية' }] });
 // The button next to the message box for everyone. Set after the commands: setting commands resets it.
-await call('setChatMenuButton', { menu_button: { type: 'web_app', text: 'افتح المطبخ', web_app: { url } } });
+await call('setChatMenuButton', { menu_button: { type: 'web_app', text: 'افتح سجل التغذية', web_app: { url } } });
 // Owners get the dashboard button straight away (the bot also does this when they send /start).
 for (const id of ADMIN_IDS.split(',').map((x) => x.trim()).filter(Boolean)) {
   await call('setChatMenuButton', {

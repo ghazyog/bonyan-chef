@@ -17,7 +17,7 @@ export function AdminLogin({ onSignedIn }: { onSignedIn: () => void }) {
 	}, []);
 	return (
 		<main className="login-page">
-			<h1>لوحة إدارة بنيان شيف</h1>
+			<h1>لوحة إدارة تغذية بنيان</h1>
 			<p>
 				افتح البوت وأرسل <bdi>/admin</bdi> للحصول على رابط دخول خاص بك.
 			</p>

@@ -8,6 +8,8 @@ import "@fontsource/tajawal/arabic-500.css";
 import "@fontsource/tajawal/arabic-700.css";
 import "./brand.css";
 import "./styles.css";
+import "./nutrition.css";
+import "./kitchen.css";
 import { AppProvider } from "./state";
 import { App } from "./App";
 import { startTelegram } from "./lib/telegram";

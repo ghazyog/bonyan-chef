@@ -1,4 +1,12 @@
-# Bonyan Chef progress
+# Bonyan project progress
+
+## 2026-11-29 · Bonyan Nutrition
+
+- The requested plan covered catalog and nutrition data, portion logging, daily goals and history, then desktop, mobile and offline verification. The project now opens on the Arabic nutrition diary at [the local app](http://localhost:5174/).
+- The Egyptian directory includes the eight supplied overhead cutouts with silhouette shadows. The meal detail scales all eight nutrition values by edible weight or serving multiplier. The source table matches 224 official USDA SR Legacy values for 28 ingredients.
+- The diary records meals by type and local date, including manual nutrition labels. It preserves original portion values and effective-dated personal targets. The seven-day view shows recorded energy or protein. The owner can publish and edit portions or upload matching transparent photographs.
+- Personal history and goals use this browser's storage. The production offline pack supports logging and reopening without a connection. The public interface and bundled assets now use the nutrition flows and photographs. Legacy recipe API responses are retained for existing clients.
+- Production build, lint and all 18 unit tests pass. Eight browser tests cover logging, goal changes, edit and delete, manual labels, the eight plates, carousel, owner publication and offline use. Checked layouts at 1440, 390 and 360 px. Tested the additive database migration against fresh, seeded and owner-edited catalogs. The production build also passed the offline diary test on the local app link.
 
 ## 2026-11-28: GitHub upload
 
@@ -39,3 +47,19 @@ User reviews http://localhost:5174 and http://localhost:5174/admin (local demo l
 - Removed the added circular plate border/background and thumbnail clipping. Soft CSS drop shadows follow the dish silhouettes.
 - TypeScript, lint and production build pass. Three carousel/visual browser tests pass; desktop and 360px mobile screenshots visually verified. All eight new assets have alpha transparency and embedded origin metadata.
 - App remains available locally at http://localhost:5174/meals. No publication or remote data changes.
+
+## 2026-11-29 — Nutrition atlas and kitchen
+
+- Added the supplied scrolling Glyph Portal at the entry point, the Egyptian orbit on scroll, and a responsive Arabic workspace with a desktop sidebar. The diary is directly accessible at `/diary`.
+- Imported FNDDS 2021–2023 and SR Legacy ingredient values and 1,743 mixed-dish profiles. The atlas combines these records with 28 ingredient-based international recipes and the current Egyptian menu. The checked-in catalog covers 27 named cuisines with the eight seeded Egyptian dishes.
+- Implemented gram-based ingredient and recipe portion entry, cooked yield, eight nutrients, portion logging and food-name aliases. The atlas includes 9,521 ingredient profiles and 1,779 dishes with the seeded menu.
+- Added three overhead world plates and a lightweight welcome strip from the supplied Egyptian cutouts. Asset provenance is recorded in `ASSET_LICENSES.md`.
+- Added a server-side photo/name estimate route and an explicit ingredient review step. A missing OpenAI project key returns an actionable 503. Live cloud inference awaits secure project and key selection.
+- Verification passed for the production build, lint, 20 unit tests and 12 browser tests. The offline pack was also exercised through the atlas into an editable recipe with networking disabled. Both 390 px and 1440 px captures were checked after the four visual corrections.
+
+## 2026-11-29 — Full-screen plates and nutrition dashboard
+
+- Connected the BONYAN word zoom directly to the live Egyptian carousel. The stage measured 1440 × 900 and 390 × 844 on matching viewports. Automatic rotation, pause, resume and keyboard navigation were checked in the browser.
+- Integrated the supplied Fernly dashboard frame and card grid with the nutrition diary, goals, daily totals and real meal history.
+- Added 30 distinct generated overhead plate cutouts. The atlas gallery now opens 41 individually pictured dishes, including the eight Egyptian plates. Matching dishes retain their images in the kitchen and diary.
+- Production build, lint, 20 unit tests and 13 browser tests passed, including the prepared offline pack.

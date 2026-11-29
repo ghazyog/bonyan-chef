@@ -1,0 +1,631 @@
+/* Nutrition workspace and the scroll-through welcome. */
+.nut-app {
+	--desk: #f6f1e4;
+	--line: #dcd9ca;
+	--panel: #fffcf5;
+}
+.nut-app .soft-action,
+.portal-cta,
+.welcome-orbit header a,
+.diary-shortcuts a,
+.welcome-links a,
+.world-toolbar,
+.food-search,
+.world-filters,
+.world-pager,
+.world-summary > div,
+.lab-card h2,
+.photo-inputs,
+.photo-inputs label,
+.food-hits button,
+.egyptian-atlas-link {
+	display: flex;
+	align-items: center;
+	gap: 0.65rem;
+}
+.nut-app .soft-action,
+.photo-inputs label {
+	border: 1px solid var(--stroke);
+	border-radius: 12px;
+	padding: 0.7rem 1rem;
+	background: var(--surface);
+	font-weight: 700;
+	cursor: pointer;
+}
+.welcome-shell .nut-header {
+	position: absolute;
+	inset: 0 0 auto;
+	z-index: 4;
+	background: transparent;
+	border: 0;
+}
+.welcome-shell .header-inner {
+	border-bottom: 1px solid var(--line);
+}
+.bonyan-portal {
+	font-family: Tajawal, system-ui, sans-serif !important;
+}
+.bonyan-portal svg[data-gp-art] {
+	direction: ltr;
+}
+.portal-front {
+	position: absolute;
+	inset: 0;
+	text-align: center;
+}
+.portal-intro {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: calc(100% - var(--gp-word-top, 34%) + 14px);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+}
+.nut-app .portal-intro h1 {
+	font-size: clamp(1.2rem, 2vw, 1.75rem);
+	color: var(--herb);
+	margin: 0;
+}
+.portal-start {
+	position: absolute;
+	top: calc(var(--gp-word-bottom, 60%) + 24px);
+	left: 0;
+	right: 0;
+	display: grid;
+	justify-items: center;
+	gap: 12px;
+}
+.portal-start p {
+	font-size: clamp(1.1rem, 2.1vw, 1.65rem);
+	color: var(--herb);
+	margin: 0;
+}
+.portal-cta {
+	padding: 10px 22px;
+	background: var(--herb);
+	color: #fff9eb;
+	border-radius: 100px;
+	font-weight: 700;
+}
+.bonyan-portal [data-gp-caption] {
+	justify-content: center !important;
+	bottom: 4% !important;
+	font:
+		700 0.94rem Tajawal,
+		sans-serif !important;
+}
+.bonyan-portal [data-gp-enter] {
+	padding: 5px 15px;
+}
+.bonyan-portal [data-gp-content] {
+	padding: clamp(18px, 4%, 60px);
+	direction: rtl;
+}
+.welcome-orbit {
+	max-width: 1270px;
+	margin: auto;
+	width: 100%;
+	background: var(--cream);
+	border-radius: 24px;
+	overflow: hidden;
+	color: var(--ink);
+	box-shadow: 0 16px 48px #17291f1f;
+	font-family: Tajawal, sans-serif;
+}
+.welcome-orbit header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 20px 4%;
+	border-bottom: 1px solid var(--line);
+}
+.welcome-orbit h2 {
+	font-size: clamp(1.25rem, 2vw, 1.8rem);
+	margin: 0;
+}
+.welcome-orbit header a {
+	color: var(--herb);
+	font-weight: 700;
+}
+.welcome-orbit .dsh-trk {
+	margin: 0;
+}
+.welcome-links,
+.diary-shortcuts {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 12px;
+}
+.welcome-links {
+	padding: 25px 5%;
+}
+.welcome-links a,
+.diary-shortcuts a {
+	padding: 15px;
+	border: 1px solid var(--line);
+	border-radius: 14px;
+	font-weight: 700;
+	color: var(--herb);
+	background: var(--panel);
+}
+.welcome-links a svg:last-child,
+.diary-shortcuts a svg:last-child {
+	margin-inline-start: auto;
+}
+.diary-shortcuts {
+	margin: 18px 0;
+}
+.egyptian-atlas-link {
+	flex-wrap: wrap;
+	gap: 15px;
+	padding-bottom: 20px;
+}
+.dashboard-shell {
+	background: var(--desk);
+}
+.lab-card,
+.world-summary > div {
+	background: var(--panel);
+	border: 1px solid var(--line);
+	border-radius: 20px;
+	padding: clamp(16px, 2.4vw, 30px);
+}
+.kitchen-columns {
+	display: grid;
+	grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.8fr);
+	align-items: start;
+	gap: 18px;
+}
+.lab-card h2 {
+	margin: 0 0 16px;
+}
+.lab-card h3 {
+	margin: 18px 0 9px;
+}
+.lab-card label {
+	margin: 10px 0;
+	color: var(--ink);
+}
+.lab-card p,
+.results-heading span,
+.world-row small,
+.mix-row small,
+.world-pager,
+.source-notes {
+	color: var(--sub);
+}
+.lab-card .solid-action {
+	margin-top: 15px;
+}
+.food-search {
+	border: 1px solid var(--line);
+	border-radius: 12px;
+	padding: 0 12px;
+	background: white;
+}
+.nut-main .food-search input {
+	flex: 1;
+	border: 0;
+	min-width: 0;
+	background: transparent;
+}
+.food-hits {
+	max-height: 245px;
+	overflow: auto;
+	display: grid;
+	margin: 8px 0 28px;
+}
+.food-hits button {
+	width: 100%;
+	text-align: start;
+	min-height: 44px;
+	border-bottom: 1px solid var(--line);
+	background: transparent;
+	overflow-wrap: anywhere;
+}
+.food-hits button:hover,
+.world-row:hover {
+	background: #edf0e3;
+}
+.food-hits button small {
+	margin-inline-start: auto;
+	color: var(--sub);
+	white-space: nowrap;
+}
+.mix-row {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(80px, 110px) auto 37px;
+	align-items: center;
+	gap: 8px;
+	border-top: 1px solid var(--line);
+	padding: 6px 0;
+}
+.nut-app .mix-row label {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+.mix-row input {
+	width: 100%;
+	min-width: 0;
+}
+.lab-card input:not([type="checkbox"]),
+.lab-card select {
+	min-width: 0;
+	max-width: 100%;
+}
+.kitchen-total {
+	border-top: 4px solid var(--herb);
+}
+.kitchen-total .nut-table {
+	margin: 15px 0;
+}
+.nut-app button:disabled {
+	cursor: default;
+	opacity: 0.55;
+}
+.world-summary {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 16px;
+	margin-bottom: 20px;
+}
+.world-summary > div {
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 0;
+}
+.world-summary > div:first-child {
+	background: var(--herb);
+	color: #fffaf1;
+	border-color: var(--herb);
+}
+.world-summary bdi {
+	font-size: clamp(1.6rem, 3vw, 2.65rem);
+	font-weight: 700;
+}
+.world-summary span {
+	font-size: 0.97rem;
+}
+.world-toolbar {
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 12px;
+}
+.nut-main .world-toolbar .food-search {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	min-width: min(320px, 100%);
+	margin: 0;
+}
+.world-filters {
+	flex-wrap: wrap;
+	margin-top: 12px;
+	padding: 10px 0;
+	border-block: 1px solid var(--line);
+}
+.world-filters label {
+	flex: 1;
+	min-width: 120px;
+	margin: 0;
+}
+.results-heading,
+.world-pager {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	margin: 18px 0 7px;
+}
+.world-row {
+	display: grid;
+	width: 100%;
+	grid-template-columns: minmax(0, 1fr) 90px 64px 24px;
+	align-items: center;
+	gap: 10px;
+	text-align: start;
+	padding: 14px 6px;
+	border-bottom: 1px solid var(--line);
+	color: var(--ink);
+}
+.world-row > span:first-child {
+	display: grid;
+	justify-items: start;
+	gap: 2px;
+}
+.world-row strong {
+	overflow-wrap: anywhere;
+}
+.world-row[aria-expanded="true"] {
+	background: #eef0e4;
+}
+.world-row[aria-expanded="true"] > svg {
+	transform: rotate(180deg);
+}
+.world-detail {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 24px;
+	padding: 20px;
+	background: #f3eee1;
+}
+.world-detail li {
+	margin-block: 0.4rem;
+	overflow-wrap: anywhere;
+}
+.world-detail a,
+.source-notes a {
+	color: var(--herb);
+	text-decoration: underline;
+}
+.world-pager {
+	justify-content: center;
+}
+.source-notes {
+	margin: 20px 0;
+}
+.source-notes summary {
+	cursor: pointer;
+}
+.estimate-panel {
+	margin-bottom: 16px;
+}
+.nut-app .photo-inputs label {
+	position: relative;
+	display: inline-flex;
+	overflow: hidden;
+}
+.photo-inputs input {
+	position: absolute;
+	inset: 0;
+	opacity: 0;
+	width: 100%;
+	cursor: pointer;
+}
+.photo-inputs label:focus-within {
+	outline: 2px solid var(--herb);
+}
+.estimate-preview {
+	display: block;
+	width: min(300px, 100%);
+	max-height: 225px;
+	object-fit: contain;
+	margin: 10px 0;
+}
+.ingredient-choice {
+	border-top: 1px solid var(--line);
+	padding: 12px 0;
+}
+.ingredient-choice input[type="checkbox"] {
+	margin-inline-end: 8px;
+}
+.recipe-edit-link {
+	margin-bottom: 12px;
+}
+@media (min-width: 1100px) {
+	.dashboard-shell {
+		display: grid;
+		grid-template-columns: 185px minmax(0, 1fr);
+		grid-template-rows: 1fr auto;
+		align-content: start;
+	}
+	.dashboard-shell .nut-header {
+		grid-column: 1;
+		grid-row: 1 / span 3;
+		border: 0;
+		border-inline-end: 1px solid var(--line);
+		background: #fffaf1;
+	}
+	.dashboard-shell .header-inner {
+		width: 100%;
+		position: sticky;
+		top: 0;
+		display: flex;
+		flex-direction: column;
+		align-items: stretch;
+		gap: 42px;
+		padding: 32px 12px;
+	}
+	.dashboard-shell .nut-brand {
+		padding-inline: 10px;
+	}
+	.dashboard-shell .header-inner nav {
+		display: grid;
+		gap: 6px;
+	}
+	.dashboard-shell .header-inner nav a {
+		padding: 11px 14px;
+	}
+	.dashboard-shell .header-inner nav a.active {
+		background: #244c3d;
+		color: #fffaf1;
+	}
+	.dashboard-shell #content-start,
+	.dashboard-shell > .banner,
+	.dashboard-shell .nut-footer {
+		grid-column: 2;
+	}
+	.dashboard-shell .nut-main,
+	.dashboard-shell .nut-footer {
+		width: min(1180px, calc(100% - 54px));
+	}
+	.dashboard-shell .balance,
+	.dashboard-shell .journal,
+	.dashboard-shell .week-panel,
+	.dashboard-shell .feature-plate {
+		border-radius: 20px;
+	}
+}
+@media (max-width: 900px) {
+	.nut-app .header-inner {
+		gap: 8px;
+		flex-wrap: wrap;
+		padding-block: 7px;
+	}
+	.nut-app .header-inner nav {
+		max-width: 100%;
+		overflow: auto;
+		scrollbar-width: thin;
+	}
+	.nut-app .header-inner nav a {
+		white-space: nowrap;
+		padding: 7px 9px;
+	}
+}
+@media (max-width: 700px) {
+	.nut-app .header-inner {
+		display: grid;
+		gap: 5px;
+		width: calc(100% - 26px);
+	}
+	.nut-app .header-inner nav {
+		display: flex;
+		width: 100%;
+		justify-content: flex-start;
+	}
+	.nut-app .header-inner nav a {
+		flex: none;
+		font-size: 0.84rem;
+	}
+	.nut-app .header-inner nav svg {
+		display: block;
+		width: 14px;
+	}
+	.welcome-shell .header-inner nav {
+		display: none;
+	}
+	.welcome-shell .header-inner {
+		display: flex;
+		min-height: 58px;
+	}
+	.welcome-links,
+	.diary-shortcuts {
+		grid-template-columns: 1fr;
+	}
+	.welcome-links {
+		padding: 16px;
+	}
+	.kitchen-columns,
+	.world-detail {
+		grid-template-columns: 1fr;
+	}
+	.world-summary {
+		gap: 6px;
+	}
+	.world-summary > div {
+		padding: 12px 8px;
+		border-radius: 13px;
+	}
+	.world-summary span {
+		font-size: 0.79rem;
+	}
+	.world-row {
+		grid-template-columns: minmax(0, 1fr) 59px 39px 15px;
+		gap: 4px;
+		font-size: 0.86rem;
+	}
+	.world-filters {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+	}
+	.world-filters > svg {
+		display: none;
+	}
+	.world-filters label {
+		min-width: 0;
+	}
+	.results-heading {
+		font-size: 0.82rem;
+	}
+	.mix-row {
+		grid-template-columns: minmax(0, 1fr) 84px 32px;
+	}
+	.mix-row small {
+		display: none;
+	}
+	.food-hits button small {
+		font-size: 0.75rem;
+	}
+	.welcome-orbit {
+		border-radius: 14px;
+	}
+	.bonyan-portal [data-gp-content] {
+		padding: 8px;
+	}
+}
+
+.world-features {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 12px;
+	margin: 0 0 18px;
+}
+.world-features :is(a,button) {
+	overflow: hidden;
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+	gap: 8px;
+	padding: 13px 10px;
+	background: #e8eddd;
+	border-radius: 18px;
+	color: var(--ink);
+}
+.world-features :is(a,button):nth-child(2) {
+	background: #f1ddc6;
+}
+.world-features :is(a,button):nth-child(3) {
+	background: #f4e9c8;
+}
+.world-features img {
+	width: min(42%, 145px);
+	height: auto;
+	filter: drop-shadow(0 6px 5px #37280d24);
+}
+.world-features :is(a,button) div {
+	display: grid;
+	gap: 2px;
+}
+.world-features strong {
+	font-size: 1.16rem;
+}
+.world-features small,
+.world-features span {
+	font-size: 0.86rem;
+}
+@media (max-width: 700px) {
+	.world-features {
+		gap: 5px;
+	}
+	.world-features :is(a,button) {
+		flex-direction: column;
+		padding: 10px 4px;
+		text-align: center;
+	}
+	.world-features img {
+		width: min(78%, 100px);
+	}
+	.world-features strong {
+		font-size: 0.95rem;
+	}
+	.world-features span,
+	.world-features small {
+		font-size: 0.76rem;
+	}
+}
+
+.atlas-gallery header { margin: 20px 0 12px; }
+.atlas-gallery header h2 { font-size: 1.35rem; }
+.atlas-gallery button { border: 0; font: inherit; cursor: pointer; }
+.world-features :is(a,button) { text-align: start; min-width: 0; }
+.world-features :is(a,button):nth-child(3n+2) { background: #f1ddc6; }
+.world-features :is(a,button):nth-child(3n) { background: #f4e9c8; }
+.world-features strong { overflow-wrap: anywhere; }
+.world-list-photo { grid-row: span 2; object-fit: contain; filter: drop-shadow(0 3px 3px #24392e24); }
+.world-row > span:first-child:has(.world-list-photo) { display:grid; grid-template-columns:48px minmax(0,1fr); align-items:center; column-gap:10px; }
+.kitchen-recipe-photo { object-fit:contain; filter:drop-shadow(0 6px 4px #23362d29); }
+@media(max-width:700px) { .world-features :is(a,button) { text-align:center; } .world-list-photo {width:36px;height:36px;} .world-row > span:first-child:has(.world-list-photo) {grid-template-columns:36px minmax(0,1fr);} }

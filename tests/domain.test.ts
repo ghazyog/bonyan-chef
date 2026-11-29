@@ -7,7 +7,6 @@ import {
 } from "../src/shared/domain";
 import { rank, availability, convert } from "../src/shared/recommender";
 import { parsePantry } from "../src/shared/parser";
-import { startCooking, cookingReducer } from "../src/shared/cooking";
 const c = catalogSchema.parse({
 		...seed,
 		schemaVersion: 1,
@@ -114,51 +113,5 @@ describe("pantry and ranking", () => {
 		expect(
 			recipeSchema.safeParse({ ...r, steps: r.steps.slice(1) }).success,
 		).toBe(false);
-	});
-});
-describe("cooking transactions", () => {
-	it("rejects wrong and duplicate drops", () => {
-		let s = startCooking(r, "preview", "a");
-		s = cookingReducer(s, { type: "ADD", id: "egg" });
-		expect(s.added).toEqual([]);
-		s = cookingReducer(s, { type: "ADD", id: "oil" });
-		s = cookingReducer(s, { type: "ADD", id: "oil" });
-		expect(s.added).toEqual(["oil"]);
-	});
-	it("blocks missing required inputs and ignores stale animation callbacks", () => {
-		let s = startCooking(r, "preview", "a");
-		expect(cookingReducer(s, { type: "ADVANCE" }).phase).toBe("preparing");
-		s = cookingReducer(s, { type: "ADD", id: "oil" });
-		s = cookingReducer(s, { type: "ADVANCE" });
-		expect(s.phase).toBe("animating");
-		expect(
-			cookingReducer(s, {
-				type: "DONE",
-				sessionId: "b",
-				transaction: s.transaction,
-			}),
-		).toEqual(s);
-		s = cookingReducer(s, { type: "RESTART", sessionId: "b" });
-		expect(
-			cookingReducer(s, { type: "DONE", sessionId: "a", transaction: 1 }),
-		).toEqual(s);
-	});
-	it("completes without optional topping and does not mutate pantry or recipe", () => {
-		let s = startCooking(r, "preview", "a");
-		for (const step of r.steps) {
-			for (const id of step.inputs.filter(
-				(id) => !r.ingredients.find((i) => i.id === id)?.optional,
-			))
-				s = cookingReducer(s, { type: "ADD", id });
-			s = cookingReducer(s, { type: "ADVANCE" });
-			s = cookingReducer(s, {
-				type: "DONE",
-				sessionId: s.sessionId,
-				transaction: s.transaction,
-			});
-		}
-		expect(s.phase).toBe("result");
-		expect(s.optional).toEqual([]);
-		expect(s.recipe).toEqual(r);
 	});
 });

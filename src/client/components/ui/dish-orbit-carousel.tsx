@@ -17,14 +17,17 @@ import {
 	ArrowLeft,
 	ArrowRight,
 	Bookmark,
-	ChefHat,
-	Clock3,
+	Flame,
+	Scale,
 	Play,
+	Pause,
 	Star,
 	ThumbsDown,
 	ThumbsUp,
 	Utensils,
 } from "lucide-react";
+import { amountText, Macros } from "../nutrition-common";
+import type { Amounts } from "../../../shared/nutrition";
 import "./dish-orbit-carousel.css";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -45,7 +48,7 @@ export type Dish = {
 	likes?: number;
 	ingredients?: string[];
 	accent: string;
-	minutes?: number;
+	nutrition?: { grams: number; amounts: Amounts };
 	saved?: boolean;
 	feedback?: "like" | "dislike";
 	imageCredit?: { name: string; url: string };
@@ -58,6 +61,7 @@ export type DishOrbitCarouselProps = {
 	loop?: boolean;
 	/** Finite scroll progression, so visitors can still reach the rest of the page. */
 	scrollDriven?: boolean;
+	autoRotate?: boolean;
 	fontSrc?: string | null;
 	onPlay?: (dish: Dish, index: number) => void;
 	onOrder?: (dish: Dish, index: number) => void;
@@ -91,41 +95,6 @@ export function stripStart(index: number, n: number, visible: number) {
 export function fitSize(chars: number, max: number, width: number, em: number) {
 	return Math.min(max, width / (Math.max(1, chars) * em));
 }
-export function arcPath(
-	a0: number,
-	a1: number,
-	cx: number,
-	cy: number,
-	r: number,
-	w: number,
-	steps = 48,
-) {
-	const outer: string[] = [],
-		inner: string[] = [];
-	for (let i = 0; i <= steps; i++) {
-		const t = i / steps,
-			a = ((a0 + (a1 - a0) * t) * Math.PI) / 180;
-		const h = (w / 2) * Math.pow(Math.sin(Math.PI * t), 0.45);
-		outer.push(
-			`${(cx + Math.cos(a) * (r + h)).toFixed(1)} ${(cy + Math.sin(a) * (r + h)).toFixed(1)}`,
-		);
-		inner.push(
-			`${(cx + Math.cos(a) * (r - h)).toFixed(1)} ${(cy + Math.sin(a) * (r - h)).toFixed(1)}`,
-		);
-	}
-	return `M${outer.join("L")}L${inner.reverse().join("L")}Z`;
-}
-export const ARC_REST = [
-	[50, 98],
-	[46, 124],
-	[60, 126],
-	[40, 100],
-];
-export const ARC_SWEEP = [38, 146];
-export function arcRest(index: number) {
-	return ARC_REST[wrapIndex(index, ARC_REST.length)];
-}
-
 // Key the inner display by dish identity. Filtering/reordering cannot leave stale slide refs.
 export function DishOrbitCarousel(props: DishOrbitCarouselProps) {
 	if (!props.dishes.length)
@@ -150,6 +119,7 @@ function OrbitDisplay({
 	backdrop,
 	loop = true,
 	scrollDriven = false,
+	autoRotate = false,
 	fontSrc = null,
 	onPlay,
 	onOrder,
@@ -159,6 +129,7 @@ function OrbitDisplay({
 	className = "",
 }: DishOrbitCarouselProps) {
 	const [index, setIndex] = useState(0);
+	const [paused, setPaused] = useState(false);
 	const [visibleThumbs, setVisibleThumbs] = useState(4);
 	const [wideLayout, setWideLayout] = useState(false);
 	const [tab, setTab] = useState<"overview" | "ingredients">("overview");
@@ -167,13 +138,11 @@ function OrbitDisplay({
 	const orbits = useRef<(HTMLDivElement | null)[]>([]),
 		heads = useRef<(HTMLDivElement | null)[]>([]),
 		bodies = useRef<(HTMLDivElement | null)[]>([]);
-	const path = useRef<SVGPathElement>(null),
-		timeline = useRef<gsap.core.Timeline | null>(null),
+	const timeline = useRef<gsap.core.Timeline | null>(null),
 		trigger = useRef<ScrollTrigger | null>(null);
 	const shown = useRef(0),
 		current = useRef(0),
 		direction = useRef<1 | -1>(1);
-	const arc = useRef({ a0: 50, a1: 98 });
 	const swipe = useRef<{ x: number; y: number } | null>(null);
 	const change = useRef(onChange);
 	const n = dishes.length,
@@ -206,7 +175,7 @@ function OrbitDisplay({
 			setWideLayout(el.clientWidth >= 760);
 			el.style.setProperty(
 				"--dsh-s",
-				String(Math.min(el.clientWidth / 1040, el.clientHeight / 580, 1.35)),
+				String(Math.min(el.clientWidth / 1040, el.clientHeight / 580)),
 			);
 			const width =
 				el.querySelector<HTMLElement>(".dsh-window")?.clientWidth ?? 448;
@@ -221,13 +190,7 @@ function OrbitDisplay({
 	useLayoutEffect(() => {
 		timeline.current?.progress(1).kill();
 		const from = shown.current,
-			to = index,
-			rest = arcRest(to);
-		const draw = () =>
-			path.current?.setAttribute(
-				"d",
-				arcPath(arc.current.a0, arc.current.a1, 340, -420, 690, 150),
-			);
+			to = index;
 		const parts = (i: number) =>
 			[orbits.current[i], heads.current[i], bodies.current[i]].filter(Boolean);
 		if (from === to || reduced) {
@@ -237,9 +200,6 @@ function OrbitDisplay({
 			gsap.set(heads.current[to]?.querySelectorAll(".dsh-title-line") ?? [], {
 				clipPath: "inset(0%)",
 			});
-			arc.current = { a0: rest[0], a1: rest[1] };
-			draw();
-			gsap.set(path.current, { fill: dishes[to].accent });
 		} else {
 			const d = direction.current;
 			const tl = gsap.timeline();
@@ -280,24 +240,7 @@ function OrbitDisplay({
 					{ autoAlpha: 0, y: 12 },
 					{ autoAlpha: 1, y: 0, duration: 0.5 },
 					0.4,
-				)
-				.to(
-					arc.current,
-					{ a0: ARC_SWEEP[0], a1: ARC_SWEEP[1], duration: 0.6, onUpdate: draw },
-					0,
-				)
-				.to(
-					arc.current,
-					{
-						a0: rest[0],
-						a1: rest[1],
-						duration: 0.85,
-						ease: "power3.out",
-						onUpdate: draw,
-					},
-					0.6,
-				)
-				.to(path.current, { fill: dishes[to].accent, duration: 1.1 }, 0.1);
+				);
 		}
 		shown.current = to;
 	}, [index, dishes, reduced]);
@@ -307,6 +250,22 @@ function OrbitDisplay({
 		},
 		[],
 	);
+
+	useEffect(() => {
+		if (!autoRotate || paused || reduced || n < 2) return;
+		const plate = root.current?.querySelector(".dsh-plates");
+		if (!plate) return;
+		let visible = false;
+		const observer = new IntersectionObserver(([entry]) => { visible = entry.intersectionRatio >= 0.7; }, { threshold: .7 });
+		observer.observe(plate);
+		const timer = window.setInterval(() => {
+			const display = root.current;
+			if (!visible || document.hidden || !display || display.closest("[inert]")) return;
+			if (display.querySelector(".dsh-card:hover, button:not(.dsh-cycle):is(:focus, :hover), a:is(:focus, :hover)")) return;
+			select(wrapIndex(current.current + 1, n), 1);
+		}, 6500);
+		return () => { observer.disconnect(); clearInterval(timer); };
+	}, [autoRotate, paused, reduced, n, select, index]);
 
 	const steps = scrollSteps(n, false);
 	useEffect(() => {
@@ -403,14 +362,8 @@ function OrbitDisplay({
 				onKeyDown={onKeyDown}
 			>
 				{backdrop && <img className="dsh-backdrop" src={backdrop} alt="" />}
+				{autoRotate && !reduced && n > 1 && <button type="button" className="dsh-cycle dsh-btn" aria-label={paused ? "تشغيل دوران الأطباق" : "إيقاف دوران الأطباق"} aria-pressed={paused} onClick={() => setPaused(p => !p)}>{paused ? <Play size={17} /> : <Pause size={17} />}</button>}
 				<div className="dsh-canvas">
-					<svg className="dsh-arc" viewBox="0 0 1040 580" aria-hidden="true">
-						<path
-							ref={path}
-							d={arcPath(50, 98, 340, -420, 690, 150)}
-							fill={dish.accent}
-						/>
-					</svg>
 					<div className="dsh-pager" aria-label="اختر وجبة">
 						{dishes.map((d, i) => (
 							<button
@@ -466,7 +419,7 @@ function OrbitDisplay({
 								className={`dsh-hd ${i === 0 ? "dsh-initial" : ""}`}
 								aria-hidden={i !== index}
 							>
-								<p className="dsh-eye">{d.eyebrow ?? "من المطبخ المصري"}</p>
+								{d.eyebrow && <p className="dsh-eye">{d.eyebrow}</p>}
 								<h2
 									style={
 										{
@@ -480,12 +433,7 @@ function OrbitDisplay({
 									</span>
 									<span className="dsh-title-line dsh-t2">{d.subtitle}</span>
 								</h2>
-								{d.minutes != null && (
-									<p className="dsh-time">
-										<Clock3 size={16} />
-										{d.minutes} دقيقة من التحضير للتقديم
-									</p>
-								)}
+								{d.nutrition && <p className="dsh-time"><Scale size={16}/>{amountText(d.nutrition.grams)} غ في الحصة المرجعية</p>}
 							</div>
 						))}
 					</div>
@@ -497,7 +445,7 @@ function OrbitDisplay({
 								onClick={() => onOrder(dish, index)}
 							>
 								<Utensils size={17} />
-								راجع الوصفة
+								تفاصيل الحصة
 								<ArrowLeft size={16} />
 							</button>
 						)}
@@ -508,7 +456,7 @@ function OrbitDisplay({
 								onClick={() => onPlay(dish, index)}
 							>
 								<Play size={16} />
-								معاينة الطبخ
+								شاهد الفيديو
 							</button>
 						)}
 						{onSave && (
@@ -550,7 +498,7 @@ function OrbitDisplay({
 										}
 									}}
 								>
-									{t === "overview" ? "عن الطبق" : "المكونات"}
+									{t === "overview" ? "التغذية" : "المكونات"}
 								</button>
 							))}
 						</div>
@@ -577,13 +525,13 @@ function OrbitDisplay({
 												{d.rating.toFixed(1)}
 											</>
 										) : (
-											<ChefHat size={27} />
+											<Flame size={23} />
 										)}
 									</div>
 									<p className="dsh-chef">{d.chef}</p>
 									<p className="dsh-kitchen">{d.kitchen}</p>
 									{tab === "overview" ? (
-										<p className="dsh-desc">{d.description}</p>
+										d.nutrition ? <Macros values={d.nutrition.amounts}/> : <p className="dsh-desc">{d.description}</p>
 									) : (
 										<ul className="dsh-ing">
 											{d.ingredients?.map((x) => (
@@ -682,9 +630,7 @@ function OrbitDisplay({
 										{dish.imageCredit.name} / Unsplash
 									</a>
 								</>
-							) : (
-								"معاينة توضيحية للطبق"
-							)}
+							) : null}
 						</span>
 						<span>اسحب لاكتشاف وجبة أخرى</span>
 					</div>

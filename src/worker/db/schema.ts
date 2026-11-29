@@ -141,3 +141,7 @@ export const orderItems = sqliteTable(
 export const ingredientsCatalog = sqliteTable('ingredients_catalog', {id:text('id').primaryKey(),data:text('data').notNull()});
 export const recipesCatalog = sqliteTable('recipes_catalog', {id:text('id').primaryKey(),data:text('data').notNull(),state:text('state').notNull(),revision:integer('revision').notNull()});
 export const catalogMeta = sqliteTable('catalog_meta', {id:integer('id').primaryKey(),version:integer('version').notNull()});
+
+export const nutritionMeals = sqliteTable("nutrition_meals", {
+  id: text("id").primaryKey(), data: text("data").notNull(), state: text("state").notNull(), revision: integer("revision").notNull(),
+});

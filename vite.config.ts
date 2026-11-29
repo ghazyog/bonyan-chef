@@ -20,7 +20,7 @@ function stampServiceWorker(): Plugin {
       const urls:string[]=[];
       function walk(dir:string,prefix:string){for(const entry of readdirSync(dir,{withFileTypes:true})){const path=join(dir,entry.name),url=prefix+'/'+entry.name;if(entry.isDirectory())walk(path,url);else if(/\.(js|css|woff2?|png|jpe?g|webp|svg|ico)$/.test(entry.name))urls.push(url);}}
       walk(join(root,'assets'),'/assets');walk(join(root,'brand'),'/brand');walk(join(root,'dishes'),'/dishes');
-      writeFileSync(join(root,'offline-pack.json'),JSON.stringify({build,urls}));
+      writeFileSync(join(root,'offline-pack.json'),JSON.stringify({build,urls:[...urls,'/food-data/foods.json','/food-data/dishes.json']}));
     },
   };
 }
